@@ -1,0 +1,372 @@
+********************************
+OWL ONTOLOGY COMPRESSION PROJECT
+********************************
+
+
+================
+PROJECT OVERVIEW
+================
+This project extracts entity IRIs and literal values from an OWL ontology and evaluates five lossless compression algorithms:
+a. GZIP
+b. Zstandard
+c. LZ4
+d. Smaz2
+e. Unishox2
+
+The project contains:
+* Java code for OWL ontology extraction and benchmarking
+* C/C++ source code for native compression tools
+* Executable Java JAR file
+* Native Windows executable files
+* Test ontology
+* Extracted datasets
+* Benchmark results
+* Test cases
+
+=====================
+SOFTWARE REQUIREMENTS
+=====================
+The following software is required to build the complete project:
+
+a. Windows 11
+b. Java Development Kit 17 or later
+c. Apache Maven
+d. IntelliJ IDEA, optional
+e. Dev-C++, only required to rebuild the native C/C++ tools
+
+The executable version can be run without IntelliJ IDEA.
+Java must be available from PowerShell or Command Prompt.
+
+Check Java installation with:
+java -version
+
+Check Maven installation with:
+mvn -version
+
+=================
+PROJECT STRUCTURE
+=================
+The main project folder is:
+owl_compression
+
+Important contents:
+owl_compression
+
+a.App.java
+  pom.xml
+  src
+  target
+   owl-compression-1.0-SNAPSHOT.jar
+
+b. data
+    original
+     00007.owl_functional.owl
+
+c. results
+    iris.jsol
+    literals.jsonl
+    bench_iris.csv
+    bench_literals.csv
+
+d. tools
+    main.c
+    unishox2.c
+    unishox2.h
+    unishox2_runner.exe
+    smaz2.cpp
+    smaz2.exe
+    Makefile.win
+    unishox2_runner.dev
+
+e. TEST_CASES.txt
+f. SETUP_INSTRUCTIONS.txt
+
+==========================
+CURRENT PATH CONFIGURATION
+==========================
+
+The submitted version uses hardcoded Windows paths.
+
+It is currently configured for:
+C:\Users\emad\Documents\owl_compression     // need to change as per the location
+
+The paths are defined inside:
+App.java\src\main\java\com\owlstudy\Extract.java
+App.java\src\main\java\com\owlstudy\Compress.java
+
+If the project is placed in another location, update the path constants in Extract.java and Compress.java and rebuild the Java JAR.
+
+===============================
+RUNNING THE EXISTING EXECUTABLE
+===============================
+
+Move to the Java project directory:
+cd "C:\Users\emad\Documents\owl_compression\App.java"
+
+Run the executable JAR:
+java -jar ".\target\owl-compression-1.0-SNAPSHOT.jar"
+
+The program performs the following operations automatically:
+
+a. Loads the OWL ontology
+b. Extracts entity IRIs
+c. Extracts literal values
+d. Removes duplicate values
+e. Saves the extracted values
+f. Runs five compression algorithms
+g. Decompresses every compressed value
+h. Verifies the recovered values
+i. Writes benchmark result files
+
+=======================
+EXPECTED CONSOLE OUTPUT
+=======================
+
+The program should display messages similar to:
+
+   ================================
+   OWL Ontology Compression Project
+   ================================
+   
+   [Main] Starting ontology extraction...
+   
+   [Extract] Loading:
+   data\original\00007.owl_functional.owl
+   
+   [Extract] Wrote:
+   results\iris.jsonl
+   results\literals.jsonl
+   
+   [Main] Starting compression benchmark...
+   
+   [iris] -> results\bench_iris.csv
+   [literals] -> results\bench_literals.csv
+   
+   [Main] Project execution completed.
+
+===========================
+EXPECTED EXTRACTION RESULTS
+===========================
+
+Extracted IRIs:
+440
+Extracted literals:
+707
+
+The extraction output files are:
+results\iris.jsonl
+results\literals.jsonl
+
+==========================
+EXPECTED BENCHMARK RESULTS
+==========================
+
+The benchmark output files are:
+results\bench_iris.csv
+results\bench_literals.csv
+
+The CSV files contain measurements for:
+
+* Original byte size
+* Compressed byte size
+* Compression time
+* Decompression time
+* Verification result
+
+The verification column should contain:
+true
+
+The final tested result was:
+IRI failures:
+0
+Literal failures:
+0
+
+=========================
+BUILDING THE JAVA PROJECT
+=========================
+
+Building is not required when using the supplied executable JAR.
+
+To rebuild the Java project, open PowerShell and move to:
+cd "C:\Users\emad\Documents\owl_compression\App.java"
+
+Run:
+mvn clean package
+
+A successful build should finish with:
+BUILD SUCCESS
+
+The executable JAR will be created at:
+App.java\target\owl-compression-1.0-SNAPSHOT.jar
+
+Run the rebuilt JAR with:
+java -jar ".\target\owl-compression-1.0-SNAPSHOT.jar"
+
+========================
+NATIVE C/C++ EXECUTABLES
+========================
+
+The Java benchmark uses these native executable files:
+tools\smaz2.exe
+tools\unishox2_runner.exe
+
+These files must remain inside the tools folder.
+Do not rename or move these executable files unless the paths inside Compress.java are also updated.
+The supplied native executables are already compiled and do not need to be rebuilt for normal execution.
+
+===================
+REBUILDING UNISHOX2
+===================
+
+The Dev-C++ project file is:
+tools\unishox2_runner.dev
+
+The main source files are:
+
+tools\main.c
+tools\unishox2.c
+tools\unishox2.h
+
+Open the project in Dev-C++ and select:
+Execute and Run
+Rebuild All
+
+The expected executable is:
+tools\unishox2_runner.exe
+
+================
+REBUILDING SMAZ2
+================
+
+The source file is:
+tools\smaz2.cpp
+
+The expected executable is:
+tools\smaz2.exe
+
+The existing executable is already included and is used automatically by the Java benchmark.
+
+======================
+RUNNING THE TEST CASES
+======================
+
+The test-case documentation is located in:
+TEST_CASES.txt
+
+The test input is:
+data\original\00007.owl_functional.owl
+
+The generated test outputs are:
+
+results\iris.jsonl
+results\literals.jsonl
+results\bench_iris.csv
+results\bench_literals.csv
+
+To verify the benchmark results, open PowerShell in the project root
+folder and run:
+
+$irisResults = Import-Csv ".\results\bench_iris.csv"
+$literalResults = Import-Csv ".\results\bench_literals.csv"
+
+$badIris = @(
+$irisResults |
+Where-Object { $_.verified.Trim().ToLower() -ne "true" }
+)
+
+$badLiterals = @(
+$literalResults |
+Where-Object { $_.verified.Trim().ToLower() -ne "true" }
+)
+
+Write-Host "IRI failures:" $badIris.Count
+Write-Host "Literal failures:" $badLiterals.Count
+
+Expected result:
+
+IRI failures: 0
+Literal failures: 0
+
+========================
+OUTPUT FILE DESCRIPTIONS
+========================
+
+iris.jsonl
+Contains the deduplicated entity IRI records extracted from the ontology.
+
+literals.jsonl
+Contains the deduplicated literal records extracted from the ontology.
+
+bench_iris.csv
+Contains compression and decompression results for the IRI dataset.
+
+bench_literals.csv
+Contains compression and decompression results for the literal dataset.
+
+===========================
+COMMON ERRORS AND SOLUTIONS
+===========================
+
+ERROR:
+java is not recognized
+
+SOLUTION:
+Install Java 17 or later and add Java to the Windows PATH.
+
+ERROR:
+mvn is not recognized
+
+SOLUTION:
+Install Apache Maven and add the Maven bin directory to the Windows PATH.
+
+ERROR:
+Input ontology not found
+
+SOLUTION:
+Confirm that this file exists:
+data\'original\00007.owl_functional.owl
+
+ERROR:
+smaz2.exe not found
+
+SOLUTION:
+Confirm that this file exists:
+
+tools\smaz2.exe
+
+ERROR:
+unishox2_runner.exe not found
+
+SOLUTION:
+Confirm that this file exists:
+
+tools\unishox2_runner.exe
+
+ERROR:
+SLF4J Failed to load StaticLoggerBinder
+
+SOLUTION:
+This is a logging warning. It does not stop ontology extraction or benchmark execution and can be ignored.
+
+ERROR:
+The project is stored in another folder
+
+SOLUTION:
+Update the hardcoded path constants inside Extract.java and Compress.java and then rebuild the JAR.
+
+===============================
+SUCCESSFUL EXECUTION CONDITIONS
+===============================
+
+The project is considered to have executed successfully when:
+
+1. The JAR starts without a fatal error.
+2. The ontology file is loaded.
+3. 440 IRIs are extracted.
+4. 707 literals are extracted.
+5. Both JSONL output files are created.
+6. Both benchmark CSV files are created.
+7. All five compression algorithms execute.
+8. IRI verification failures are equal to 0.
+9. Literal verification failures are equal to 0.

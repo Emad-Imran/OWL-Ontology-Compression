@@ -1,0 +1,707 @@
+{"value":"pyruvate kinase I monomer"}
+{"value":"Pi"}
+{"value":"Uyeda K"}
+{"value":"TRIOSEPHOSPHATE DEHYDROGENASE"}
+{"value":"adenosine-phosphate"}
+{"value":"manganese ion"}
+{"value":"&alpha;-glycerophosphate"}
+{"value":"&alpha;-D-glucose-6-P"}
+{"value":"Pyruvate kinase II displays only limited cooperativity amoung\nphosphoenolpyruvate binding sites and is allosterically activated by\nAMP and several sugar phosphates |CITS:[91315755]|\nThe enzyme requires both bivalent and monovalent cations.  |CITS: [90336973]| "}
+{"value":"glucose-6-phosphate isomerase"}
+{"value":"H20"}
+{"value":"PDB"}
+{"value":"PHOSPHOSACCHAROMUTASE"}
+{"value":"Pgm"}
+{"value":" <cml>  <molecule id=\"MG+2\" title=\"Mg2+\" dictRef=\"dictMG+2\">\n   <atomArray>\n    <atom id=\"MG+2-atom1\" elementType=\"MG\" x2=\"-1.0\" y2=\"-1.0\" formalCharge=\"2\"/>\n   </atomArray>\n   <bondArray>\n   </bondArray>\n   <formula concise=\"MG 1\" formalCharge=\"2\"/>\n   <float title=\"molecularWeight\" units=\"g/mol\">24.305</float>\n   <string title=\"smiles\">[Mg+2]</string>\n  </molecule>\n </cml>"}
+{"value":"ENOLASE"}
+{"value":"In relation to the Class I enzymes (primarily studied and found in\n eukaryotes) comparatively little is known about the class II enzymes. \n The Class II aldolases of Sacc. cer. and E. coli are the best\n characterized.|CITS: [89193446]| It resembles the typical class II\n aldolase from yeast in size and amino acid composition. This is a\n strong suggestion that they are related. |CITS:[78165651]| These less\n well studied aldolases are found both in the eukaryotic green algae\n and fungi, and in the prokaryotic blue-green algae and bacteria.\n |CITS:[78165651]|\n The gene pgk, encoding the enzyme phosphoglycerate\n kinase, was carried on plasmid pLC33-5 of the collection of Clarke and\n Carbon. It was also noted that E.coli cells tansformed with this\n plasmid exhibited raised levels of Class II fructose 1,6 bisphosphate\n aldolase activity, suggesting that the same plasmid might also carry\n the structural gene (fba) for this enzyme. |CITS: [89193446]|"}
+{"value":"PubMed"}
+{"value":"Deville-Bonne D"}
+{"value":"b1779"}
+{"value":"type II pyruvate kinase"}
+{"value":"A higher degree of sequence homology exists between E.coli\nand eucaryotic enzymes than betwen E. coli and the thermophilic bacterial\nenzyme |CITS:[85257641]|.  Mutant exhibits a growth defect and also exhibits \nincreased aggregation and lysis that are rescued by high-salt media |CITS: [9260967]|.\n\nRegulation has been described |CITS: [12672900]|.  The regulation of the fkpA, gapA, and hslT genes is affected by evolution under conditions of chronic heat stress |CITS: [12672900]|."}
+{"value":"There are 2 genes, pykA and pykF, for 2 isozymes"}
+{"value":"CML"}
+{"value":"1.0"}
+{"value":"DHAP"}
+{"value":"glycerate 2-phosphate"}
+{"value":"MLQVYLVRHGETQWNAERRIQGQSDSPLTAKGEQQAMQVATRAKELGITHIISSDLGRTRRTAEIIAQACGCDIIFDSRLRELNMGVLEKRHIDSLTEEEENWRRQLVNGTVDGRIPEGESMQELSDRVNAALESCRDLPQGSRPLLVSHGIALGCLVSTILGLPAWAERRLRLRNCSISRVDYQESLWLASGWVVETAGDISHLDAPALDELQR"}
+{"value":"INHIBITION"}
+{"value":"J Bacteriol 1997;179(16);5218-21"}
+{"value":"pyruvate kinase"}
+{"value":"PIR"}
+{"value":"WH Freeman and Co., 3rd edition, New York, 1988"}
+{"value":"The Enzymes, Vol.XIII Academic Press, New York 1976;3rd Edition"}
+{"value":"fructose-6-p-1-kinase"}
+{"value":"CAS"}
+{"value":"Garel JR"}
+{"value":"b1723"}
+{"value":"Eur J Biochem 1990;189(3);487-92"}
+{"value":"1832014"}
+{"value":"SWISS-MODEL"}
+{"value":"172.074"}
+{"value":"pyruvate"}
+{"value":"Winkler ME"}
+{"value":"D-phosphoglycerate 2,3-phosphomutase"}
+{"value":"MSKIVKIIGREIIDSRGNPTVEAEVHLEGGFVGMAAAPSGASTGSREALELRDGDKSRFLGKGVTKAVAAVNGPIAQALIGKDAKDQAGIDKIMIDLDGTENKSKFGANAILAVSLANAKAAAAAKGMPLYEHIAELNGTPGKYSMPVPMMNIINGGEHADNNVDIQEFMIQPVGAKTVKEAIRMGSEVFHHLAKVLKAKGMNTAVGDEGGYAPNLGSNAEALAVIAEAVKAAGYELGKDITLAMDCAASEFYKDGKYVLAGEGNKAFTSEEFTHFLEELTKQYPIVSIEDGLDESDWDGFAYQTKVLGDKIQLVGDDLFVTNTKILKEGIEKGIANSILIKFNQIGSLTETLAAIKMAKDAGYTAVISHRSGETEDATIADLAVGTAAGQIKTGSMSRSDRVAKYNQLIRIEEALGEKAPYNGRKEIKGQA"}
+{"value":"4942326"}
+{"value":"E. coli contains three phosphoglycerate mutases.\nTwo are 2,3-bisphosphoglyerate-dependent enzymes,\nencoded by the gpmA and gpmB genes. The third is a\n2,3-bisphosphoglyerate-independent enzyme encoded\nby the pgmI gene.   |CITS: [99364512]| "}
+{"value":"phosphoglycerate phosphomutase 2"}
+{"value":"YIBO-MONOMER"}
+{"value":"INHIBITION-ALLOSTERIC"}
+{"value":"2553-59-5"}
+{"value":"ppG"}
+{"value":"2990926"}
+{"value":"Fba"}
+{"value":"ACTIVATION-NONALLOSTERIC"}
+{"value":"Ortholog"}
+{"value":"P71295"}
+{"value":"Eur J Biochem 1985;150(1);61-6"}
+{"value":"EcoO157Cyc"}
+{"value":"2531001"}
+{"value":"REVERSIBLE"}
+{"value":"260.137"}
+{"value":"coenzyme I"}
+{"value":"E. coli contains three phosphoglycerate mutases.\nTwo are 2,3-bisphosphoglycerate-dependent enzymes,\nencoded by the gpmA and gpmB genes. The third is a\n2,3-bisphosphoglycerate-independent enzyme encoded\nby the pgmI gene.  The two cofactor-dependent enzymes\nare similar in sequence while the cofactor-independent \nenzyme is unrelated. The cofactor-dependent enzymes\nhave ten times higher specific activity compared to the\ncofactor-independent enzyme.  |CITS: [99364512]| "}
+{"value":"phosphoglyceroyl-P"}
+{"value":"SWISS-PROT"}
+{"value":"di-OH-acetone-P"}
+{"value":"PGAM, cofactor independent"}
+{"value":"&alpha;-D-glucose-6-phosphate"}
+{"value":"ACTIVATION"}
+{"value":"Ald"}
+{"value":"2-PHOSPHOGLYCERATE DEHYDRATASE"}
+{"value":"phosphoglycerate mutase, cofactor independent"}
+{"value":"NAD-ox"}
+{"value":"3-phosphoglyceroyl-phosphate"}
+{"value":"4.0"}
+{"value":"Steady-state fluorescence of Escherichia coli phosphofructokinase reveals a regulatory role for ATP."}
+{"value":"adenosine 5'-pyrophosphate"}
+{"value":"P31217"}
+{"value":"TPI"}
+{"value":"2,3-diphospho-D-glycerate"}
+{"value":"P-enol-pyruvate"}
+{"value":"6-phosphofructokinase-2"}
+{"value":"fructose-1,6-bisphosphate"}
+{"value":"taxon"}
+{"value":"triosephosphate dehydrogenase"}
+{"value":"G7E-3-MONOMER"}
+{"value":"ACTIVATION-ALLOSTERIC"}
+{"value":"Branlant G"}
+{"value":"Eur J Biochem 1981;117(3);569-74"}
+{"value":"enolase"}
+{"value":"P08324"}
+{"value":" <cml>  <molecule id=\"DPG\" title=\"3-phospho-D-glyceroyl-phosphate\" dictRef=\"dictDPG\">\n   <atomArray>\n    <atom id=\"DPG-atom1\" elementType=\"C\" x2=\"-0.02174\" y2=\"-0.73602\"/>\n    <atom id=\"DPG-atom2\" elementType=\"P\" x2=\"0.73292\" y2=\"-0.48137\"/>\n    <atom id=\"DPG-atom3\" elementType=\"O\" x2=\"0.73292\" y2=\"-0.21739\"/>\n    <atom id=\"DPG-atom4\" elementType=\"P\" x2=\"-0.73602\" y2=\"-0.48137\"/>\n    <atom id=\"DPG-atom5\" elementType=\"O\" x2=\"0.49379\" y2=\"-0.48137\"/>\n    <atom id=\"DPG-atom6\" elementType=\"O\" x2=\"-0.73602\" y2=\"-0.21739\"/>\n    <atom id=\"DPG-atom7\" elementType=\"O\" x2=\"-0.52484\" y2=\"-0.48137\"/>\n    <atom id=\"DPG-atom8\" elementType=\"O\" x2=\"-0.02174\" y2=\"-1.0\"/>\n    <atom id=\"DPG-atom9\" elementType=\"C\" x2=\"-0.25776\" y2=\"-0.48137\"/>\n    <atom id=\"DPG-atom10\" elementType=\"O\" x2=\"0.99689\" y2=\"-0.48137\"/>\n    <atom id=\"DPG-atom11\" elementType=\"O\" x2=\"-0.25776\" y2=\"-0.21739\"/>\n    <atom id=\"DPG-atom12\" elementType=\"O\" x2=\"-0.73602\" y2=\"-0.74534\"/>\n    <atom id=\"DPG-atom13\" elementType=\"O\" x2=\"0.73292\" y2=\"-0.74534\"/>\n    <atom id=\"DPG-atom14\" elementType=\"O\" x2=\"-1.0\" y2=\"-0.48137\"/>\n    <atom id=\"DPG-atom15\" elementType=\"C\" x2=\"0.21739\" y2=\"-0.48137\"/>\n   </atomArray>\n   <bondArray>\n    <bond id=\"DPG-bond1\" atomRefs=\"DPG-atom15 DPG-atom5\" order=\"1\"/>\n    <bond id=\"DPG-bond2\" atomRefs=\"DPG-atom9 DPG-atom1\" order=\"1\"/>\n    <bond id=\"DPG-bond3\" atomRefs=\"DPG-atom9 DPG-atom11\" order=\"2\"/>\n    <bond id=\"DPG-bond4\" atomRefs=\"DPG-atom7 DPG-atom9\" order=\"1\"/>\n    <bond id=\"DPG-bond5\" atomRefs=\"DPG-atom5 DPG-atom2\" order=\"1\"/>\n    <bond id=\"DPG-bond6\" atomRefs=\"DPG-atom4 DPG-atom7\" order=\"1\"/>\n    <bond id=\"DPG-bond7\" atomRefs=\"DPG-atom4 DPG-atom6\" order=\"1\"/>\n    <bond id=\"DPG-bond8\" atomRefs=\"DPG-atom4 DPG-atom12\" order=\"1\"/>\n    <bond id=\"DPG-bond9\" atomRefs=\"DPG-atom4 DPG-atom14\" order=\"2\"/>\n    <bond id=\"DPG-bond10\" atomRefs=\"DPG-atom2 DPG-atom3\" order=\"1\"/>\n    <bond id=\"DPG-bond11\" atomRefs=\"DPG-atom2 DPG-atom13\" order=\"1\"/>\n    <bond id=\"DPG-bond12\" atomRefs=\"DPG-atom2 DPG-atom10\" order=\"2\"/>\n    <bond id=\"DPG-bond13\" atomRefs=\"DPG-atom1 DPG-atom15\" order=\"1\"/>\n    <bond id=\"DPG-bond14\" atomRefs=\"DPG-atom1 DPG-atom8\" order=\"1\"/>\n   </bondArray>\n   <formula concise=\"C 3 H 8 O 10 P 2\" formalCharge=\"0\"/>\n   <float title=\"molecularWeight\" units=\"g/mol\">266.038</float>\n   <string title=\"smiles\">C(OP(O)(O)=O)(=O)C(O)COP(O)(O)=O</string>\n  </molecule>\n </cml>"}
+{"value":"B2779"}
+{"value":"6456900"}
+{"value":"B4395"}
+{"value":"88.063"}
+{"value":"Biochemical characterization of gapB-encoded erythrose 4-phosphate dehydrogenase of Escherichia coli K-12 and its possible role in pyridoxal 5'-phosphate biosynthesis."}
+{"value":"glyceraldehyde 3-phosphate dehydrogenase-A complex"}
+{"value":"RefSeq"}
+{"value":"P36942"}
+{"value":"Pgk"}
+{"value":"PHOSPHOGLUCOISOMERASE"}
+{"value":"Eur J Biochem 1985;149(2);363-73"}
+{"value":"fructose bisphosphate aldolase class I"}
+{"value":"2124629"}
+{"value":"dihydroxyacetone-P"}
+{"value":"2-phosphoglycerate"}
+{"value":"fructose-1,6-diphosphate"}
+{"value":"PHOSPHOGLYCERATE PHOSPHOMUTASE"}
+{"value":"H"}
+{"value":"2-phospho-D glycerate phosphotransferase"}
+{"value":"1978"}
+{"value":"b4395"}
+{"value":"1981"}
+{"value":"5.4.2.1"}
+{"value":"P21599"}
+{"value":"3158524"}
+{"value":"HPO<SUB>4</SUB><SUP>2-</SUP>"}
+{"value":"2.0"}
+{"value":"Zhao G"}
+{"value":"Regulation has been described |CITS: [11101675]|.  Transcription is regulated by Fur |CITS: [11101675]|."}
+{"value":"53-84-9"}
+{"value":"MKKTKIVCTIGPKTESEEMLAKMLDAGMNVMRLNFSHGDYAEHGQRIQNLRNVMSKTGKTAAILLDTKGPEIRTMKLEGGNDVSLKAGQTFTFTTDKSVIGNSEMVAVTYEGFTTDLSVGNTVLVDDGLIGMEVTAIEGNKVICKVLNNGDLGENKGVNLPGVSIALPALAEKDKQDLIFGCEQGVDFVAASFIRKRSDVIEIREHLKAHGGENIHIISKIENQEGLNNFDEILEASDGIMVARGDLGVEIPVEEVIFAQKMMIEKCIRARKVVITATQMLDSMIKNPRPTRAEAGDVANAILDGTDAVMLSGESAKGKYPLEAVSIMATICERTDRVMNSRLEFNNDNRKLRITEAVCRGAVETAEKLDAPLIVVATQGGKSARAVRKYFPDATILALTTNEKTAHQLVLSKGVVPQLVKEITSTDDFYRLGKELALQSGLAHKGDVVVMVSGALVPSGTTNTASVHVL"}
+{"value":"427.203"}
+{"value":"Characterization of Escherichia coli strains with gapA and gapB genes deleted."}
+{"value":"TRIOSEPHOSPHATE MUTASE"}
+{"value":"DhnA"}
+{"value":"DPNH"}
+{"value":"magnesium ion"}
+{"value":"2549364"}
+{"value":" <cml>  <molecule id=\"PROTON\" title=\"H+\" dictRef=\"dictPROTON\">\n   <atomArray>\n    <atom id=\"PROTON-atom1\" elementType=\"H\" x2=\"-1.0\" y2=\"-1.0\" formalCharge=\"1\"/>\n   </atomArray>\n   <bondArray>\n   </bondArray>\n   <formula concise=\"H 1\" formalCharge=\"1\"/>\n   <float title=\"molecularWeight\" units=\"g/mol\">1.008</float>\n   <string title=\"smiles\">[H+1]</string>\n  </molecule>\n </cml>"}
+{"value":"J Mol Evol 1990;31(5);383-8"}
+{"value":"phosphoenol transphosphorylase"}
+{"value":"D-glucose-6-phosphate"}
+{"value":"b3916"}
+{"value":" <cml>  <molecule id=\"ATP\" title=\"ATP\" dictRef=\"dictATP\">\n   <atomArray>\n    <atom id=\"ATP-atom1\" elementType=\"C\" x2=\"0.9971347\" y2=\"-0.16905439\"/>\n    <atom id=\"ATP-atom2\" elementType=\"P\" x2=\"-0.4641834\" y2=\"-0.68767905\"/>\n    <atom id=\"ATP-atom3\" elementType=\"O\" x2=\"-1.0\" y2=\"-0.68767905\"/>\n    <atom id=\"ATP-atom4\" elementType=\"N\" x2=\"0.8767909\" y2=\"-0.022922575\"/>\n    <atom id=\"ATP-atom5\" elementType=\"O\" x2=\"-0.12320912\" y2=\"-0.5071633\"/>\n    <atom id=\"ATP-atom6\" elementType=\"H\" x2=\"0.5616046\" y2=\"-0.8538682\"/>\n    <atom id=\"ATP-atom7\" elementType=\"H\" x2=\"0.6418339\" y2=\"-0.7851003\"/>\n    <atom id=\"ATP-atom8\" elementType=\"O\" x2=\"-0.12320912\" y2=\"-0.8653295\"/>\n    <atom id=\"ATP-atom9\" elementType=\"O\" x2=\"-0.4641834\" y2=\"-0.8653295\"/>\n    <atom id=\"ATP-atom10\" elementType=\"C\" x2=\"0.5616046\" y2=\"-0.7449857\"/>\n    <atom id=\"ATP-atom11\" elementType=\"N\" x2=\"0.8939829\" y2=\"-0.3409742\"/>\n    <atom id=\"ATP-atom12\" elementType=\"C\" x2=\"0.6418339\" y2=\"-0.89111745\"/>\n    <atom id=\"ATP-atom13\" elementType=\"O\" x2=\"-0.4641834\" y2=\"-0.5071633\"/>\n    <atom id=\"ATP-atom14\" elementType=\"C\" x2=\"0.8939829\" y2=\"-0.739255\"/>\n    <atom id=\"ATP-atom15\" elementType=\"C\" x2=\"0.82234967\" y2=\"-0.89111745\"/>\n    <atom id=\"ATP-atom16\" elementType=\"N\" x2=\"0.4068768\" y2=\"-0.10315186\"/>\n    <atom id=\"ATP-atom17\" elementType=\"C\" x2=\"0.4068768\" y2=\"-0.29226357\"/>\n    <atom id=\"ATP-atom18\" elementType=\"N\" x2=\"0.5587393\" y2=\"-0.3925501\"/>\n    <atom id=\"ATP-atom19\" elementType=\"N\" x2=\"0.5587393\" y2=\"0.17478514\"/>\n    <atom id=\"ATP-atom20\" elementType=\"O\" x2=\"0.82234967\" y2=\"-1.0\"/>\n    <atom id=\"ATP-atom21\" elementType=\"C\" x2=\"0.72206306\" y2=\"-0.10315186\"/>\n    <atom id=\"ATP-atom22\" elementType=\"C\" x2=\"0.72206306\" y2=\"-0.29226357\"/>\n    <atom id=\"ATP-atom23\" elementType=\"C\" x2=\"0.5587393\" y2=\"-0.0028653145\"/>\n    <atom id=\"ATP-atom24\" elementType=\"O\" x2=\"0.6418339\" y2=\"-1.0\"/>\n    <atom id=\"ATP-atom25\" elementType=\"P\" x2=\"-0.12320912\" y2=\"-0.68767905\"/>\n    <atom id=\"ATP-atom26\" elementType=\"H\" x2=\"0.82234967\" y2=\"-0.7851003\"/>\n    <atom id=\"ATP-atom27\" elementType=\"O\" x2=\"-0.81948423\" y2=\"-0.8653295\"/>\n    <atom id=\"ATP-atom28\" elementType=\"H\" x2=\"0.8939829\" y2=\"-0.8481375\"/>\n    <atom id=\"ATP-atom29\" elementType=\"C\" x2=\"0.36389685\" y2=\"-0.68767905\"/>\n    <atom id=\"ATP-atom30\" elementType=\"O\" x2=\"0.7306591\" y2=\"-0.66762173\"/>\n    <atom id=\"ATP-atom31\" elementType=\"O\" x2=\"-0.29226357\" y2=\"-0.68767905\"/>\n    <atom id=\"ATP-atom32\" elementType=\"O\" x2=\"-0.81948423\" y2=\"-0.5071633\"/>\n    <atom id=\"ATP-atom33\" elementType=\"O\" x2=\"0.05157602\" y2=\"-0.68767905\"/>\n    <atom id=\"ATP-atom34\" elementType=\"P\" x2=\"-0.81948423\" y2=\"-0.68767905\"/>\n    <atom id=\"ATP-atom35\" elementType=\"O\" x2=\"-0.63610315\" y2=\"-0.68767905\"/>\n   </atomArray>\n   <bondArray>\n    <bond id=\"ATP-bond1\" atomRefs=\"ATP-atom35 ATP-atom2\" order=\"1\"/>\n    <bond id=\"ATP-bond2\" atomRefs=\"ATP-atom34 ATP-atom35\" order=\"1\"/>\n    <bond id=\"ATP-bond3\" atomRefs=\"ATP-atom33 ATP-atom29\" order=\"1\"/>\n    <bond id=\"ATP-bond4\" atomRefs=\"ATP-atom32 ATP-atom34\" order=\"2\"/>\n    <bond id=\"ATP-bond5\" atomRefs=\"ATP-atom31 ATP-atom25\" order=\"1\"/>\n    <bond id=\"ATP-bond6\" atomRefs=\"ATP-atom30 ATP-atom14\" order=\"1\"/>\n    <bond id=\"ATP-bond7\" atomRefs=\"ATP-atom29 ATP-atom10\" order=\"1\"/>\n    <bond id=\"ATP-bond8\" atomRefs=\"ATP-atom28 ATP-atom14\" order=\"1\"/>\n    <bond id=\"ATP-bond9\" atomRefs=\"ATP-atom27 ATP-atom34\" order=\"1\"/>\n    <bond id=\"ATP-bond10\" atomRefs=\"ATP-atom26 ATP-atom15\" order=\"1\"/>\n    <bond id=\"ATP-bond11\" atomRefs=\"ATP-atom25 ATP-atom33\" order=\"1\"/>\n    <bond id=\"ATP-bond12\" atomRefs=\"ATP-atom24 ATP-atom12\" order=\"1\"/>\n    <bond id=\"ATP-bond13\" atomRefs=\"ATP-atom23 ATP-atom16\" order=\"A\"/>\n    <bond id=\"ATP-bond14\" atomRefs=\"ATP-atom22 ATP-atom21\" order=\"A\"/>\n    <bond id=\"ATP-bond15\" atomRefs=\"ATP-atom21 ATP-atom4\" order=\"A\"/>\n    <bond id=\"ATP-bond16\" atomRefs=\"ATP-atom21 ATP-atom23\" order=\"A\"/>\n    <bond id=\"ATP-bond17\" atomRefs=\"ATP-atom20 ATP-atom15\" order=\"1\"/>\n    <bond id=\"ATP-bond18\" atomRefs=\"ATP-atom19 ATP-atom23\" order=\"1\"/>\n    <bond id=\"ATP-bond19\" atomRefs=\"ATP-atom18 ATP-atom22\" order=\"A\"/>\n    <bond id=\"ATP-bond20\" atomRefs=\"ATP-atom17 ATP-atom18\" order=\"A\"/>\n    <bond id=\"ATP-bond21\" atomRefs=\"ATP-atom16 ATP-atom17\" order=\"A\"/>\n    <bond id=\"ATP-bond22\" atomRefs=\"ATP-atom14 ATP-atom15\" order=\"1\"/>\n    <bond id=\"ATP-bond23\" atomRefs=\"ATP-atom14 ATP-atom11\" order=\"1\"/>\n    <bond id=\"ATP-bond24\" atomRefs=\"ATP-atom13 ATP-atom2\" order=\"2\"/>\n    <bond id=\"ATP-bond25\" atomRefs=\"ATP-atom12 ATP-atom15\" order=\"1\"/>\n    <bond id=\"ATP-bond26\" atomRefs=\"ATP-atom11 ATP-atom22\" order=\"A\"/>\n    <bond id=\"ATP-bond27\" atomRefs=\"ATP-atom10 ATP-atom12\" order=\"1\"/>\n    <bond id=\"ATP-bond28\" atomRefs=\"ATP-atom10 ATP-atom30\" order=\"1\"/>\n    <bond id=\"ATP-bond29\" atomRefs=\"ATP-atom9 ATP-atom2\" order=\"1\"/>\n    <bond id=\"ATP-bond30\" atomRefs=\"ATP-atom8 ATP-atom25\" order=\"1\"/>\n    <bond id=\"ATP-bond31\" atomRefs=\"ATP-atom7 ATP-atom12\" order=\"1\"/>\n    <bond id=\"ATP-bond32\" atomRefs=\"ATP-atom6 ATP-atom10\" order=\"1\"/>\n    <bond id=\"ATP-bond33\" atomRefs=\"ATP-atom5 ATP-atom25\" order=\"2\"/>\n    <bond id=\"ATP-bond34\" atomRefs=\"ATP-atom4 ATP-atom1\" order=\"A\"/>\n    <bond id=\"ATP-bond35\" atomRefs=\"ATP-atom3 ATP-atom34\" order=\"1\"/>\n    <bond id=\"ATP-bond36\" atomRefs=\"ATP-atom2 ATP-atom31\" order=\"1\"/>\n    <bond id=\"ATP-bond37\" atomRefs=\"ATP-atom1 ATP-atom11\" order=\"A\"/>\n   </bondArray>\n   <formula concise=\"C 10 H 16 N 5 O 13 P 3\" formalCharge=\"-4\"/>\n   <float title=\"molecularWeight\" units=\"g/mol\">507.183</float>\n   <string title=\"smiles\">[CH]3(n1(c2(c(nc1)c(N)ncn2)))(O[CH]([CH](O)[CH](O)3)COP(=O)(O)OP(O)(=O)OP(O)(=O)O)</string>\n  </molecule>\n </cml>"}
+{"value":"citric acid"}
+{"value":"dihydrodiphosphopyridine nucleotide"}
+{"value":"NP_417400"}
+{"value":"B2926"}
+{"value":"1DOS"}
+{"value":"D-Glycerate 3-phosphate"}
+{"value":"Gpm"}
+{"value":"pyruvate kinase II"}
+{"value":"Shirakihara Y"}
+{"value":"Evans PR"}
+{"value":"ATP"}
+{"value":"Role of the C-terminal region in the allosteric properties of Escherichia coli phosphofructokinase-1."}
+{"value":"Adv Enzymol Relat Areas Mol Biol 1979;48;193-244"}
+{"value":"B3919"}
+{"value":"1828369"}
+{"value":"guanosine-5'-diphosphate"}
+{"value":"adenosine-5'-triphosphate"}
+{"value":"triosephosphate isomerase"}
+{"value":"phosphoglycerate mutase 1"}
+{"value":"NP_416191"}
+{"value":"1PKY"}
+{"value":"orthophosphate"}
+{"value":"When E. coli K-12 is grown on C-3 carbon sources both classes of aldolase are \npresent.  However the Class I enzyme is present only under these conditions.  \nTherefore it is likely that the Class I enzyme is involved in gluconeogenesis\nand the class II enzyme in glycolysis. |CITS: [81000551]|\nThe class I enzymes function by imine formation between the\n substrate and a catalytically essential lysine residue in the active\n site, which acts to stabilize the intermediate carbanion. |CITS:[89193446]|\n They form a Schiff base betwen the E-amino group of a specific lysine\n residue in the active site and the carbonyl group of the substrate.\n This imine may be reduced by borohydride which therefore irreversibly\n inhibits class 1 aldolases in the presence of substrate. |CITS:[73229139]|\n The enzyme's activity was unaffected by EDTA, but it was inhibited by\n borohydride reduction in the presence of Fru-1,6-P2 or\n dihydroxyacetone phosphate.  Like mammalian aldolases, it cleaved\n fructose 1-phosphate, albeit slowly and had a low Km for Fru-1,6-P2.\n Its fructose 1,6 bisphosphate cleavage activity was greatly enhanced\n by citrate, PEP, 2-oxoglutarate and sn-glycerol 3-phosphate. Aldolase I\n is very efficient at Fru-1,6-P2 cleavage when fully activated.\n Only a limited range of metabolites has been tested  as\n possible activators. In contrast, its fructose 1-phosphate cleavage\n activity was unaffected by these compounds.  The enhancement\n exhibited a strong dependence on pH.\n These novel kinetic properties do not seem to be shared by any other\n fructose 1,6 bisphosphate aldolase. In view of its unusual properties,\n it is unlikely that aldolase I from E.coli is closely related to the\n class-1 aldolases that have been detected in several other prokaryotes,\n or to the typical class I enzymes from eukaryote. |CITS: [78165652]|"}
+{"value":"BPG-independent PGAM"}
+{"value":"fructose-6P"}
+{"value":"Wold F"}
+{"value":"citr"}
+{"value":"Oxidation-Reduction, Part C"}
+{"value":"1979"}
+{"value":"3-phospho-(R)-glycerate"}
+{"value":"Embden-Meyerhof pathway"}
+{"value":"Biochemistry 1991;30(23);5750-4"}
+{"value":"2-hydroxy-1,2,3-propanetricarboxylic acid"}
+{"value":"succ-S-CoA"}
+{"value":"MRHPLVMGNWKLNGSRHMVHELVSNLRKELAGVAGCAVAIAPPEMYIDMAKREAEGSHIMLGAQNVDLNLSGAFTGETSAAMLKDIGAQYIIIGHSERRTYHKESDELIAKKFAVLKEQGLTPVLCIGETEAENEAGKTEEVCARQIDAVLKTQGAAAFEGAVIAYEPVWAIGTGKSATPAQAQAVHKFIRDHIAKVDANIAEQVIIQYGGSVNASNAAELFAQPDIDGALVGGASLKADAFAVIVKAAEAAKQA"}
+{"value":"suc-coa"}
+{"value":"fructose bisphosphate aldolase class II"}
+{"value":"D-glycerol-3-phosphate"}
+{"value":"2-phospho-D-glycerate"}
+{"value":"Stribling D"}
+{"value":"Gene 1984;28(3);337-42"}
+{"value":"phosphate"}
+{"value":"GAPA-MONOMER"}
+{"value":"P06977"}
+{"value":"Branlant C"}
+{"value":"186.058"}
+{"value":" <cml>  <molecule id=\"PHOSPHO-ENOL-PYRUVATE\" title=\"phosphoenolpyruvate\" dictRef=\"dictPHOSPHO-ENOL-PYRUVATE\">\n   <atomArray>\n    <atom id=\"PHOSPHO-ENOL-PYRUVATE-atom1\" elementType=\"O\" x2=\"-0.57576\" y2=\"-0.15789\"/>\n    <atom id=\"PHOSPHO-ENOL-PYRUVATE-atom2\" elementType=\"O\" x2=\"0.24721\" y2=\"0.33652\"/>\n    <atom id=\"PHOSPHO-ENOL-PYRUVATE-atom3\" elementType=\"O\" x2=\"-1.0\" y2=\"-0.57576\"/>\n    <atom id=\"PHOSPHO-ENOL-PYRUVATE-atom4\" elementType=\"C\" x2=\"-0.57576\" y2=\"0.26635\"/>\n    <atom id=\"PHOSPHO-ENOL-PYRUVATE-atom5\" elementType=\"C\" x2=\"-0.9075\" y2=\"0.52791\"/>\n    <atom id=\"PHOSPHO-ENOL-PYRUVATE-atom6\" elementType=\"O\" x2=\"-0.15152\" y2=\"-0.57576\"/>\n    <atom id=\"PHOSPHO-ENOL-PYRUVATE-atom7\" elementType=\"O\" x2=\"-0.57576\" y2=\"-1.0\"/>\n    <atom id=\"PHOSPHO-ENOL-PYRUVATE-atom8\" elementType=\"O\" x2=\"-0.10686\" y2=\"0.99681\"/>\n    <atom id=\"PHOSPHO-ENOL-PYRUVATE-atom9\" elementType=\"P\" x2=\"-0.57576\" y2=\"-0.57576\"/>\n    <atom id=\"PHOSPHO-ENOL-PYRUVATE-atom10\" elementType=\"C\" x2=\"-0.10686\" y2=\"0.57257\"/>\n   </atomArray>\n   <bondArray>\n    <bond id=\"PHOSPHO-ENOL-PYRUVATE-bond1\" atomRefs=\"PHOSPHO-ENOL-PYRUVATE-atom10 PHOSPHO-ENOL-PYRUVATE-atom4\" order=\"1\"/>\n    <bond id=\"PHOSPHO-ENOL-PYRUVATE-bond2\" atomRefs=\"PHOSPHO-ENOL-PYRUVATE-atom8 PHOSPHO-ENOL-PYRUVATE-atom10\" order=\"2\"/>\n    <bond id=\"PHOSPHO-ENOL-PYRUVATE-bond3\" atomRefs=\"PHOSPHO-ENOL-PYRUVATE-atom7 PHOSPHO-ENOL-PYRUVATE-atom9\" order=\"2\"/>\n    <bond id=\"PHOSPHO-ENOL-PYRUVATE-bond4\" atomRefs=\"PHOSPHO-ENOL-PYRUVATE-atom6 PHOSPHO-ENOL-PYRUVATE-atom9\" order=\"1\"/>\n    <bond id=\"PHOSPHO-ENOL-PYRUVATE-bond5\" atomRefs=\"PHOSPHO-ENOL-PYRUVATE-atom5 PHOSPHO-ENOL-PYRUVATE-atom4\" order=\"2\"/>\n    <bond id=\"PHOSPHO-ENOL-PYRUVATE-bond6\" atomRefs=\"PHOSPHO-ENOL-PYRUVATE-atom4 PHOSPHO-ENOL-PYRUVATE-atom1\" order=\"1\"/>\n    <bond id=\"PHOSPHO-ENOL-PYRUVATE-bond7\" atomRefs=\"PHOSPHO-ENOL-PYRUVATE-atom3 PHOSPHO-ENOL-PYRUVATE-atom9\" order=\"1\"/>\n    <bond id=\"PHOSPHO-ENOL-PYRUVATE-bond8\" atomRefs=\"PHOSPHO-ENOL-PYRUVATE-atom2 PHOSPHO-ENOL-PYRUVATE-atom10\" order=\"1\"/>\n    <bond id=\"PHOSPHO-ENOL-PYRUVATE-bond9\" atomRefs=\"PHOSPHO-ENOL-PYRUVATE-atom1 PHOSPHO-ENOL-PYRUVATE-atom9\" order=\"1\"/>\n   </bondArray>\n   <formula concise=\"C 3 H 5 O 6 P 1\" formalCharge=\"0\"/>\n   <float title=\"molecularWeight\" units=\"g/mol\">168.043</float>\n   <string title=\"smiles\">C=C(C(=O)O)OP(O)(=O)O</string>\n  </molecule>\n </cml>"}
+{"value":"3-phospho-glyceric acid"}
+{"value":"fructose-1,6-bisphosphate triosephosphate lyase"}
+{"value":"MTIKVGINGFGRIGRIVFRAAQKRSDIEIVAINDLLDADYMAYMLKYDSTHGRFDGTVEVKDGHLIVNGKKIRVTAERDPANLKWDEVGVDVVAEATGLFLTDETARKHITAGAKKVVMTGPSKDNTPMFVKGANFDKYAGQDIVSNASCTTNCLAPLAKVINDNFGIIEGLMTTVHATTATQKTVDGPSHKDWRGGRGASQNIIPSSTGAAKAVGKVLPELNGKLTGMAFRVPTPNVSVVDLTVRLEKAATYEQIKAAVKAAAEGEMKGVLGYTEDDVVSTDFNGEVCTSVFDAKAGIALNDNFVKLVSWYDNETGYSNKVLDLIAHISK"}
+{"value":"P11665"}
+{"value":"Gottlieb LD"}
+{"value":"ENO-MONOMER"}
+{"value":"An activator only at low Mg<SUP>+2</SUP> and Ca<SUP>+2</SUP> concentrations,\notherwise it is an inhibitor.  |CITS: [83282602]| "}
+{"value":"A naturally occurring horizontal gene transfer from a eukaryote to a prokaryote."}
+{"value":"1985"}
+{"value":"b1676"}
+{"value":"P04790"}
+{"value":"2975709"}
+{"value":"phosphoglycerate mutase, 2,3-bisphosphoglycerate-independent"}
+{"value":"alpha-ketopropionic acid"}
+{"value":"acetylformic acid"}
+{"value":"Biochemistry"}
+{"value":"succinyl-S-coenzyme-A"}
+{"value":"Nucleotide sequence of gene pfkB encoding the minor phosphofructokinase of Escherichia coli K-12."}
+{"value":"glycerate 1,3-biphosphate"}
+{"value":" <cml>  <molecule id=\"PYRUVATE\" title=\"pyruvate\" dictRef=\"dictPYRUVATE\">\n   <atomArray>\n    <atom id=\"PYRUVATE-atom1\" elementType=\"C\" x2=\"0.36301\" y2=\"-0.2363\"/>\n    <atom id=\"PYRUVATE-atom2\" elementType=\"C\" x2=\"-1.0\" y2=\"-0.2774\"/>\n    <atom id=\"PYRUVATE-atom3\" elementType=\"O\" x2=\"-0.34247\" y2=\"0.87329\"/>\n    <atom id=\"PYRUVATE-atom4\" elementType=\"C\" x2=\"-0.34247\" y2=\"0.10959\"/>\n    <atom id=\"PYRUVATE-atom5\" elementType=\"O\" x2=\"0.36301\" y2=\"-1.0\"/>\n    <atom id=\"PYRUVATE-atom6\" elementType=\"O\" x2=\"0.99658\" y2=\"0.18836\"/>\n   </atomArray>\n   <bondArray>\n    <bond id=\"PYRUVATE-bond1\" atomRefs=\"PYRUVATE-atom6 PYRUVATE-atom1\" order=\"1\"/>\n    <bond id=\"PYRUVATE-bond2\" atomRefs=\"PYRUVATE-atom5 PYRUVATE-atom1\" order=\"2\"/>\n    <bond id=\"PYRUVATE-bond3\" atomRefs=\"PYRUVATE-atom4 PYRUVATE-atom1\" order=\"1\"/>\n    <bond id=\"PYRUVATE-bond4\" atomRefs=\"PYRUVATE-atom3 PYRUVATE-atom4\" order=\"2\"/>\n    <bond id=\"PYRUVATE-bond5\" atomRefs=\"PYRUVATE-atom2 PYRUVATE-atom4\" order=\"1\"/>\n   </bondArray>\n   <formula concise=\"C 3 H 4 O 3\" formalCharge=\"0\"/>\n   <float title=\"molecularWeight\" units=\"g/mol\">88.063</float>\n   <string title=\"smiles\">C(=O)(O)C(=O)C</string>\n  </molecule>\n </cml>"}
+{"value":"Regulatory properties of phosphofructokinase 2 from Escherichia coli."}
+{"value":"water"}
+{"value":"nicotinamide adenine dinucleotide"}
+{"value":"1989"}
+{"value":"iPGM"}
+{"value":" <cml>  <molecule id=\"Pi\" title=\"phosphate\" dictRef=\"dictPi\">\n   <atomArray>\n    <atom id=\"Pi-atom1\" elementType=\"P\" x2=\"-0.00166\" y2=\"-0.00166\"/>\n    <atom id=\"Pi-atom2\" elementType=\"O\" x2=\"0.99667\" y2=\"-0.00166\" formalCharge=\"-1\"/>\n    <atom id=\"Pi-atom3\" elementType=\"O\" x2=\"-0.00166\" y2=\"0.99667\" formalCharge=\"-1\"/>\n    <atom id=\"Pi-atom4\" elementType=\"O\" x2=\"-0.00166\" y2=\"-1.0\" formalCharge=\"-1\"/>\n    <atom id=\"Pi-atom5\" elementType=\"O\" x2=\"-1.0\" y2=\"-0.00166\"/>\n   </atomArray>\n   <bondArray>\n    <bond id=\"Pi-bond1\" atomRefs=\"Pi-atom5 Pi-atom1\" order=\"2\"/>\n    <bond id=\"Pi-bond2\" atomRefs=\"Pi-atom4 Pi-atom1\" order=\"1\"/>\n    <bond id=\"Pi-bond3\" atomRefs=\"Pi-atom3 Pi-atom1\" order=\"1\"/>\n    <bond id=\"Pi-bond4\" atomRefs=\"Pi-atom2 Pi-atom1\" order=\"1\"/>\n   </bondArray>\n   <formula concise=\"O 4 P 1\" formalCharge=\"-3\"/>\n   <float title=\"molecularWeight\" units=\"g/mol\">94.971</float>\n   <string title=\"smiles\">P([O-1])([O-1])(=O)[O-1]</string>\n  </molecule>\n </cml>"}
+{"value":"Berger SA"}
+{"value":"1,3-bis-phosphoglycerate"}
+{"value":"D-fructose-1,6-bisphosphate"}
+{"value":"Pease AJ"}
+{"value":"NAD-reduced"}
+{"value":"2-oxo-propionic acid"}
+{"value":"NP_417259"}
+{"value":"GAPDH-A"}
+{"value":"adenosine-5'-phosphate"}
+{"value":"1GAE"}
+{"value":"PgmI"}
+{"value":"Serre MC"}
+{"value":"57-03-4"}
+{"value":"glycolysis I"}
+{"value":"NP_418069"}
+{"value":"14265-44-2"}
+{"value":"1997"}
+{"value":"sn-glycerol-3-phosphate"}
+{"value":"glyceraldehyde-3-phosphate"}
+{"value":"b2779"}
+{"value":"NP_418354"}
+{"value":"PfkB"}
+{"value":"pyruvate phosphorylation"}
+{"value":"24.305"}
+{"value":"1995"}
+{"value":"P06998"}
+{"value":"GpmC"}
+{"value":"Teschner W"}
+{"value":"2-oxopropanoate"}
+{"value":"This enzyme is an isozyme with phosphofructokinase-1. The\nnucleotide sequences of the genes are not similar.|CITS: [85203917]|"}
+{"value":"F"}
+{"value":" <cml>  <molecule id=\"AMP\" title=\"AMP\" dictRef=\"dictAMP\">\n   <atomArray>\n    <atom id=\"AMP-atom1\" elementType=\"O\" x2=\"0.45706\" y2=\"-1.0\"/>\n    <atom id=\"AMP-atom2\" elementType=\"O\" x2=\"0.25153\" y2=\"0.00307\"/>\n    <atom id=\"AMP-atom3\" elementType=\"C\" x2=\"0.41718\" y2=\"-0.2362\"/>\n    <atom id=\"AMP-atom4\" elementType=\"N\" x2=\"-1.0\" y2=\"-0.25767\"/>\n    <atom id=\"AMP-atom5\" elementType=\"N\" x2=\"-0.15951\" y2=\"-0.25767\"/>\n    <atom id=\"AMP-atom6\" elementType=\"H\" x2=\"0.56442\" y2=\"-0.32822\"/>\n    <atom id=\"AMP-atom7\" elementType=\"N\" x2=\"-0.16258\" y2=\"0.2454\"/>\n    <atom id=\"AMP-atom8\" elementType=\"C\" x2=\"0.70859\" y2=\"0.15031\"/>\n    <atom id=\"AMP-atom9\" elementType=\"C\" x2=\"-0.57055\" y2=\"-0.0184\"/>\n    <atom id=\"AMP-atom10\" elementType=\"C\" x2=\"0.42025\" y2=\"0.2454\"/>\n    <atom id=\"AMP-atom11\" elementType=\"C\" x2=\"0.70859\" y2=\"-0.14417\"/>\n    <atom id=\"AMP-atom12\" elementType=\"N\" x2=\"-0.57669\" y2=\"-0.49693\"/>\n    <atom id=\"AMP-atom13\" elementType=\"O\" x2=\"0.09509\" y2=\"-0.58282\"/>\n    <atom id=\"AMP-atom14\" elementType=\"C\" x2=\"-0.41718\" y2=\"0.41104\"/>\n    <atom id=\"AMP-atom15\" elementType=\"O\" x2=\"0.99693\" y2=\"-0.14417\"/>\n    <atom id=\"AMP-atom16\" elementType=\"O\" x2=\"0.98466\" y2=\"0.23006\"/>\n    <atom id=\"AMP-atom17\" elementType=\"C\" x2=\"-0.30061\" y2=\"-0.0184\"/>\n    <atom id=\"AMP-atom18\" elementType=\"C\" x2=\"-0.71166\" y2=\"-0.25767\"/>\n    <atom id=\"AMP-atom19\" elementType=\"P\" x2=\"0.26994\" y2=\"-0.78221\"/>\n    <atom id=\"AMP-atom20\" elementType=\"N\" x2=\"-0.67485\" y2=\"0.22086\"/>\n    <atom id=\"AMP-atom21\" elementType=\"H\" x2=\"0.42025\" y2=\"0.41718\"/>\n    <atom id=\"AMP-atom22\" elementType=\"C\" x2=\"-0.29755\" y2=\"-0.49693\"/>\n    <atom id=\"AMP-atom23\" elementType=\"O\" x2=\"0.5\" y2=\"-0.60736\"/>\n    <atom id=\"AMP-atom24\" elementType=\"C\" x2=\"0.09509\" y2=\"-0.33742\"/>\n    <atom id=\"AMP-atom25\" elementType=\"O\" x2=\"0.02761\" y2=\"-0.93865\"/>\n   </atomArray>\n   <bondArray>\n    <bond id=\"AMP-bond1\" atomRefs=\"AMP-atom25 AMP-atom19\" order=\"1\"/>\n    <bond id=\"AMP-bond2\" atomRefs=\"AMP-atom23 AMP-atom19\" order=\"2\"/>\n    <bond id=\"AMP-bond3\" atomRefs=\"AMP-atom22 AMP-atom5\" order=\"A\"/>\n    <bond id=\"AMP-bond4\" atomRefs=\"AMP-atom9 AMP-atom20\" order=\"A\"/>\n    <bond id=\"AMP-bond5\" atomRefs=\"AMP-atom20 AMP-atom14\" order=\"A\"/>\n    <bond id=\"AMP-bond6\" atomRefs=\"AMP-atom19 AMP-atom13\" order=\"1\"/>\n    <bond id=\"AMP-bond7\" atomRefs=\"AMP-atom18 AMP-atom12\" order=\"A\"/>\n    <bond id=\"AMP-bond8\" atomRefs=\"AMP-atom9 AMP-atom18\" order=\"A\"/>\n    <bond id=\"AMP-bond9\" atomRefs=\"AMP-atom7 AMP-atom17\" order=\"A\"/>\n    <bond id=\"AMP-bond10\" atomRefs=\"AMP-atom14 AMP-atom7\" order=\"A\"/>\n    <bond id=\"AMP-bond11\" atomRefs=\"AMP-atom13 AMP-atom24\" order=\"1\"/>\n    <bond id=\"AMP-bond12\" atomRefs=\"AMP-atom12 AMP-atom22\" order=\"A\"/>\n    <bond id=\"AMP-bond13\" atomRefs=\"AMP-atom11 AMP-atom15\" order=\"1\"/>\n    <bond id=\"AMP-bond14\" atomRefs=\"AMP-atom11 AMP-atom8\" order=\"1\"/>\n    <bond id=\"AMP-bond15\" atomRefs=\"AMP-atom10 AMP-atom21\" order=\"1\"/>\n    <bond id=\"AMP-bond16\" atomRefs=\"AMP-atom10 AMP-atom7\" order=\"1\"/>\n    <bond id=\"AMP-bond17\" atomRefs=\"AMP-atom17 AMP-atom9\" order=\"A\"/>\n    <bond id=\"AMP-bond18\" atomRefs=\"AMP-atom8 AMP-atom16\" order=\"1\"/>\n    <bond id=\"AMP-bond19\" atomRefs=\"AMP-atom8 AMP-atom10\" order=\"1\"/>\n    <bond id=\"AMP-bond20\" atomRefs=\"AMP-atom5 AMP-atom17\" order=\"A\"/>\n    <bond id=\"AMP-bond21\" atomRefs=\"AMP-atom4 AMP-atom18\" order=\"1\"/>\n    <bond id=\"AMP-bond22\" atomRefs=\"AMP-atom3 AMP-atom11\" order=\"1\"/>\n    <bond id=\"AMP-bond23\" atomRefs=\"AMP-atom3 AMP-atom6\" order=\"1\"/>\n    <bond id=\"AMP-bond24\" atomRefs=\"AMP-atom3 AMP-atom24\" order=\"1\"/>\n    <bond id=\"AMP-bond25\" atomRefs=\"AMP-atom3 AMP-atom2\" order=\"1\"/>\n    <bond id=\"AMP-bond26\" atomRefs=\"AMP-atom2 AMP-atom10\" order=\"1\"/>\n    <bond id=\"AMP-bond27\" atomRefs=\"AMP-atom1 AMP-atom19\" order=\"1\"/>\n   </bondArray>\n   <formula concise=\"C 10 H 14 N 5 O 7 P 1\" formalCharge=\"-2\"/>\n   <float title=\"molecularWeight\" units=\"g/mol\">347.224</float>\n   <string title=\"smiles\">[CH]1(O[CH](C(O)C(O)1)COP(=O)(O)O)n2(c3(c(nc2)c(N)ncn3))</string>\n  </molecule>\n </cml>"}
+{"value":"PHOSPHOHEXOSE ISOMERASE"}
+{"value":"DPN-ox"}
+{"value":" <cml>  <molecule id=\"SUC-COA\" title=\"succinyl-CoA\" dictRef=\"dictSUC-COA\">\n   <atomArray>\n    <atom id=\"SUC-COA-atom1\" elementType=\"C\" x2=\"0.88294\" y2=\"-0.23077\"/>\n    <atom id=\"SUC-COA-atom2\" elementType=\"N\" x2=\"-1.0\" y2=\"-0.14381\"/>\n    <atom id=\"SUC-COA-atom3\" elementType=\"C\" x2=\"0.8194\" y2=\"-0.35452\"/>\n    <atom id=\"SUC-COA-atom4\" elementType=\"C\" x2=\"-0.60535\" y2=\"0.11371\"/>\n    <atom id=\"SUC-COA-atom5\" elementType=\"N\" x2=\"0.60535\" y2=\"0.05017\"/>\n    <atom id=\"SUC-COA-atom6\" elementType=\"O\" x2=\"-0.86622\" y2=\"0.11371\"/>\n    <atom id=\"SUC-COA-atom7\" elementType=\"P\" x2=\"0.8194\" y2=\"-0.82274\"/>\n    <atom id=\"SUC-COA-atom8\" elementType=\"C\" x2=\"-0.86622\" y2=\"-0.06355\"/>\n    <atom id=\"SUC-COA-atom9\" elementType=\"O\" x2=\"0.8194\" y2=\"-0.46154\"/>\n    <atom id=\"SUC-COA-atom10\" elementType=\"C\" x2=\"0.98662\" y2=\"0.21405\"/>\n    <atom id=\"SUC-COA-atom11\" elementType=\"O\" x2=\"0.8194\" y2=\"-1.0\"/>\n    <atom id=\"SUC-COA-atom12\" elementType=\"N\" x2=\"0.45151\" y2=\"0.29097\"/>\n    <atom id=\"SUC-COA-atom13\" elementType=\"C\" x2=\"0.22408\" y2=\"-0.57525\"/>\n    <atom id=\"SUC-COA-atom14\" elementType=\"O\" x2=\"0.71572\" y2=\"-0.14047\"/>\n    <atom id=\"SUC-COA-atom15\" elementType=\"O\" x2=\"-0.66221\" y2=\"-0.41472\"/>\n    <atom id=\"SUC-COA-atom16\" elementType=\"N\" x2=\"-0.52843\" y2=\"-0.6689\"/>\n    <atom id=\"SUC-COA-atom17\" elementType=\"O\" x2=\"-0.31773\" y2=\"-0.04013\"/>\n    <atom id=\"SUC-COA-atom18\" elementType=\"C\" x2=\"0.08696\" y2=\"-0.67559\"/>\n    <atom id=\"SUC-COA-atom19\" elementType=\"O\" x2=\"0.48829\" y2=\"-0.39799\"/>\n    <atom id=\"SUC-COA-atom20\" elementType=\"C\" x2=\"0.48829\" y2=\"-0.57525\"/>\n    <atom id=\"SUC-COA-atom21\" elementType=\"O\" x2=\"0.21405\" y2=\"0.13712\"/>\n    <atom id=\"SUC-COA-atom22\" elementType=\"C\" x2=\"-0.66221\" y2=\"-0.59197\"/>\n    <atom id=\"SUC-COA-atom23\" elementType=\"H\" x2=\"0.8194\" y2=\"-0.24749\"/>\n    <atom id=\"SUC-COA-atom24\" elementType=\"C\" x2=\"0.58863\" y2=\"0.37793\"/>\n    <atom id=\"SUC-COA-atom25\" elementType=\"O\" x2=\"0.21405\" y2=\"-0.21739\"/>\n    <atom id=\"SUC-COA-atom26\" elementType=\"C\" x2=\"-0.60535\" y2=\"-0.06355\"/>\n    <atom id=\"SUC-COA-atom27\" elementType=\"N\" x2=\"0.88294\" y2=\"0.05686\"/>\n    <atom id=\"SUC-COA-atom28\" elementType=\"C\" x2=\"-0.60535\" y2=\"-0.2408\"/>\n    <atom id=\"SUC-COA-atom29\" elementType=\"O\" x2=\"0.8194\" y2=\"-0.62542\"/>\n    <atom id=\"SUC-COA-atom30\" elementType=\"O\" x2=\"-0.11371\" y2=\"0.13712\"/>\n    <atom id=\"SUC-COA-atom31\" elementType=\"H\" x2=\"0.61873\" y2=\"-0.24749\"/>\n    <atom id=\"SUC-COA-atom32\" elementType=\"C\" x2=\"-0.47492\" y2=\"-0.14381\"/>\n    <atom id=\"SUC-COA-atom33\" elementType=\"O\" x2=\"0.04013\" y2=\"-0.04013\"/>\n    <atom id=\"SUC-COA-atom34\" elementType=\"O\" x2=\"-0.11371\" y2=\"-0.21739\"/>\n    <atom id=\"SUC-COA-atom35\" elementType=\"O\" x2=\"0.99666\" y2=\"-0.82274\"/>\n    <atom id=\"SUC-COA-atom36\" elementType=\"S\" x2=\"-0.06355\" y2=\"-0.56522\"/>\n    <atom id=\"SUC-COA-atom37\" elementType=\"C\" x2=\"-0.20401\" y2=\"-0.6689\"/>\n    <atom id=\"SUC-COA-atom38\" elementType=\"O\" x2=\"0.64548\" y2=\"-0.65552\"/>\n    <atom id=\"SUC-COA-atom39\" elementType=\"C\" x2=\"0.7291\" y2=\"0.29766\"/>\n    <atom id=\"SUC-COA-atom40\" elementType=\"C\" x2=\"-0.35452\" y2=\"-0.57525\"/>\n    <atom id=\"SUC-COA-atom41\" elementType=\"O\" x2=\"0.08696\" y2=\"-0.85284\"/>\n    <atom id=\"SUC-COA-atom42\" elementType=\"C\" x2=\"0.35786\" y2=\"-0.66555\"/>\n    <atom id=\"SUC-COA-atom43\" elementType=\"O\" x2=\"0.38462\" y2=\"-0.04013\"/>\n    <atom id=\"SUC-COA-atom44\" elementType=\"C\" x2=\"-0.86957\" y2=\"-0.67559\"/>\n    <atom id=\"SUC-COA-atom45\" elementType=\"N\" x2=\"0.87291\" y2=\"0.3612\"/>\n    <atom id=\"SUC-COA-atom46\" elementType=\"H\" x2=\"0.55184\" y2=\"-0.33779\"/>\n    <atom id=\"SUC-COA-atom47\" elementType=\"P\" x2=\"0.21405\" y2=\"-0.04013\"/>\n    <atom id=\"SUC-COA-atom48\" elementType=\"C\" x2=\"0.7291\" y2=\"0.14047\"/>\n    <atom id=\"SUC-COA-atom49\" elementType=\"O\" x2=\"-0.74916\" y2=\"-0.32107\"/>\n    <atom id=\"SUC-COA-atom50\" elementType=\"P\" x2=\"-0.11371\" y2=\"-0.04013\"/>\n    <atom id=\"SUC-COA-atom51\" elementType=\"C\" x2=\"0.45151\" y2=\"0.13378\"/>\n    <atom id=\"SUC-COA-atom52\" elementType=\"C\" x2=\"-1.0\" y2=\"-0.59197\"/>\n    <atom id=\"SUC-COA-atom53\" elementType=\"C\" x2=\"-0.74916\" y2=\"-0.14381\"/>\n    <atom id=\"SUC-COA-atom54\" elementType=\"C\" x2=\"0.55184\" y2=\"-0.04013\"/>\n    <atom id=\"SUC-COA-atom55\" elementType=\"C\" x2=\"0.55184\" y2=\"-0.23077\"/>\n    <atom id=\"SUC-COA-atom56\" elementType=\"O\" x2=\"0.64214\" y2=\"-0.82274\"/>\n    <atom id=\"SUC-COA-atom57\" elementType=\"C\" x2=\"0.61873\" y2=\"-0.35452\"/>\n    <atom id=\"SUC-COA-atom58\" elementType=\"N\" x2=\"0.58863\" y2=\"0.55518\"/>\n    <atom id=\"SUC-COA-atom59\" elementType=\"H\" x2=\"0.88294\" y2=\"-0.33779\"/>\n   </atomArray>\n   <bondArray>\n    <bond id=\"SUC-COA-bond1\" atomRefs=\"SUC-COA-atom59 SUC-COA-atom1\" order=\"1\"/>\n    <bond id=\"SUC-COA-bond2\" atomRefs=\"SUC-COA-atom58 SUC-COA-atom24\" order=\"1\"/>\n    <bond id=\"SUC-COA-bond3\" atomRefs=\"SUC-COA-atom57 SUC-COA-atom29\" order=\"1\"/>\n    <bond id=\"SUC-COA-bond4\" atomRefs=\"SUC-COA-atom57 SUC-COA-atom3\" order=\"1\"/>\n    <bond id=\"SUC-COA-bond5\" atomRefs=\"SUC-COA-atom56 SUC-COA-atom7\" order=\"2\"/>\n    <bond id=\"SUC-COA-bond6\" atomRefs=\"SUC-COA-atom55 SUC-COA-atom14\" order=\"1\"/>\n    <bond id=\"SUC-COA-bond7\" atomRefs=\"SUC-COA-atom55 SUC-COA-atom57\" order=\"1\"/>\n    <bond id=\"SUC-COA-bond8\" atomRefs=\"SUC-COA-atom54 SUC-COA-atom55\" order=\"1\"/>\n    <bond id=\"SUC-COA-bond9\" atomRefs=\"SUC-COA-atom53 SUC-COA-atom26\" order=\"1\"/>\n    <bond id=\"SUC-COA-bond10\" atomRefs=\"SUC-COA-atom52 SUC-COA-atom2\" order=\"1\"/>\n    <bond id=\"SUC-COA-bond11\" atomRefs=\"SUC-COA-atom51 SUC-COA-atom5\" order=\"A\"/>\n    <bond id=\"SUC-COA-bond12\" atomRefs=\"SUC-COA-atom50 SUC-COA-atom33\" order=\"1\"/>\n    <bond id=\"SUC-COA-bond13\" atomRefs=\"SUC-COA-atom49 SUC-COA-atom53\" order=\"1\"/>\n    <bond id=\"SUC-COA-bond14\" atomRefs=\"SUC-COA-atom27 SUC-COA-atom48\" order=\"A\"/>\n    <bond id=\"SUC-COA-bond15\" atomRefs=\"SUC-COA-atom47 SUC-COA-atom43\" order=\"1\"/>\n    <bond id=\"SUC-COA-bond16\" atomRefs=\"SUC-COA-atom46 SUC-COA-atom55\" order=\"1\"/>\n    <bond id=\"SUC-COA-bond17\" atomRefs=\"SUC-COA-atom45 SUC-COA-atom10\" order=\"A\"/>\n    <bond id=\"SUC-COA-bond18\" atomRefs=\"SUC-COA-atom39 SUC-COA-atom45\" order=\"A\"/>\n    <bond id=\"SUC-COA-bond19\" atomRefs=\"SUC-COA-atom44 SUC-COA-atom52\" order=\"1\"/>\n    <bond id=\"SUC-COA-bond20\" atomRefs=\"SUC-COA-atom43 SUC-COA-atom54\" order=\"1\"/>\n    <bond id=\"SUC-COA-bond21\" atomRefs=\"SUC-COA-atom42 SUC-COA-atom13\" order=\"1\"/>\n    <bond id=\"SUC-COA-bond22\" atomRefs=\"SUC-COA-atom41 SUC-COA-atom18\" order=\"2\"/>\n    <bond id=\"SUC-COA-bond23\" atomRefs=\"SUC-COA-atom40 SUC-COA-atom16\" order=\"1\"/>\n    <bond id=\"SUC-COA-bond24\" atomRefs=\"SUC-COA-atom48 SUC-COA-atom39\" order=\"A\"/>\n    <bond id=\"SUC-COA-bond25\" atomRefs=\"SUC-COA-atom38 SUC-COA-atom20\" order=\"1\"/>\n    <bond id=\"SUC-COA-bond26\" atomRefs=\"SUC-COA-atom37 SUC-COA-atom40\" order=\"1\"/>\n    <bond id=\"SUC-COA-bond27\" atomRefs=\"SUC-COA-atom36 SUC-COA-atom37\" order=\"1\"/>\n    <bond id=\"SUC-COA-bond28\" atomRefs=\"SUC-COA-atom35 SUC-COA-atom7\" order=\"1\"/>\n    <bond id=\"SUC-COA-bond29\" atomRefs=\"SUC-COA-atom34 SUC-COA-atom50\" order=\"1\"/>\n    <bond id=\"SUC-COA-bond30\" atomRefs=\"SUC-COA-atom33 SUC-COA-atom47\" order=\"1\"/>\n    <bond id=\"SUC-COA-bond31\" atomRefs=\"SUC-COA-atom32 SUC-COA-atom17\" order=\"1\"/>\n    <bond id=\"SUC-COA-bond32\" atomRefs=\"SUC-COA-atom31 SUC-COA-atom57\" order=\"1\"/>\n    <bond id=\"SUC-COA-bond33\" atomRefs=\"SUC-COA-atom30 SUC-COA-atom50\" order=\"2\"/>\n    <bond id=\"SUC-COA-bond34\" atomRefs=\"SUC-COA-atom28 SUC-COA-atom26\" order=\"1\"/>\n    <bond id=\"SUC-COA-bond35\" atomRefs=\"SUC-COA-atom26 SUC-COA-atom32\" order=\"1\"/>\n    <bond id=\"SUC-COA-bond36\" atomRefs=\"SUC-COA-atom25 SUC-COA-atom47\" order=\"1\"/>\n    <bond id=\"SUC-COA-bond37\" atomRefs=\"SUC-COA-atom39 SUC-COA-atom24\" order=\"A\"/>\n    <bond id=\"SUC-COA-bond38\" atomRefs=\"SUC-COA-atom24 SUC-COA-atom12\" order=\"A\"/>\n    <bond id=\"SUC-COA-bond39\" atomRefs=\"SUC-COA-atom23 SUC-COA-atom3\" order=\"1\"/>\n    <bond id=\"SUC-COA-bond40\" atomRefs=\"SUC-COA-atom22 SUC-COA-atom44\" order=\"1\"/>\n    <bond id=\"SUC-COA-bond41\" atomRefs=\"SUC-COA-atom21 SUC-COA-atom47\" order=\"2\"/>\n    <bond id=\"SUC-COA-bond42\" atomRefs=\"SUC-COA-atom20 SUC-COA-atom42\" order=\"1\"/>\n    <bond id=\"SUC-COA-bond43\" atomRefs=\"SUC-COA-atom19 SUC-COA-atom20\" order=\"2\"/>\n    <bond id=\"SUC-COA-bond44\" atomRefs=\"SUC-COA-atom18 SUC-COA-atom36\" order=\"1\"/>\n    <bond id=\"SUC-COA-bond45\" atomRefs=\"SUC-COA-atom17 SUC-COA-atom50\" order=\"1\"/>\n    <bond id=\"SUC-COA-bond46\" atomRefs=\"SUC-COA-atom16 SUC-COA-atom22\" order=\"1\"/>\n    <bond id=\"SUC-COA-bond47\" atomRefs=\"SUC-COA-atom15 SUC-COA-atom22\" order=\"2\"/>\n    <bond id=\"SUC-COA-bond48\" atomRefs=\"SUC-COA-atom14 SUC-COA-atom1\" order=\"1\"/>\n    <bond id=\"SUC-COA-bond49\" atomRefs=\"SUC-COA-atom13 SUC-COA-atom18\" order=\"1\"/>\n    <bond id=\"SUC-COA-bond50\" atomRefs=\"SUC-COA-atom12 SUC-COA-atom51\" order=\"A\"/>\n    <bond id=\"SUC-COA-bond51\" atomRefs=\"SUC-COA-atom11 SUC-COA-atom7\" order=\"1\"/>\n    <bond id=\"SUC-COA-bond52\" atomRefs=\"SUC-COA-atom10 SUC-COA-atom27\" order=\"A\"/>\n    <bond id=\"SUC-COA-bond53\" atomRefs=\"SUC-COA-atom9 SUC-COA-atom3\" order=\"1\"/>\n    <bond id=\"SUC-COA-bond54\" atomRefs=\"SUC-COA-atom8 SUC-COA-atom53\" order=\"1\"/>\n    <bond id=\"SUC-COA-bond55\" atomRefs=\"SUC-COA-atom7 SUC-COA-atom29\" order=\"1\"/>\n    <bond id=\"SUC-COA-bond56\" atomRefs=\"SUC-COA-atom6 SUC-COA-atom8\" order=\"2\"/>\n    <bond id=\"SUC-COA-bond57\" atomRefs=\"SUC-COA-atom5 SUC-COA-atom48\" order=\"A\"/>\n    <bond id=\"SUC-COA-bond58\" atomRefs=\"SUC-COA-atom4 SUC-COA-atom26\" order=\"1\"/>\n    <bond id=\"SUC-COA-bond59\" atomRefs=\"SUC-COA-atom2 SUC-COA-atom8\" order=\"1\"/>\n    <bond id=\"SUC-COA-bond60\" atomRefs=\"SUC-COA-atom1 SUC-COA-atom27\" order=\"1\"/>\n    <bond id=\"SUC-COA-bond61\" atomRefs=\"SUC-COA-atom1 SUC-COA-atom3\" order=\"1\"/>\n   </bondArray>\n   <formula concise=\"C 25 H 40 N 7 O 19 P 3 S 1\" formalCharge=\"0\"/>\n   <float title=\"molecularWeight\" units=\"g/mol\">867.608</float>\n   <string title=\"smiles\">[CH]3(n1(c2(c(nc1)c(N)ncn2)))(O[CH]([CH]([CH](O)3)OP(O)(=O)O)COP(=O)(O)OP(=O)(O)OCC(C)(C)C(O)C(=O)NCCC(=O)NCCSC(=O)CCC(O)=O)</string>\n   <string title=\"systematicName\">Coenzyme A, S-(hydrogen butanedioate)</string>\n  </molecule>\n </cml>"}
+{"value":"2-phosphoglycerate dehydratase"}
+{"value":"170.058"}
+{"value":"glycerone-phosphate"}
+{"value":"Mn2+"}
+{"value":"There are two active sites per active dimer. Functionally\nthere are many similarities between E. coli enolase and other enolases\nstudied. Thus the dependence on Mg for activity and the inhibition by\nfluoride in the presence of phosphate are quantitatively very similar\nfor all enolases. Other catalytic parameters are also similar but minor\nquantitative distinctions indicate that E. coli enolase is more closely\nrelated to yeast enolase than to enolases from vertebrate muscle.\nThe pH optimum of 8.1 is significantly higher than that for vertebrate\nenolases and even somewhat above that of yeast and plant enolases.\n|CITS:[72060411]|"}
+{"value":"Buc H"}
+{"value":"PFKA-MONOMER"}
+{"value":"Mn<SUP>++</SUP>"}
+{"value":"Gap1"}
+{"value":"gap"}
+{"value":"Perham RN"}
+{"value":"PHOSPHOGLUCOSE ISOMERASE"}
+{"value":"LIGAND"}
+{"value":"57-04-5"}
+{"value":"Vignais ML"}
+{"value":"2-oxopropanoic acid"}
+{"value":"83333"}
+{"value":"1,3-biphosphoglycerate"}
+{"value":"PGAM2-MONOMER"}
+{"value":"b2926"}
+{"value":"pyruvate 2-0-phosphotransferase"}
+{"value":"g3p"}
+{"value":"A"}
+{"value":"Howlett GJ"}
+{"value":"Feng DF"}
+{"value":"1.2.1.12"}
+{"value":"triosephosphate mutase"}
+{"value":"Thomson GJ"}
+{"value":"NP_416600"}
+{"value":"NP_416368"}
+{"value":"P37689"}
+{"value":"142-10-9"}
+{"value":"high concentrations of Mg+2 and ADP |CITS:[89228557]|"}
+{"value":"1,3-diphosphoglycerate"}
+{"value":"phosphoglyceromutase 2"}
+{"value":"The enzyme denatures in the absence of Mg.  When E. coli enolase was\ntreated with EDTA in attempts to remove all residual activity prior to\nthe Mg activation studies, it was found that the enzyme was unstable in\nthe absence of Mg and that substantial and irreversible loss of\nactivity was observed after very short exposure of the enzyme to EDTA.\n|CITS:[72060411]|"}
+{"value":"D-fructose-1,6-diphosphate"}
+{"value":"fluoride"}
+{"value":"Type I pyruvate kinase is made up of 522 amino acids.\nNeither type I nor II contains tryptophan. The two forms of the enzyme, I and II are\ndifferent proteins.|CITS:[83114522]| Pyruvate kinase F was previously\nreferred to as pyruvate kinase B, now as I |CITS:[84029179]| A free N-terminal\namino acid can be detected in both forms of pyruvate kinase it\ncorresponds to methionine for type I and serine for type\nII.|CITS:[83114522]| Comparison with the known primary structures shows that\nbacterial enzymes lack a substantial portion of the N-terminal\nsequence with respect to pyruvate kinases from vertebrates. |CITS:[91315755]|"}
+{"value":"2.7.1.11"}
+{"value":" <cml>  <molecule id=\"NADH\" title=\"NADH\" dictRef=\"dictNADH\">\n   <atomArray>\n    <atom id=\"NADH-atom1\" elementType=\"C\" x2=\"0.34285715\" y2=\"-0.7542857\"/>\n    <atom id=\"NADH-atom2\" elementType=\"C\" x2=\"0.92\" y2=\"-0.45142856\"/>\n    <atom id=\"NADH-atom3\" elementType=\"H\" x2=\"0.37142858\" y2=\"-0.89428574\"/>\n    <atom id=\"NADH-atom4\" elementType=\"O\" x2=\"0.08285714\" y2=\"-0.64\"/>\n    <atom id=\"NADH-atom5\" elementType=\"O\" x2=\"0.08285714\" y2=\"-0.8657143\"/>\n    <atom id=\"NADH-atom6\" elementType=\"C\" x2=\"0.42857143\" y2=\"-0.93142855\"/>\n    <atom id=\"NADH-atom7\" elementType=\"C\" x2=\"-0.5914286\" y2=\"-0.36\"/>\n    <atom id=\"NADH-atom8\" elementType=\"C\" x2=\"-0.78571427\" y2=\"-0.4342857\"/>\n    <atom id=\"NADH-atom9\" elementType=\"H\" x2=\"-0.48857144\" y2=\"-0.70285714\"/>\n    <atom id=\"NADH-atom10\" elementType=\"H\" x2=\"0.7\" y2=\"-0.34285715\"/>\n    <atom id=\"NADH-atom11\" elementType=\"O\" x2=\"0.42857143\" y2=\"-1.0\"/>\n    <atom id=\"NADH-atom12\" elementType=\"C\" x2=\"0.52\" y2=\"-0.46285716\"/>\n    <atom id=\"NADH-atom13\" elementType=\"C\" x2=\"-1.0\" y2=\"-0.4342857\"/>\n    <atom id=\"NADH-atom14\" elementType=\"H\" x2=\"0.42857143\" y2=\"-0.86285716\"/>\n    <atom id=\"NADH-atom15\" elementType=\"H\" x2=\"-0.68\" y2=\"-0.7542857\"/>\n    <atom id=\"NADH-atom16\" elementType=\"H\" x2=\"0.6028572\" y2=\"-0.34571427\"/>\n    <atom id=\"NADH-atom17\" elementType=\"C\" x2=\"-0.42285714\" y2=\"-0.68285716\"/>\n    <atom id=\"NADH-atom18\" elementType=\"C\" x2=\"0.7714286\" y2=\"-0.45142856\"/>\n    <atom id=\"NADH-atom19\" elementType=\"H\" x2=\"0.6457143\" y2=\"-0.89428574\"/>\n    <atom id=\"NADH-atom20\" elementType=\"O\" x2=\"-0.5542857\" y2=\"-0.61142856\"/>\n    <atom id=\"NADH-atom21\" elementType=\"C\" x2=\"0.6457143\" y2=\"-0.82857144\"/>\n    <atom id=\"NADH-atom22\" elementType=\"O\" x2=\"-0.48857144\" y2=\"-0.8428571\"/>\n    <atom id=\"NADH-atom23\" elementType=\"C\" x2=\"0.37142858\" y2=\"-0.82857144\"/>\n    <atom id=\"NADH-atom24\" elementType=\"C\" x2=\"0.52\" y2=\"-0.6085714\"/>\n    <atom id=\"NADH-atom25\" elementType=\"C\" x2=\"-0.48857144\" y2=\"-0.77428573\"/>\n    <atom id=\"NADH-atom26\" elementType=\"C\" x2=\"-0.61714286\" y2=\"-0.77428573\"/>\n    <atom id=\"NADH-atom27\" elementType=\"O\" x2=\"0.5\" y2=\"-0.7457143\"/>\n    <atom id=\"NADH-atom28\" elementType=\"N\" x2=\"-0.8971428\" y2=\"-0.13142857\"/>\n    <atom id=\"NADH-atom29\" elementType=\"O\" x2=\"0.21428572\" y2=\"-0.7542857\"/>\n    <atom id=\"NADH-atom30\" elementType=\"O\" x2=\"-0.17714286\" y2=\"-0.64\"/>\n    <atom id=\"NADH-atom31\" elementType=\"N\" x2=\"-1.0\" y2=\"-0.31142858\"/>\n    <atom id=\"NADH-atom32\" elementType=\"N\" x2=\"-0.68\" y2=\"-0.48285714\"/>\n    <atom id=\"NADH-atom33\" elementType=\"N\" x2=\"0.9942857\" y2=\"-0.5342857\"/>\n    <atom id=\"NADH-atom34\" elementType=\"C\" x2=\"0.7714286\" y2=\"-0.6085714\"/>\n    <atom id=\"NADH-atom35\" elementType=\"C\" x2=\"-0.78571427\" y2=\"-0.31142858\"/>\n    <atom id=\"NADH-atom36\" elementType=\"H\" x2=\"0.5714286\" y2=\"-0.86285716\"/>\n    <atom id=\"NADH-atom37\" elementType=\"P\" x2=\"0.08285714\" y2=\"-0.7542857\"/>\n    <atom id=\"NADH-atom38\" elementType=\"O\" x2=\"-0.61714286\" y2=\"-0.8428571\"/>\n    <atom id=\"NADH-atom39\" elementType=\"N\" x2=\"-0.68\" y2=\"-0.25714287\"/>\n    <atom id=\"NADH-atom40\" elementType=\"P\" x2=\"-0.17714286\" y2=\"-0.7542857\"/>\n    <atom id=\"NADH-atom41\" elementType=\"C\" x2=\"-0.68\" y2=\"-0.68285716\"/>\n    <atom id=\"NADH-atom42\" elementType=\"N\" x2=\"0.6457143\" y2=\"-0.67714286\"/>\n    <atom id=\"NADH-atom43\" elementType=\"H\" x2=\"-0.61714286\" y2=\"-0.70285714\"/>\n    <atom id=\"NADH-atom44\" elementType=\"O\" x2=\"0.99714285\" y2=\"-0.37142858\"/>\n    <atom id=\"NADH-atom45\" elementType=\"N\" x2=\"-0.8971428\" y2=\"-0.48857144\"/>\n    <atom id=\"NADH-atom46\" elementType=\"C\" x2=\"-0.36857143\" y2=\"-0.7657143\"/>\n    <atom id=\"NADH-atom47\" elementType=\"O\" x2=\"0.5714286\" y2=\"-1.0\"/>\n    <atom id=\"NADH-atom48\" elementType=\"O\" x2=\"-0.17714286\" y2=\"-0.8657143\"/>\n    <atom id=\"NADH-atom49\" elementType=\"C\" x2=\"-0.8971428\" y2=\"-0.24857143\"/>\n    <atom id=\"NADH-atom50\" elementType=\"O\" x2=\"-0.2742857\" y2=\"-0.7542857\"/>\n    <atom id=\"NADH-atom51\" elementType=\"H\" x2=\"-0.42285714\" y2=\"-0.61714286\"/>\n    <atom id=\"NADH-atom52\" elementType=\"O\" x2=\"-0.042857144\" y2=\"-0.7542857\"/>\n    <atom id=\"NADH-atom53\" elementType=\"C\" x2=\"0.5714286\" y2=\"-0.93142855\"/>\n    <atom id=\"NADH-atom54\" elementType=\"C\" x2=\"0.6542857\" y2=\"-0.39142856\"/>\n   </atomArray>\n   <bondArray>\n    <bond id=\"NADH-bond1\" atomRefs=\"NADH-atom54 NADH-atom18\" order=\"1\"/>\n    <bond id=\"NADH-bond2\" atomRefs=\"NADH-atom53 NADH-atom6\" order=\"1\"/>\n    <bond id=\"NADH-bond3\" atomRefs=\"NADH-atom52 NADH-atom40\" order=\"1\"/>\n    <bond id=\"NADH-bond4\" atomRefs=\"NADH-atom51 NADH-atom17\" order=\"1\"/>\n    <bond id=\"NADH-bond5\" atomRefs=\"NADH-atom50 NADH-atom46\" order=\"1\"/>\n    <bond id=\"NADH-bond6\" atomRefs=\"NADH-atom49 NADH-atom31\" order=\"A\"/>\n    <bond id=\"NADH-bond7\" atomRefs=\"NADH-atom48 NADH-atom40\" order=\"1\"/>\n    <bond id=\"NADH-bond8\" atomRefs=\"NADH-atom47 NADH-atom53\" order=\"1\"/>\n    <bond id=\"NADH-bond9\" atomRefs=\"NADH-atom46 NADH-atom17\" order=\"1\"/>\n    <bond id=\"NADH-bond10\" atomRefs=\"NADH-atom45 NADH-atom8\" order=\"A\"/>\n    <bond id=\"NADH-bond11\" atomRefs=\"NADH-atom44 NADH-atom2\" order=\"2\"/>\n    <bond id=\"NADH-bond12\" atomRefs=\"NADH-atom43 NADH-atom26\" order=\"1\"/>\n    <bond id=\"NADH-bond13\" atomRefs=\"NADH-atom42 NADH-atom21\" order=\"1\"/>\n    <bond id=\"NADH-bond14\" atomRefs=\"NADH-atom42 NADH-atom24\" order=\"1\"/>\n    <bond id=\"NADH-bond15\" atomRefs=\"NADH-atom41 NADH-atom32\" order=\"1\"/>\n    <bond id=\"NADH-bond16\" atomRefs=\"NADH-atom41 NADH-atom26\" order=\"1\"/>\n    <bond id=\"NADH-bond17\" atomRefs=\"NADH-atom40 NADH-atom50\" order=\"1\"/>\n    <bond id=\"NADH-bond18\" atomRefs=\"NADH-atom39 NADH-atom35\" order=\"A\"/>\n    <bond id=\"NADH-bond19\" atomRefs=\"NADH-atom38 NADH-atom26\" order=\"1\"/>\n    <bond id=\"NADH-bond20\" atomRefs=\"NADH-atom37 NADH-atom52\" order=\"1\"/>\n    <bond id=\"NADH-bond21\" atomRefs=\"NADH-atom36 NADH-atom53\" order=\"1\"/>\n    <bond id=\"NADH-bond22\" atomRefs=\"NADH-atom35 NADH-atom49\" order=\"A\"/>\n    <bond id=\"NADH-bond23\" atomRefs=\"NADH-atom35 NADH-atom8\" order=\"A\"/>\n    <bond id=\"NADH-bond24\" atomRefs=\"NADH-atom34 NADH-atom42\" order=\"1\"/>\n    <bond id=\"NADH-bond25\" atomRefs=\"NADH-atom33 NADH-atom2\" order=\"1\"/>\n    <bond id=\"NADH-bond26\" atomRefs=\"NADH-atom32 NADH-atom7\" order=\"A\"/>\n    <bond id=\"NADH-bond27\" atomRefs=\"NADH-atom31 NADH-atom13\" order=\"A\"/>\n    <bond id=\"NADH-bond28\" atomRefs=\"NADH-atom30 NADH-atom40\" order=\"2\"/>\n    <bond id=\"NADH-bond29\" atomRefs=\"NADH-atom29 NADH-atom37\" order=\"1\"/>\n    <bond id=\"NADH-bond30\" atomRefs=\"NADH-atom28 NADH-atom49\" order=\"1\"/>\n    <bond id=\"NADH-bond31\" atomRefs=\"NADH-atom27 NADH-atom23\" order=\"1\"/>\n    <bond id=\"NADH-bond32\" atomRefs=\"NADH-atom25 NADH-atom26\" order=\"1\"/>\n    <bond id=\"NADH-bond33\" atomRefs=\"NADH-atom23 NADH-atom1\" order=\"1\"/>\n    <bond id=\"NADH-bond34\" atomRefs=\"NADH-atom23 NADH-atom6\" order=\"1\"/>\n    <bond id=\"NADH-bond35\" atomRefs=\"NADH-atom22 NADH-atom25\" order=\"1\"/>\n    <bond id=\"NADH-bond36\" atomRefs=\"NADH-atom21 NADH-atom27\" order=\"1\"/>\n    <bond id=\"NADH-bond37\" atomRefs=\"NADH-atom21 NADH-atom53\" order=\"1\"/>\n    <bond id=\"NADH-bond38\" atomRefs=\"NADH-atom20 NADH-atom41\" order=\"1\"/>\n    <bond id=\"NADH-bond39\" atomRefs=\"NADH-atom19 NADH-atom21\" order=\"1\"/>\n    <bond id=\"NADH-bond40\" atomRefs=\"NADH-atom18 NADH-atom34\" order=\"2\"/>\n    <bond id=\"NADH-bond41\" atomRefs=\"NADH-atom17 NADH-atom20\" order=\"1\"/>\n    <bond id=\"NADH-bond42\" atomRefs=\"NADH-atom17 NADH-atom25\" order=\"1\"/>\n    <bond id=\"NADH-bond43\" atomRefs=\"NADH-atom16 NADH-atom54\" order=\"1\"/>\n    <bond id=\"NADH-bond44\" atomRefs=\"NADH-atom15 NADH-atom41\" order=\"1\"/>\n    <bond id=\"NADH-bond45\" atomRefs=\"NADH-atom14 NADH-atom6\" order=\"1\"/>\n    <bond id=\"NADH-bond46\" atomRefs=\"NADH-atom13 NADH-atom45\" order=\"A\"/>\n    <bond id=\"NADH-bond47\" atomRefs=\"NADH-atom12 NADH-atom24\" order=\"2\"/>\n    <bond id=\"NADH-bond48\" atomRefs=\"NADH-atom12 NADH-atom54\" order=\"1\"/>\n    <bond id=\"NADH-bond49\" atomRefs=\"NADH-atom11 NADH-atom6\" order=\"1\"/>\n    <bond id=\"NADH-bond50\" atomRefs=\"NADH-atom10 NADH-atom54\" order=\"1\"/>\n    <bond id=\"NADH-bond51\" atomRefs=\"NADH-atom9 NADH-atom25\" order=\"1\"/>\n    <bond id=\"NADH-bond52\" atomRefs=\"NADH-atom8 NADH-atom32\" order=\"A\"/>\n    <bond id=\"NADH-bond53\" atomRefs=\"NADH-atom7 NADH-atom39\" order=\"A\"/>\n    <bond id=\"NADH-bond54\" atomRefs=\"NADH-atom5 NADH-atom37\" order=\"1\"/>\n    <bond id=\"NADH-bond55\" atomRefs=\"NADH-atom4 NADH-atom37\" order=\"2\"/>\n    <bond id=\"NADH-bond56\" atomRefs=\"NADH-atom3 NADH-atom23\" order=\"1\"/>\n    <bond id=\"NADH-bond57\" atomRefs=\"NADH-atom2 NADH-atom18\" order=\"1\"/>\n    <bond id=\"NADH-bond58\" atomRefs=\"NADH-atom1 NADH-atom29\" order=\"1\"/>\n   </bondArray>\n   <formula concise=\"C 21 H 29 N 7 O 14 P 2\" formalCharge=\"0\"/>\n   <float title=\"molecularWeight\" units=\"g/mol\">665.446</float>\n   <string title=\"smiles\">C([CH]1(O[CH]([CH](O)[CH]1O)N2(C=C(C(=O)N)[CH2]C=C2)))OP(=O)(O)OP(=O)(O)OC[CH]3(O[CH]([CH](O)[CH](O)3)n4(c5(c(nc4)c(N)ncn5)))</string>\n  </molecule>\n </cml>"}
+{"value":"643-13-0"}
+{"value":"13-dpg"}
+{"value":"ADP"}
+{"value":" <cml>  <molecule id=\"WATER\" title=\"H2O\" dictRef=\"dictWATER\">\n   <atomArray>\n    <atom id=\"WATER-atom1\" elementType=\"O\" x2=\"0.08287\" y2=\"-0.19337\"/>\n    <atom id=\"WATER-atom2\" elementType=\"H\" x2=\"-1.0\" y2=\"-0.74586\"/>\n    <atom id=\"WATER-atom3\" elementType=\"H\" x2=\"0.99448\" y2=\"-1.0\"/>\n   </atomArray>\n   <bondArray>\n    <bond id=\"WATER-bond1\" atomRefs=\"WATER-atom3 WATER-atom1\" order=\"1\"/>\n    <bond id=\"WATER-bond2\" atomRefs=\"WATER-atom2 WATER-atom1\" order=\"1\"/>\n   </bondArray>\n   <formula concise=\"H 2 O 1\" formalCharge=\"0\"/>\n   <float title=\"molecularWeight\" units=\"g/mol\">18.015</float>\n   <string title=\"smiles\">[OH2]</string>\n  </molecule>\n </cml>"}
+{"value":"Bharani N"}
+{"value":"3-P-glycerate"}
+{"value":"adenosine-triphosphate"}
+{"value":"138.919"}
+{"value":"triose phosphate isomerase monomer"}
+{"value":"1E0T"}
+{"value":"cellular_component unknown"}
+{"value":"FBA-MONOMER"}
+{"value":"TpiA"}
+{"value":"D-phosphoglycerate 2,3-phosphomutase 1"}
+{"value":"This enzyme is an isozyme with phosphofructokinase-2. The\nnucleotide sequences of the genes are not similar |CITS: [85203917]|. The\ntetrameric species is the only one which can bind both substrates and\neffectors, and thus have both catalytic and regulatory properties. The\nC terminal end of the peptide is required for allosteric\nproperties.|CITS: [90276415]| Crystal structures have been solved\nwith and without activators and inhibitors. |CITS: [89342465], [89125622]|"}
+{"value":"NAD+"}
+{"value":" <cml>  <molecule id=\"FRUCTOSE-16-DIPHOSPHATE\" title=\"fructose-1,6-bisphosphate\" dictRef=\"dictFRUCTOSE-16-DIPHOSPHATE\">\n   <atomArray>\n    <atom id=\"FRUCTOSE-16-DIPHOSPHATE-atom1\" elementType=\"H\" x2=\"0.16364\" y2=\"-0.97355\"/>\n    <atom id=\"FRUCTOSE-16-DIPHOSPHATE-atom2\" elementType=\"C\" x2=\"0.28595\" y2=\"-0.7686\"/>\n    <atom id=\"FRUCTOSE-16-DIPHOSPHATE-atom3\" elementType=\"C\" x2=\"-0.34876\" y2=\"-0.42149\"/>\n    <atom id=\"FRUCTOSE-16-DIPHOSPHATE-atom4\" elementType=\"H\" x2=\"-0.34876\" y2=\"-0.72893\"/>\n    <atom id=\"FRUCTOSE-16-DIPHOSPHATE-atom5\" elementType=\"O\" x2=\"0.76529\" y2=\"-0.53719\"/>\n    <atom id=\"FRUCTOSE-16-DIPHOSPHATE-atom6\" elementType=\"C\" x2=\"0.28595\" y2=\"-0.59008\"/>\n    <atom id=\"FRUCTOSE-16-DIPHOSPHATE-atom7\" elementType=\"P\" x2=\"0.76529\" y2=\"-0.7686\"/>\n    <atom id=\"FRUCTOSE-16-DIPHOSPHATE-atom8\" elementType=\"C\" x2=\"-0.34876\" y2=\"-0.59008\"/>\n    <atom id=\"FRUCTOSE-16-DIPHOSPHATE-atom9\" elementType=\"C\" x2=\"0.16364\" y2=\"-0.83471\"/>\n    <atom id=\"FRUCTOSE-16-DIPHOSPHATE-atom10\" elementType=\"O\" x2=\"0.5405\" y2=\"-0.7686\"/>\n    <atom id=\"FRUCTOSE-16-DIPHOSPHATE-atom11\" elementType=\"O\" x2=\"0.28595\" y2=\"-0.35868\"/>\n    <atom id=\"FRUCTOSE-16-DIPHOSPHATE-atom12\" elementType=\"O\" x2=\"0.99669\" y2=\"-0.7686\"/>\n    <atom id=\"FRUCTOSE-16-DIPHOSPHATE-atom13\" elementType=\"P\" x2=\"-0.7686\" y2=\"-0.42149\"/>\n    <atom id=\"FRUCTOSE-16-DIPHOSPHATE-atom14\" elementType=\"H\" x2=\"-0.22645\" y2=\"-0.69587\"/>\n    <atom id=\"FRUCTOSE-16-DIPHOSPHATE-atom15\" elementType=\"O\" x2=\"-1.0\" y2=\"-0.42149\"/>\n    <atom id=\"FRUCTOSE-16-DIPHOSPHATE-atom16\" elementType=\"O\" x2=\"-0.0281\" y2=\"-0.41157\"/>\n    <atom id=\"FRUCTOSE-16-DIPHOSPHATE-atom17\" elementType=\"O\" x2=\"-0.7686\" y2=\"-0.2\"/>\n    <atom id=\"FRUCTOSE-16-DIPHOSPHATE-atom18\" elementType=\"O\" x2=\"-0.53388\" y2=\"-0.42149\"/>\n    <atom id=\"FRUCTOSE-16-DIPHOSPHATE-atom19\" elementType=\"C\" x2=\"-0.22645\" y2=\"-0.83471\"/>\n    <atom id=\"FRUCTOSE-16-DIPHOSPHATE-atom20\" elementType=\"O\" x2=\"0.76529\" y2=\"-1.0\"/>\n    <atom id=\"FRUCTOSE-16-DIPHOSPHATE-atom21\" elementType=\"O\" x2=\"-0.7686\" y2=\"-0.66281\"/>\n    <atom id=\"FRUCTOSE-16-DIPHOSPHATE-atom22\" elementType=\"O\" x2=\"0.16364\" y2=\"-0.69587\"/>\n    <atom id=\"FRUCTOSE-16-DIPHOSPHATE-atom23\" elementType=\"O\" x2=\"-0.22645\" y2=\"-0.97355\"/>\n   </atomArray>\n   <bondArray>\n    <bond id=\"FRUCTOSE-16-DIPHOSPHATE-bond1\" atomRefs=\"FRUCTOSE-16-DIPHOSPHATE-atom23 FRUCTOSE-16-DIPHOSPHATE-atom19\" order=\"1\"/>\n    <bond id=\"FRUCTOSE-16-DIPHOSPHATE-bond2\" atomRefs=\"FRUCTOSE-16-DIPHOSPHATE-atom22 FRUCTOSE-16-DIPHOSPHATE-atom9\" order=\"1\"/>\n    <bond id=\"FRUCTOSE-16-DIPHOSPHATE-bond3\" atomRefs=\"FRUCTOSE-16-DIPHOSPHATE-atom21 FRUCTOSE-16-DIPHOSPHATE-atom13\" order=\"1\"/>\n    <bond id=\"FRUCTOSE-16-DIPHOSPHATE-bond4\" atomRefs=\"FRUCTOSE-16-DIPHOSPHATE-atom20 FRUCTOSE-16-DIPHOSPHATE-atom7\" order=\"1\"/>\n    <bond id=\"FRUCTOSE-16-DIPHOSPHATE-bond5\" atomRefs=\"FRUCTOSE-16-DIPHOSPHATE-atom19 FRUCTOSE-16-DIPHOSPHATE-atom9\" order=\"1\"/>\n    <bond id=\"FRUCTOSE-16-DIPHOSPHATE-bond6\" atomRefs=\"FRUCTOSE-16-DIPHOSPHATE-atom18 FRUCTOSE-16-DIPHOSPHATE-atom3\" order=\"1\"/>\n    <bond id=\"FRUCTOSE-16-DIPHOSPHATE-bond7\" atomRefs=\"FRUCTOSE-16-DIPHOSPHATE-atom17 FRUCTOSE-16-DIPHOSPHATE-atom13\" order=\"2\"/>\n    <bond id=\"FRUCTOSE-16-DIPHOSPHATE-bond8\" atomRefs=\"FRUCTOSE-16-DIPHOSPHATE-atom16 FRUCTOSE-16-DIPHOSPHATE-atom6\" order=\"1\"/>\n    <bond id=\"FRUCTOSE-16-DIPHOSPHATE-bond9\" atomRefs=\"FRUCTOSE-16-DIPHOSPHATE-atom15 FRUCTOSE-16-DIPHOSPHATE-atom13\" order=\"1\"/>\n    <bond id=\"FRUCTOSE-16-DIPHOSPHATE-bond10\" atomRefs=\"FRUCTOSE-16-DIPHOSPHATE-atom14 FRUCTOSE-16-DIPHOSPHATE-atom19\" order=\"1\"/>\n    <bond id=\"FRUCTOSE-16-DIPHOSPHATE-bond11\" atomRefs=\"FRUCTOSE-16-DIPHOSPHATE-atom13 FRUCTOSE-16-DIPHOSPHATE-atom18\" order=\"1\"/>\n    <bond id=\"FRUCTOSE-16-DIPHOSPHATE-bond12\" atomRefs=\"FRUCTOSE-16-DIPHOSPHATE-atom12 FRUCTOSE-16-DIPHOSPHATE-atom7\" order=\"1\"/>\n    <bond id=\"FRUCTOSE-16-DIPHOSPHATE-bond13\" atomRefs=\"FRUCTOSE-16-DIPHOSPHATE-atom11 FRUCTOSE-16-DIPHOSPHATE-atom6\" order=\"1\"/>\n    <bond id=\"FRUCTOSE-16-DIPHOSPHATE-bond14\" atomRefs=\"FRUCTOSE-16-DIPHOSPHATE-atom10 FRUCTOSE-16-DIPHOSPHATE-atom2\" order=\"1\"/>\n    <bond id=\"FRUCTOSE-16-DIPHOSPHATE-bond15\" atomRefs=\"FRUCTOSE-16-DIPHOSPHATE-atom8 FRUCTOSE-16-DIPHOSPHATE-atom19\" order=\"1\"/>\n    <bond id=\"FRUCTOSE-16-DIPHOSPHATE-bond16\" atomRefs=\"FRUCTOSE-16-DIPHOSPHATE-atom8 FRUCTOSE-16-DIPHOSPHATE-atom16\" order=\"1\"/>\n    <bond id=\"FRUCTOSE-16-DIPHOSPHATE-bond17\" atomRefs=\"FRUCTOSE-16-DIPHOSPHATE-atom7 FRUCTOSE-16-DIPHOSPHATE-atom10\" order=\"1\"/>\n    <bond id=\"FRUCTOSE-16-DIPHOSPHATE-bond18\" atomRefs=\"FRUCTOSE-16-DIPHOSPHATE-atom6 FRUCTOSE-16-DIPHOSPHATE-atom9\" order=\"1\"/>\n    <bond id=\"FRUCTOSE-16-DIPHOSPHATE-bond19\" atomRefs=\"FRUCTOSE-16-DIPHOSPHATE-atom5 FRUCTOSE-16-DIPHOSPHATE-atom7\" order=\"2\"/>\n    <bond id=\"FRUCTOSE-16-DIPHOSPHATE-bond20\" atomRefs=\"FRUCTOSE-16-DIPHOSPHATE-atom4 FRUCTOSE-16-DIPHOSPHATE-atom8\" order=\"1\"/>\n    <bond id=\"FRUCTOSE-16-DIPHOSPHATE-bond21\" atomRefs=\"FRUCTOSE-16-DIPHOSPHATE-atom3 FRUCTOSE-16-DIPHOSPHATE-atom8\" order=\"1\"/>\n    <bond id=\"FRUCTOSE-16-DIPHOSPHATE-bond22\" atomRefs=\"FRUCTOSE-16-DIPHOSPHATE-atom2 FRUCTOSE-16-DIPHOSPHATE-atom6\" order=\"1\"/>\n    <bond id=\"FRUCTOSE-16-DIPHOSPHATE-bond23\" atomRefs=\"FRUCTOSE-16-DIPHOSPHATE-atom1 FRUCTOSE-16-DIPHOSPHATE-atom9\" order=\"1\"/>\n   </bondArray>\n   <formula concise=\"C 6 H 14 O 12 P 2\" formalCharge=\"0\"/>\n   <float title=\"molecularWeight\" units=\"g/mol\">340.117</float>\n   <string title=\"smiles\">C(OP(O)(O)=O)C1(O)(O[CH]([CH](O)[CH](O)1)COP(=O)(O)O)</string>\n   <string title=\"systematicName\">D-Fructose 1,6-bis(dihydrogenphosphate)</string>\n  </molecule>\n </cml>"}
+{"value":"inorganic arsenate"}
+{"value":"vanadate"}
+{"value":"FbaA"}
+{"value":"hydrogen ion"}
+{"value":"fructose-6-phosphate-1-phosphotransferase"}
+{"value":"NAD-oxidized"}
+{"value":"192.125"}
+{"value":"b3919"}
+{"value":"MLVSKKPMVLVILDGYGYREEQQDNAIFSAKTPVMDALWANRPHTLIDASGLEVGLPDRQMGNSEVGHVNLGAGRIVYQDLTRLDVEIKDRAFFANPVLTGAVDKAKNAGKAVHIMGLLSAGGVHSHEDHIMAMVELAAERGAEKIYLHAFLDGRDTPPRSAESSLKKFEEKFAALGKGRVASIIGRYYAMDRDNRWDRVEKAYDLLTLAQGEFQADTAVAGLQAAYARDENDEFVKATVIRAEGQPDAAMEDGDALIFMNFRADRAREITRAFVNADFDGFARKKVVNVDFVMLTEYAADIKTAVAYPPASLVNTFGEWMAKNDKTQLRISETEKYAHVTFFFNGGVEESFKGEDRILINSPKVATYDLQPEMSSAELTEKLVAAIKSGKYDTIICNYPNGDMVGHTGVMEAAVKAVEALDHCVEEVAKAVESVGGQLLITADHGNAEQMRDPATGQAHTAHTNLPVPLIYVGDKNVKAVEGGKLSDIAPTMLSLMGMEIPQEMTGKPLFIVE"}
+{"value":"NP_416293"}
+{"value":"5.3.1.1"}
+{"value":"triose phosphate isomerization"}
+{"value":"MKNINPTQTAAWQALQKHFDEMKDVTIADLFAKDGDRFSKFSATFDDQMLVDYSKNRITEETLAKLQDLAKECDLAGAIKSMFSGEKINRTENRAVLHVALRNRSNTPILVDGKDVMPEVNAVLEKMKTFSEAIISGEWKGYTGKAITDVVNIGIGGSDLGPYMVTEALRPYKNHLNMHFVSNVDGTHIAEVLKKVNPETTLFLVASKTFTTQETMTNAHSARDWFLKAAGDEKHVAKHFAALSTNAKAVGEFGIDTANMFEFWDWVGGRYSLWSAIGLSIVLSIGFDNFVELLSGAHAMDKHFSTTPAEKNLPVLLALIGIWYNNFFGAETEAILPYDQYMHRFAAYFQQGNMESNGKYVDRNGNVVDYQTGPIIWGEPGTNGQHAFYQLIHQGTKMVPCDFIAPAITHNPLSDHHQKLLSNFFAQTEALAFGKSREVVEQEYRDQGKDPATLDYVVPFKVFEGNRPTNSILLREITPFSLGALIALYEHKIFTQGVILNIFTFDQWGVELGKQLANRILPELKDDKEISSHDSSTNGLINRYKAWRG"}
+{"value":"Bras GL"}
+{"value":"1992"}
+{"value":"1990"}
+{"value":"b2925"}
+{"value":"Ca2+"}
+{"value":" <cml>  <molecule id=\"ARSENATE\" title=\"arsenate\" dictRef=\"dictARSENATE\">\n   <atomArray>\n    <atom id=\"ARSENATE-atom1\" elementType=\"AS\" x2=\"0.0\" y2=\"0.0\"/>\n    <atom id=\"ARSENATE-atom2\" elementType=\"O\" x2=\"0.9961977\" y2=\"0.0\" formalCharge=\"-1\"/>\n    <atom id=\"ARSENATE-atom3\" elementType=\"O\" x2=\"0.0\" y2=\"0.9961977\" formalCharge=\"-1\"/>\n    <atom id=\"ARSENATE-atom4\" elementType=\"O\" x2=\"0.0\" y2=\"-1.0\" formalCharge=\"-1\"/>\n    <atom id=\"ARSENATE-atom5\" elementType=\"O\" x2=\"-1.0\" y2=\"0.0\"/>\n   </atomArray>\n   <bondArray>\n    <bond id=\"ARSENATE-bond1\" atomRefs=\"ARSENATE-atom5 ARSENATE-atom1\" order=\"2\"/>\n    <bond id=\"ARSENATE-bond2\" atomRefs=\"ARSENATE-atom4 ARSENATE-atom1\" order=\"1\"/>\n    <bond id=\"ARSENATE-bond3\" atomRefs=\"ARSENATE-atom3 ARSENATE-atom1\" order=\"1\"/>\n    <bond id=\"ARSENATE-bond4\" atomRefs=\"ARSENATE-atom2 ARSENATE-atom1\" order=\"1\"/>\n   </bondArray>\n   <formula concise=\"O 4 AS 1\" formalCharge=\"-3\"/>\n   <float title=\"molecularWeight\" units=\"g/mol\">138.919</float>\n   <string title=\"smiles\">[As]([O-1])([O-1])(=O)[O-1]</string>\n  </molecule>\n </cml>"}
+{"value":"PFKB-MONOMER"}
+{"value":"149128"}
+{"value":"GO:0005737"}
+{"value":"Fda"}
+{"value":"Escherichia coli K-12"}
+{"value":"3-P-glyceroyl-P"}
+{"value":"1971"}
+{"value":"BPG-dependent PGAM1"}
+{"value":"The purification and characterization of Escherichia coli enolase."}
+{"value":"P06999"}
+{"value":"PHOSPHOHEXOMUTASE"}
+{"value":"604-98-8"}
+{"value":"F16ALDOLASE-RXN"}
+{"value":"BBA 1964;92:378-387"}
+{"value":"7751290"}
+{"value":"6-phosphofructokinase-2 monomer"}
+{"value":"D-fructose-6-phosphate"}
+{"value":"Pyruvate from glycolysis proceeds to the pyruvate dehydrogenase multienzyme complex, and the acetyl CoA produced then proceeds on to the superpathway of glyoxylate bypass and TCA."}
+{"value":"MIKKIGVLTSGGDAPGMNAAIRGVVRSALTEGLEVMGIYDGYLGLYEDRMVQLDRYSVSDMINRGGTFLGSARFPEFRDENIRAVAIENLKKRGIDALVVIGGDGSYMGAMRLTEMGFPCIGLPGTIDNDIKGTDYTIGFFTALSTVVEAIDRLRDTSSSHQRISVVEVMGRYCGDLTLAAAIAGGCEFVVVPEVEFSREDLVNEIKAGIAKGKKHAIVAITEHMCDVDELAHFIEKETGRETRATVLGHIQRGGSPVPYDRILASRMGAYAIDLLLAGYGGRCVGIQNEQLVHHDIIDAIENMKRPFKGDWLDCAKKLY"}
+{"value":"phosphoglyceromutase"}
+{"value":"FRUCBISALD-CLASSI"}
+{"value":"NADH2"}
+{"value":"Phosphofructokinases from Escherichia coli. Purification and characterization of the nonallosteric isozyme."}
+{"value":"The enzyme has not been characterized and the subunit\nstructure is unknown.  However, phosphoglycerate mutase 1 is a\nhomodimer."}
+{"value":"glucose degradation"}
+{"value":"10.0"}
+{"value":"succinylcoenzyme-A"}
+{"value":"61-19-8"}
+{"value":"1988"}
+{"value":"488-69-7"}
+{"value":"pyruvate kinase II monomer"}
+{"value":"EcoCyc Database (http://ecocyc.org)"}
+{"value":"HEXOSEPHOSPHATE ISOMERASE"}
+{"value":"Mg2+"}
+{"value":"cytoplasm"}
+{"value":"Ca<SUP>++</SUP>"}
+{"value":"NP_418812"}
+{"value":"adenylpyrophosphate"}
+{"value":"adenosine-5'-diphosphate"}
+{"value":"PGI-MONOMER"}
+{"value":"PGLUCISOM"}
+{"value":"PfkA"}
+{"value":"AMP"}
+{"value":"Nucleotide sequence and high-level expression of the major Escherichia coli phosphofructokinase."}
+{"value":"&alpha;-D-fructose-1,6-diphosphate"}
+{"value":"Biochem J 1973;131(4);833-41"}
+{"value":"adenosine-5-diphosphate"}
+{"value":"This is a key control step in glycolysis |CITS: [79100775]|"}
+{"value":"Kotlarz D"}
+{"value":"Seta FD"}
+{"value":"P11604"}
+{"value":"BPG-dependent PGAM2"}
+{"value":"Crystal structure of the complex of phosphofructokinase from Escherichia coli with its reaction products."}
+{"value":"NP_417401"}
+{"value":"9260967"}
+{"value":"1TMH"}
+{"value":"Biochem J 1989;257(2);529-34"}
+{"value":"fruc6p"}
+{"value":"Z3260-MONOMER"}
+{"value":"AsO<SUB>4</SUB><SUP>3-</SUP>"}
+{"value":" <cml>  <molecule id=\"FRUCTOSE-6P\" title=\"fructose-6-phosphate\" dictRef=\"dictFRUCTOSE-6P\">\n   <atomArray>\n    <atom id=\"FRUCTOSE-6P-atom1\" elementType=\"O\" x2=\"-0.41525424\" y2=\"-0.3079096\"/>\n    <atom id=\"FRUCTOSE-6P-atom2\" elementType=\"C\" x2=\"-0.124293804\" y2=\"-0.3079096\"/>\n    <atom id=\"FRUCTOSE-6P-atom3\" elementType=\"H\" x2=\"0.028248549\" y2=\"-0.65254235\"/>\n    <atom id=\"FRUCTOSE-6P-atom4\" elementType=\"C\" x2=\"-0.124293804\" y2=\"-0.519774\"/>\n    <atom id=\"FRUCTOSE-6P-atom5\" elementType=\"H\" x2=\"-0.124293804\" y2=\"-0.6949153\"/>\n    <atom id=\"FRUCTOSE-6P-atom6\" elementType=\"O\" x2=\"0.6751412\" y2=\"-0.279661\"/>\n    <atom id=\"FRUCTOSE-6P-atom7\" elementType=\"O\" x2=\"0.028248549\" y2=\"-1.0\"/>\n    <atom id=\"FRUCTOSE-6P-atom8\" elementType=\"O\" x2=\"0.27966106\" y2=\"-0.29378533\"/>\n    <atom id=\"FRUCTOSE-6P-atom9\" elementType=\"O\" x2=\"0.9971751\" y2=\"-0.7485876\"/>\n    <atom id=\"FRUCTOSE-6P-atom10\" elementType=\"P\" x2=\"-0.70903957\" y2=\"-0.3079096\"/>\n    <atom id=\"FRUCTOSE-6P-atom11\" elementType=\"C\" x2=\"0.67231643\" y2=\"-0.519774\"/>\n    <atom id=\"FRUCTOSE-6P-atom12\" elementType=\"H\" x2=\"0.52259886\" y2=\"-1.0\"/>\n    <atom id=\"FRUCTOSE-6P-atom13\" elementType=\"O\" x2=\"-0.70903957\" y2=\"-0.60169494\"/>\n    <atom id=\"FRUCTOSE-6P-atom14\" elementType=\"C\" x2=\"0.52259886\" y2=\"-0.8248588\"/>\n    <atom id=\"FRUCTOSE-6P-atom15\" elementType=\"O\" x2=\"-1.0\" y2=\"-0.3079096\"/>\n    <atom id=\"FRUCTOSE-6P-atom16\" elementType=\"O\" x2=\"-0.70903957\" y2=\"-0.005649686\"/>\n    <atom id=\"FRUCTOSE-6P-atom17\" elementType=\"C\" x2=\"0.67231643\" y2=\"-0.7485876\"/>\n    <atom id=\"FRUCTOSE-6P-atom18\" elementType=\"C\" x2=\"0.028248549\" y2=\"-0.8248588\"/>\n    <atom id=\"FRUCTOSE-6P-atom19\" elementType=\"O\" x2=\"0.52259886\" y2=\"-0.65254235\"/>\n   </atomArray>\n   <bondArray>\n    <bond id=\"FRUCTOSE-6P-bond1\" atomRefs=\"FRUCTOSE-6P-atom19 FRUCTOSE-6P-atom14\" order=\"1\"/>\n    <bond id=\"FRUCTOSE-6P-bond2\" atomRefs=\"FRUCTOSE-6P-atom18 FRUCTOSE-6P-atom14\" order=\"1\"/>\n    <bond id=\"FRUCTOSE-6P-bond3\" atomRefs=\"FRUCTOSE-6P-atom17 FRUCTOSE-6P-atom11\" order=\"1\"/>\n    <bond id=\"FRUCTOSE-6P-bond4\" atomRefs=\"FRUCTOSE-6P-atom15 FRUCTOSE-6P-atom10\" order=\"1\"/>\n    <bond id=\"FRUCTOSE-6P-bond5\" atomRefs=\"FRUCTOSE-6P-atom13 FRUCTOSE-6P-atom10\" order=\"1\"/>\n    <bond id=\"FRUCTOSE-6P-bond6\" atomRefs=\"FRUCTOSE-6P-atom12 FRUCTOSE-6P-atom14\" order=\"1\"/>\n    <bond id=\"FRUCTOSE-6P-bond7\" atomRefs=\"FRUCTOSE-6P-atom11 FRUCTOSE-6P-atom14\" order=\"1\"/>\n    <bond id=\"FRUCTOSE-6P-bond8\" atomRefs=\"FRUCTOSE-6P-atom10 FRUCTOSE-6P-atom16\" order=\"2\"/>\n    <bond id=\"FRUCTOSE-6P-bond9\" atomRefs=\"FRUCTOSE-6P-atom10 FRUCTOSE-6P-atom1\" order=\"1\"/>\n    <bond id=\"FRUCTOSE-6P-bond10\" atomRefs=\"FRUCTOSE-6P-atom9 FRUCTOSE-6P-atom17\" order=\"1\"/>\n    <bond id=\"FRUCTOSE-6P-bond11\" atomRefs=\"FRUCTOSE-6P-atom8 FRUCTOSE-6P-atom11\" order=\"1\"/>\n    <bond id=\"FRUCTOSE-6P-bond12\" atomRefs=\"FRUCTOSE-6P-atom7 FRUCTOSE-6P-atom18\" order=\"1\"/>\n    <bond id=\"FRUCTOSE-6P-bond13\" atomRefs=\"FRUCTOSE-6P-atom6 FRUCTOSE-6P-atom11\" order=\"1\"/>\n    <bond id=\"FRUCTOSE-6P-bond14\" atomRefs=\"FRUCTOSE-6P-atom5 FRUCTOSE-6P-atom4\" order=\"1\"/>\n    <bond id=\"FRUCTOSE-6P-bond15\" atomRefs=\"FRUCTOSE-6P-atom4 FRUCTOSE-6P-atom18\" order=\"1\"/>\n    <bond id=\"FRUCTOSE-6P-bond16\" atomRefs=\"FRUCTOSE-6P-atom4 FRUCTOSE-6P-atom8\" order=\"1\"/>\n    <bond id=\"FRUCTOSE-6P-bond17\" atomRefs=\"FRUCTOSE-6P-atom3 FRUCTOSE-6P-atom18\" order=\"1\"/>\n    <bond id=\"FRUCTOSE-6P-bond18\" atomRefs=\"FRUCTOSE-6P-atom2 FRUCTOSE-6P-atom4\" order=\"1\"/>\n    <bond id=\"FRUCTOSE-6P-bond19\" atomRefs=\"FRUCTOSE-6P-atom1 FRUCTOSE-6P-atom2\" order=\"1\"/>\n   </bondArray>\n   <formula concise=\"C 6 H 13 O 9 P 1\" formalCharge=\"0\"/>\n   <float title=\"molecularWeight\" units=\"g/mol\">260.137</float>\n   <string title=\"smiles\">C(OP(O)(O)=O)[CH]1([CH](O)[CH](O)C(O)(O1)CO)</string>\n  </molecule>\n </cml>"}
+{"value":"1998"}
+{"value":"succ-S-coenzyme-A"}
+{"value":"Biochemistry 1992;31(6);1695-700"}
+{"value":" <cml>  <molecule id=\"NAD\" title=\"NAD\" dictRef=\"dictNAD\">\n   <atomArray>\n    <atom id=\"NAD-atom1\" elementType=\"C\" x2=\"-0.35491604\" y2=\"-0.73141485\"/>\n    <atom id=\"NAD-atom2\" elementType=\"N\" x2=\"0.6834533\" y2=\"-0.64028776\" formalCharge=\"1\"/>\n    <atom id=\"NAD-atom3\" elementType=\"C\" x2=\"-0.7793765\" y2=\"-0.2589928\"/>\n    <atom id=\"NAD-atom4\" elementType=\"N\" x2=\"-0.67146283\" y2=\"-0.41246998\"/>\n    <atom id=\"NAD-atom5\" elementType=\"H\" x2=\"-0.6618705\" y2=\"-0.7050359\"/>\n    <atom id=\"NAD-atom6\" elementType=\"C\" x2=\"0.45803356\" y2=\"-0.9256595\"/>\n    <atom id=\"NAD-atom7\" elementType=\"O\" x2=\"-0.016786575\" y2=\"-0.71702635\"/>\n    <atom id=\"NAD-atom8\" elementType=\"O\" x2=\"0.6139089\" y2=\"-1.0\"/>\n    <atom id=\"NAD-atom9\" elementType=\"O\" x2=\"-0.58752996\" y2=\"-0.7865707\"/>\n    <atom id=\"NAD-atom10\" elementType=\"C\" x2=\"0.6906475\" y2=\"-0.34532374\"/>\n    <atom id=\"NAD-atom11\" elementType=\"C\" x2=\"-1.0\" y2=\"-0.3860911\"/>\n    <atom id=\"NAD-atom12\" elementType=\"O\" x2=\"-0.5467626\" y2=\"-0.5707434\"/>\n    <atom id=\"NAD-atom13\" elementType=\"C\" x2=\"0.37649882\" y2=\"-0.71702635\"/>\n    <atom id=\"NAD-atom14\" elementType=\"P\" x2=\"-0.15347719\" y2=\"-0.71702635\"/>\n    <atom id=\"NAD-atom15\" elementType=\"O\" x2=\"0.24460435\" y2=\"-0.71702635\"/>\n    <atom id=\"NAD-atom16\" elementType=\"C\" x2=\"-0.8920863\" y2=\"-0.1966427\"/>\n    <atom id=\"NAD-atom17\" elementType=\"C\" x2=\"-0.4028777\" y2=\"-0.6522782\"/>\n    <atom id=\"NAD-atom18\" elementType=\"O\" x2=\"-0.15347719\" y2=\"-0.5971223\"/>\n    <atom id=\"NAD-atom19\" elementType=\"O\" x2=\"-0.47961628\" y2=\"-0.7865707\"/>\n    <atom id=\"NAD-atom20\" elementType=\"C\" x2=\"0.6139089\" y2=\"-0.9256595\"/>\n    <atom id=\"NAD-atom21\" elementType=\"N\" x2=\"-0.8920863\" y2=\"-0.076738596\"/>\n    <atom id=\"NAD-atom22\" elementType=\"H\" x2=\"0.6139089\" y2=\"-0.853717\"/>\n    <atom id=\"NAD-atom23\" elementType=\"H\" x2=\"-0.58752996\" y2=\"-0.64028776\"/>\n    <atom id=\"NAD-atom24\" elementType=\"C\" x2=\"-0.5851319\" y2=\"-0.31414866\"/>\n    <atom id=\"NAD-atom25\" elementType=\"H\" x2=\"0.45803356\" y2=\"-0.853717\"/>\n    <atom id=\"NAD-atom26\" elementType=\"C\" x2=\"0.96642685\" y2=\"-0.40527576\"/>\n    <atom id=\"NAD-atom27\" elementType=\"C\" x2=\"-0.67146283\" y2=\"-0.6354916\"/>\n    <atom id=\"NAD-atom28\" elementType=\"C\" x2=\"0.556355\" y2=\"-0.5683453\"/>\n    <atom id=\"NAD-atom29\" elementType=\"H\" x2=\"-0.4028777\" y2=\"-0.5779376\"/>\n    <atom id=\"NAD-atom30\" elementType=\"N\" x2=\"-1.0\" y2=\"-0.2589928\"/>\n    <atom id=\"NAD-atom31\" elementType=\"C\" x2=\"0.6834533\" y2=\"-0.8057554\"/>\n    <atom id=\"NAD-atom32\" elementType=\"C\" x2=\"0.37649882\" y2=\"-0.8057554\"/>\n    <atom id=\"NAD-atom33\" elementType=\"H\" x2=\"0.37649882\" y2=\"-0.8800959\"/>\n    <atom id=\"NAD-atom34\" elementType=\"O\" x2=\"-0.25659472\" y2=\"-0.71702635\"/>\n    <atom id=\"NAD-atom35\" elementType=\"O\" x2=\"-0.15347719\" y2=\"-0.83693045\"/>\n    <atom id=\"NAD-atom36\" elementType=\"O\" x2=\"0.53237414\" y2=\"-0.7505995\"/>\n    <atom id=\"NAD-atom37\" elementType=\"C\" x2=\"-0.58752996\" y2=\"-0.7146283\"/>\n    <atom id=\"NAD-atom38\" elementType=\"C\" x2=\"0.8153478\" y2=\"-0.42206234\"/>\n    <atom id=\"NAD-atom39\" elementType=\"C\" x2=\"0.8153478\" y2=\"-0.5683453\"/>\n    <atom id=\"NAD-atom40\" elementType=\"O\" x2=\"0.45803356\" y2=\"-1.0\"/>\n    <atom id=\"NAD-atom41\" elementType=\"O\" x2=\"0.10791373\" y2=\"-0.83693045\" formalCharge=\"-1\"/>\n    <atom id=\"NAD-atom42\" elementType=\"O\" x2=\"0.96642685\" y2=\"-0.28537166\"/>\n    <atom id=\"NAD-atom43\" elementType=\"P\" x2=\"0.10791373\" y2=\"-0.71702635\"/>\n    <atom id=\"NAD-atom44\" elementType=\"N\" x2=\"-0.8920863\" y2=\"-0.4484412\"/>\n    <atom id=\"NAD-atom45\" elementType=\"C\" x2=\"-0.47961628\" y2=\"-0.7146283\"/>\n    <atom id=\"NAD-atom46\" elementType=\"H\" x2=\"-0.47961628\" y2=\"-0.64028776\"/>\n    <atom id=\"NAD-atom47\" elementType=\"O\" x2=\"0.10791373\" y2=\"-0.5971223\"/>\n    <atom id=\"NAD-atom48\" elementType=\"H\" x2=\"0.6834533\" y2=\"-0.8800959\"/>\n    <atom id=\"NAD-atom49\" elementType=\"C\" x2=\"0.556355\" y2=\"-0.4172662\"/>\n    <atom id=\"NAD-atom50\" elementType=\"N\" x2=\"-0.67146283\" y2=\"-0.20383692\"/>\n    <atom id=\"NAD-atom51\" elementType=\"C\" x2=\"-0.7793765\" y2=\"-0.3860911\"/>\n    <atom id=\"NAD-atom52\" elementType=\"N\" x2=\"0.997602\" y2=\"-0.5203837\"/>\n   </atomArray>\n   <bondArray>\n    <bond id=\"NAD-bond1\" atomRefs=\"NAD-atom52 NAD-atom26\" order=\"1\"/>\n    <bond id=\"NAD-bond2\" atomRefs=\"NAD-atom51 NAD-atom3\" order=\"A\"/>\n    <bond id=\"NAD-bond3\" atomRefs=\"NAD-atom50 NAD-atom24\" order=\"A\"/>\n    <bond id=\"NAD-bond4\" atomRefs=\"NAD-atom49 NAD-atom10\" order=\"A\"/>\n    <bond id=\"NAD-bond5\" atomRefs=\"NAD-atom48 NAD-atom31\" order=\"1\"/>\n    <bond id=\"NAD-bond6\" atomRefs=\"NAD-atom47 NAD-atom43\" order=\"2\"/>\n    <bond id=\"NAD-bond7\" atomRefs=\"NAD-atom46 NAD-atom45\" order=\"1\"/>\n    <bond id=\"NAD-bond8\" atomRefs=\"NAD-atom45 NAD-atom37\" order=\"1\"/>\n    <bond id=\"NAD-bond9\" atomRefs=\"NAD-atom44 NAD-atom51\" order=\"A\"/>\n    <bond id=\"NAD-bond10\" atomRefs=\"NAD-atom43 NAD-atom7\" order=\"1\"/>\n    <bond id=\"NAD-bond11\" atomRefs=\"NAD-atom42 NAD-atom26\" order=\"2\"/>\n    <bond id=\"NAD-bond12\" atomRefs=\"NAD-atom41 NAD-atom43\" order=\"1\"/>\n    <bond id=\"NAD-bond13\" atomRefs=\"NAD-atom40 NAD-atom6\" order=\"1\"/>\n    <bond id=\"NAD-bond14\" atomRefs=\"NAD-atom39 NAD-atom2\" order=\"A\"/>\n    <bond id=\"NAD-bond15\" atomRefs=\"NAD-atom38 NAD-atom39\" order=\"A\"/>\n    <bond id=\"NAD-bond16\" atomRefs=\"NAD-atom36 NAD-atom32\" order=\"1\"/>\n    <bond id=\"NAD-bond17\" atomRefs=\"NAD-atom35 NAD-atom14\" order=\"1\"/>\n    <bond id=\"NAD-bond18\" atomRefs=\"NAD-atom34 NAD-atom1\" order=\"1\"/>\n    <bond id=\"NAD-bond19\" atomRefs=\"NAD-atom33 NAD-atom32\" order=\"1\"/>\n    <bond id=\"NAD-bond20\" atomRefs=\"NAD-atom32 NAD-atom6\" order=\"1\"/>\n    <bond id=\"NAD-bond21\" atomRefs=\"NAD-atom32 NAD-atom13\" order=\"1\"/>\n    <bond id=\"NAD-bond22\" atomRefs=\"NAD-atom31 NAD-atom20\" order=\"1\"/>\n    <bond id=\"NAD-bond23\" atomRefs=\"NAD-atom31 NAD-atom36\" order=\"1\"/>\n    <bond id=\"NAD-bond24\" atomRefs=\"NAD-atom30 NAD-atom11\" order=\"A\"/>\n    <bond id=\"NAD-bond25\" atomRefs=\"NAD-atom29 NAD-atom17\" order=\"1\"/>\n    <bond id=\"NAD-bond26\" atomRefs=\"NAD-atom28 NAD-atom49\" order=\"A\"/>\n    <bond id=\"NAD-bond27\" atomRefs=\"NAD-atom27 NAD-atom37\" order=\"1\"/>\n    <bond id=\"NAD-bond28\" atomRefs=\"NAD-atom27 NAD-atom4\" order=\"1\"/>\n    <bond id=\"NAD-bond29\" atomRefs=\"NAD-atom26 NAD-atom38\" order=\"1\"/>\n    <bond id=\"NAD-bond30\" atomRefs=\"NAD-atom25 NAD-atom6\" order=\"1\"/>\n    <bond id=\"NAD-bond31\" atomRefs=\"NAD-atom24 NAD-atom4\" order=\"A\"/>\n    <bond id=\"NAD-bond32\" atomRefs=\"NAD-atom23 NAD-atom37\" order=\"1\"/>\n    <bond id=\"NAD-bond33\" atomRefs=\"NAD-atom22 NAD-atom20\" order=\"1\"/>\n    <bond id=\"NAD-bond34\" atomRefs=\"NAD-atom21 NAD-atom16\" order=\"1\"/>\n    <bond id=\"NAD-bond35\" atomRefs=\"NAD-atom20 NAD-atom6\" order=\"1\"/>\n    <bond id=\"NAD-bond36\" atomRefs=\"NAD-atom19 NAD-atom45\" order=\"1\"/>\n    <bond id=\"NAD-bond37\" atomRefs=\"NAD-atom18 NAD-atom14\" order=\"2\"/>\n    <bond id=\"NAD-bond38\" atomRefs=\"NAD-atom17 NAD-atom45\" order=\"1\"/>\n    <bond id=\"NAD-bond39\" atomRefs=\"NAD-atom17 NAD-atom12\" order=\"1\"/>\n    <bond id=\"NAD-bond40\" atomRefs=\"NAD-atom16 NAD-atom30\" order=\"A\"/>\n    <bond id=\"NAD-bond41\" atomRefs=\"NAD-atom15 NAD-atom43\" order=\"1\"/>\n    <bond id=\"NAD-bond42\" atomRefs=\"NAD-atom14 NAD-atom34\" order=\"1\"/>\n    <bond id=\"NAD-bond43\" atomRefs=\"NAD-atom13 NAD-atom15\" order=\"1\"/>\n    <bond id=\"NAD-bond44\" atomRefs=\"NAD-atom12 NAD-atom27\" order=\"1\"/>\n    <bond id=\"NAD-bond45\" atomRefs=\"NAD-atom11 NAD-atom44\" order=\"A\"/>\n    <bond id=\"NAD-bond46\" atomRefs=\"NAD-atom10 NAD-atom38\" order=\"A\"/>\n    <bond id=\"NAD-bond47\" atomRefs=\"NAD-atom9 NAD-atom37\" order=\"1\"/>\n    <bond id=\"NAD-bond48\" atomRefs=\"NAD-atom8 NAD-atom20\" order=\"1\"/>\n    <bond id=\"NAD-bond49\" atomRefs=\"NAD-atom7 NAD-atom14\" order=\"1\"/>\n    <bond id=\"NAD-bond50\" atomRefs=\"NAD-atom5 NAD-atom27\" order=\"1\"/>\n    <bond id=\"NAD-bond51\" atomRefs=\"NAD-atom4 NAD-atom51\" order=\"A\"/>\n    <bond id=\"NAD-bond52\" atomRefs=\"NAD-atom3 NAD-atom50\" order=\"A\"/>\n    <bond id=\"NAD-bond53\" atomRefs=\"NAD-atom3 NAD-atom16\" order=\"A\"/>\n    <bond id=\"NAD-bond54\" atomRefs=\"NAD-atom2 NAD-atom31\" order=\"1\"/>\n    <bond id=\"NAD-bond55\" atomRefs=\"NAD-atom2 NAD-atom28\" order=\"A\"/>\n    <bond id=\"NAD-bond56\" atomRefs=\"NAD-atom1 NAD-atom17\" order=\"1\"/>\n   </bondArray>\n   <formula concise=\"C 21 H 27 N 7 O 14 P 2\" formalCharge=\"0\"/>\n   <float title=\"molecularWeight\" units=\"g/mol\">663.43</float>\n   <string title=\"smiles\">C([CH]1(O[CH]([CH](O)[CH](O)1)n2(c3(c(nc2)c(N)ncn3))))OP(=O)(O)OP([O-1])(=O)OC[CH]4(O[CH]([CH](O)[CH](O)4)[n+1]5(cc(C(N)=O)ccc5))</string>\n  </molecule>\n </cml>"}
+{"value":"GapA"}
+{"value":"P-glyceroyl-P"}
+{"value":"663.43"}
+{"value":"J Mol Biol 1989;207(4);805-21"}
+{"value":"4.1.2.13"}
+{"value":"glucose-6-phosphate"}
+{"value":"nicotinamide adenine dinucleotide reduced"}
+{"value":"fructose bisphosphate aldolase monomer"}
+{"value":"Crystal structure of unliganded phosphofructokinase from Escherichia coli."}
+{"value":"The dhnA gene of Escherichia coli encodes a class I fructose bisphosphate aldolase."}
+{"value":"D-glyceraldehyde-3-P"}
+{"value":"Vanadate strongly inhibits the enzyme.  |CITS: [99364512]| "}
+{"value":"2-P-D-glycerate"}
+{"value":"266.038"}
+{"value":"b3612"}
+{"value":"340.117"}
+{"value":"1984"}
+{"value":"D-glucose-6-P"}
+{"value":"1531298"}
+{"value":"PGLUCISOM-RXN"}
+{"value":"BTS"}
+{"value":"39.098"}
+{"value":"F-"}
+{"value":"2PFK"}
+{"value":"fructose-1,6-bisphosphate aldolase"}
+{"value":"PKI-COMPLEX"}
+{"value":"dihydroxy-acetone-phosphate"}
+{"value":"succinyl-S-CoA"}
+{"value":"1,3-diphosphateglycerate"}
+{"value":"glucose-6-P"}
+{"value":"7732-18-5"}
+{"value":"phosphoglucose isomerase"}
+{"value":"adenylate"}
+{"value":"glycerate-3-P"}
+{"value":"A conformational transition involved in antagonistic substrate binding to the allosteric phosphofructokinase from Escherichia coli."}
+{"value":"Gad"}
+{"value":"c00074"}
+{"value":"3-phosphoglycerate"}
+{"value":" <cml>  <molecule id=\"GDP\" title=\"GDP\" dictRef=\"dictGDP\">\n   <atomArray>\n    <atom id=\"GDP-atom1\" elementType=\"N\" x2=\"-0.05666667\" y2=\"0.06666667\"/>\n    <atom id=\"GDP-atom2\" elementType=\"H\" x2=\"0.99666667\" y2=\"-0.7366667\"/>\n    <atom id=\"GDP-atom3\" elementType=\"N\" x2=\"0.99666667\" y2=\"0.2\"/>\n    <atom id=\"GDP-atom4\" elementType=\"N\" x2=\"0.4\" y2=\"0.046666667\"/>\n    <atom id=\"GDP-atom5\" elementType=\"N\" x2=\"0.18\" y2=\"0.44\"/>\n    <atom id=\"GDP-atom6\" elementType=\"C\" x2=\"0.26666668\" y2=\"-0.39333335\"/>\n    <atom id=\"GDP-atom7\" elementType=\"C\" x2=\"0.99666667\" y2=\"0.42333335\"/>\n    <atom id=\"GDP-atom8\" elementType=\"O\" x2=\"-0.7266667\" y2=\"-0.12\"/>\n    <atom id=\"GDP-atom9\" elementType=\"N\" x2=\"0.81666666\" y2=\"0.5466667\"/>\n    <atom id=\"GDP-atom10\" elementType=\"O\" x2=\"0.41333333\" y2=\"-1.0\"/>\n    <atom id=\"GDP-atom11\" elementType=\"C\" x2=\"0.62\" y2=\"0.44\"/>\n    <atom id=\"GDP-atom12\" elementType=\"H\" x2=\"0.41333333\" y2=\"-0.67333335\"/>\n    <atom id=\"GDP-atom13\" elementType=\"O\" x2=\"-0.25333333\" y2=\"-0.6666667\"/>\n    <atom id=\"GDP-atom14\" elementType=\"O\" x2=\"0.85333335\" y2=\"-1.0\"/>\n    <atom id=\"GDP-atom15\" elementType=\"O\" x2=\"-0.25333333\" y2=\"-0.12\"/>\n    <atom id=\"GDP-atom16\" elementType=\"H\" x2=\"0.0\" y2=\"0.54333335\"/>\n    <atom id=\"GDP-atom17\" elementType=\"O\" x2=\"0.4\" y2=\"0.85\"/>\n    <atom id=\"GDP-atom18\" elementType=\"H\" x2=\"0.85333335\" y2=\"-0.67333335\"/>\n    <atom id=\"GDP-atom19\" elementType=\"C\" x2=\"0.26666668\" y2=\"-0.5733333\"/>\n    <atom id=\"GDP-atom20\" elementType=\"C\" x2=\"0.4\" y2=\"0.57666665\"/>\n    <atom id=\"GDP-atom21\" elementType=\"O\" x2=\"-0.7266667\" y2=\"-0.6666667\"/>\n    <atom id=\"GDP-atom22\" elementType=\"H\" x2=\"0.26666668\" y2=\"-0.7366667\"/>\n    <atom id=\"GDP-atom23\" elementType=\"P\" x2=\"-0.25333333\" y2=\"-0.39333335\"/>\n    <atom id=\"GDP-atom24\" elementType=\"C\" x2=\"0.85333335\" y2=\"-0.83666664\"/>\n    <atom id=\"GDP-atom25\" elementType=\"O\" x2=\"-1.0\" y2=\"-0.39333335\"/>\n    <atom id=\"GDP-atom26\" elementType=\"O\" x2=\"-0.45\" y2=\"-0.39333335\"/>\n    <atom id=\"GDP-atom27\" elementType=\"C\" x2=\"0.99666667\" y2=\"-0.5733333\"/>\n    <atom id=\"GDP-atom28\" elementType=\"C\" x2=\"0.18\" y2=\"0.2\"/>\n    <atom id=\"GDP-atom29\" elementType=\"C\" x2=\"0.41333333\" y2=\"-0.83666664\"/>\n    <atom id=\"GDP-atom30\" elementType=\"C\" x2=\"0.62\" y2=\"0.2\"/>\n    <atom id=\"GDP-atom31\" elementType=\"O\" x2=\"0.62666667\" y2=\"-0.35666665\"/>\n    <atom id=\"GDP-atom32\" elementType=\"P\" x2=\"-0.7266667\" y2=\"-0.39333335\"/>\n    <atom id=\"GDP-atom33\" elementType=\"O\" x2=\"0.02\" y2=\"-0.39333335\"/>\n   </atomArray>\n   <bondArray>\n    <bond id=\"GDP-bond1\" atomRefs=\"GDP-atom33 GDP-atom6\" order=\"1\"/>\n    <bond id=\"GDP-bond2\" atomRefs=\"GDP-atom32 GDP-atom26\" order=\"1\"/>\n    <bond id=\"GDP-bond3\" atomRefs=\"GDP-atom31 GDP-atom27\" order=\"1\"/>\n    <bond id=\"GDP-bond4\" atomRefs=\"GDP-atom30 GDP-atom4\" order=\"A\"/>\n    <bond id=\"GDP-bond5\" atomRefs=\"GDP-atom30 GDP-atom3\" order=\"A\"/>\n    <bond id=\"GDP-bond6\" atomRefs=\"GDP-atom29 GDP-atom24\" order=\"1\"/>\n    <bond id=\"GDP-bond7\" atomRefs=\"GDP-atom28 GDP-atom5\" order=\"A\"/>\n    <bond id=\"GDP-bond8\" atomRefs=\"GDP-atom27 GDP-atom24\" order=\"1\"/>\n    <bond id=\"GDP-bond9\" atomRefs=\"GDP-atom27 GDP-atom3\" order=\"1\"/>\n    <bond id=\"GDP-bond10\" atomRefs=\"GDP-atom26 GDP-atom23\" order=\"1\"/>\n    <bond id=\"GDP-bond11\" atomRefs=\"GDP-atom25 GDP-atom32\" order=\"2\"/>\n    <bond id=\"GDP-bond12\" atomRefs=\"GDP-atom23 GDP-atom33\" order=\"1\"/>\n    <bond id=\"GDP-bond13\" atomRefs=\"GDP-atom22 GDP-atom19\" order=\"1\"/>\n    <bond id=\"GDP-bond14\" atomRefs=\"GDP-atom21 GDP-atom32\" order=\"1\"/>\n    <bond id=\"GDP-bond15\" atomRefs=\"GDP-atom20 GDP-atom11\" order=\"A\"/>\n    <bond id=\"GDP-bond16\" atomRefs=\"GDP-atom19 GDP-atom29\" order=\"1\"/>\n    <bond id=\"GDP-bond17\" atomRefs=\"GDP-atom19 GDP-atom31\" order=\"1\"/>\n    <bond id=\"GDP-bond18\" atomRefs=\"GDP-atom18 GDP-atom24\" order=\"1\"/>\n    <bond id=\"GDP-bond19\" atomRefs=\"GDP-atom17 GDP-atom20\" order=\"2\"/>\n    <bond id=\"GDP-bond20\" atomRefs=\"GDP-atom16 GDP-atom5\" order=\"1\"/>\n    <bond id=\"GDP-bond21\" atomRefs=\"GDP-atom15 GDP-atom23\" order=\"2\"/>\n    <bond id=\"GDP-bond22\" atomRefs=\"GDP-atom14 GDP-atom24\" order=\"1\"/>\n    <bond id=\"GDP-bond23\" atomRefs=\"GDP-atom13 GDP-atom23\" order=\"1\"/>\n    <bond id=\"GDP-bond24\" atomRefs=\"GDP-atom12 GDP-atom29\" order=\"1\"/>\n    <bond id=\"GDP-bond25\" atomRefs=\"GDP-atom11 GDP-atom30\" order=\"A\"/>\n    <bond id=\"GDP-bond26\" atomRefs=\"GDP-atom10 GDP-atom29\" order=\"1\"/>\n    <bond id=\"GDP-bond27\" atomRefs=\"GDP-atom9 GDP-atom11\" order=\"A\"/>\n    <bond id=\"GDP-bond28\" atomRefs=\"GDP-atom8 GDP-atom32\" order=\"1\"/>\n    <bond id=\"GDP-bond29\" atomRefs=\"GDP-atom7 GDP-atom9\" order=\"A\"/>\n    <bond id=\"GDP-bond30\" atomRefs=\"GDP-atom6 GDP-atom19\" order=\"1\"/>\n    <bond id=\"GDP-bond31\" atomRefs=\"GDP-atom5 GDP-atom20\" order=\"A\"/>\n    <bond id=\"GDP-bond32\" atomRefs=\"GDP-atom4 GDP-atom28\" order=\"A\"/>\n    <bond id=\"GDP-bond33\" atomRefs=\"GDP-atom3 GDP-atom7\" order=\"A\"/>\n    <bond id=\"GDP-bond34\" atomRefs=\"GDP-atom2 GDP-atom27\" order=\"1\"/>\n    <bond id=\"GDP-bond35\" atomRefs=\"GDP-atom1 GDP-atom28\" order=\"1\"/>\n   </bondArray>\n   <formula concise=\"C 10 H 15 N 5 O 11 P 2\" formalCharge=\"-3\"/>\n   <float title=\"molecularWeight\" units=\"g/mol\">443.203</float>\n   <string title=\"smiles\">C(OP(O)(=O)OP(O)(=O)O)[CH]1(O[CH]([CH](O)[CH]1O)n2(c3(c(nc2)c(=O)[nH]c(n3)N)))</string>\n  </molecule>\n </cml>"}
+{"value":"Purification and characterization of the class-II D-fructose 1,6-bisphosphate aldolase from Escherichia coli (Crookes' strain)."}
+{"value":"18.015"}
+{"value":"Pgi"}
+{"value":"Biochemistry 1991;30(34);8477-80"}
+{"value":"MSRRLRRTKIVTTLGPATDRDNNLEKVIAAGANVVRMNFSHGSPEDHKMRADKVREIAAKLGRHVAILGDLQGPKIRVSTFKEGKVFLNIGDKFLLDANLGKGEGDKEKVGIDYKGLPADVVPGDILLLDDGRVQLKVLEVQGMKVFTEVTVGGPLSNNKGINKLGGGLSAEALTEKDKADIKTAALIGVDYLAVSFPRCGEDLNYARRLARDAGCDAKIVAKVERAEAVCSQDAMDDIILASDVVMVARGDLGVEIGDPELVGIQKALIRRARQLNRAVITATQMMESMITNPMPTRAEVMDVANAVLDGTDAVMLSAETAAGQYPSETVAAMARVCLGAEKIPSINVSKHRLDVQFDNVEEAIAMSAMYAANHLKGVTAIITMTESGRTALMTSRISSGLPIFAMSRHERTLNLTALYRGVTPVHFDSANDGVAAASEAVNLLRDKGYLMSGDLVIVTQGDVMSTVGSTNTTRILTVE"}
+{"value":"Berry A"}
+{"value":"2.7.2.3"}
+{"value":"J Mol Biol 1988;204(4);973-94"}
+{"value":"2-phospho-D-glycerate phosphotransferase"}
+{"value":"Hellinga HW"}
+{"value":"D-fructose-6-P"}
+{"value":"GpmM"}
+{"value":"Glycerate 3-P kinase"}
+{"value":"diphosphopyridine nucleotide reduced"}
+{"value":"PHOSPHOHEXOISOMERASE"}
+{"value":"glyceraldehyde 3-phosphate oxidation"}
+{"value":"Endresen A"}
+{"value":"90% of the activity present in the wild type strain is pfk-1.\n|CITS: [83294514]|\nThe enzyme shows cooperative kinetics with the substrate\nfructose-6-phosphate but not with the other\nsubstrate ATP. |CITS: [85203917]| The reverse reaction does\nnot participate in gluconeogenesis: fdp phosphatase mutants\nare deficient in gluconeogenesis.|CITS: [78194149]|\nStudies on phosphfructokinase-1 include subunit structure\n|CITS:[91255189]|, ligand binding |CITS: [91355204]| and pH\ndependence |CITS: [91255189]|. The allosteric properties of\nphosphofructokinase-1 are due in part to ligand binding and in\npart to the kinetics of the reaction. |CITS: [92144584]|"}
+{"value":"J Biol Chem 1971;246(22);6797-802"}
+{"value":"GpmB"}
+{"value":"6-phosphofructokinase-1"}
+{"value":"c0159"}
+{"value":"phosphoglycerate mutase, BPG-independent"}
+{"value":" <cml>  <molecule id=\"GLYCEROL-3P\" title=\"glycerol-3-phosphate\" dictRef=\"dictGLYCEROL-3P\">\n   <atomArray>\n    <atom id=\"GLYCEROL-3P-atom1\" elementType=\"O\" x2=\"-0.06931\" y2=\"0.43564\"/>\n    <atom id=\"GLYCEROL-3P-atom2\" elementType=\"O\" x2=\"-1.0\" y2=\"-0.29703\"/>\n    <atom id=\"GLYCEROL-3P-atom3\" elementType=\"P\" x2=\"0.63036\" y2=\"-0.63036\"/>\n    <atom id=\"GLYCEROL-3P-atom4\" elementType=\"O\" x2=\"0.25413\" y2=\"-0.88779\"/>\n    <atom id=\"GLYCEROL-3P-atom5\" elementType=\"C\" x2=\"-0.07261\" y2=\"-0.26073\"/>\n    <atom id=\"GLYCEROL-3P-atom6\" elementType=\"O\" x2=\"0.36964\" y2=\"-0.26073\"/>\n    <atom id=\"GLYCEROL-3P-atom7\" elementType=\"C\" x2=\"-0.72277\" y2=\"0.06271\"/>\n    <atom id=\"GLYCEROL-3P-atom8\" elementType=\"C\" x2=\"-0.33003\" y2=\"0.06271\"/>\n    <atom id=\"GLYCEROL-3P-atom9\" elementType=\"O\" x2=\"0.9967\" y2=\"-0.35974\"/>\n    <atom id=\"GLYCEROL-3P-atom10\" elementType=\"O\" x2=\"0.90099\" y2=\"-1.0\"/>\n   </atomArray>\n   <bondArray>\n    <bond id=\"GLYCEROL-3P-bond1\" atomRefs=\"GLYCEROL-3P-atom10 GLYCEROL-3P-atom3\" order=\"1\"/>\n    <bond id=\"GLYCEROL-3P-bond2\" atomRefs=\"GLYCEROL-3P-atom9 GLYCEROL-3P-atom3\" order=\"2\"/>\n    <bond id=\"GLYCEROL-3P-bond3\" atomRefs=\"GLYCEROL-3P-atom8 GLYCEROL-3P-atom5\" order=\"1\"/>\n    <bond id=\"GLYCEROL-3P-bond4\" atomRefs=\"GLYCEROL-3P-atom7 GLYCEROL-3P-atom8\" order=\"1\"/>\n    <bond id=\"GLYCEROL-3P-bond5\" atomRefs=\"GLYCEROL-3P-atom6 GLYCEROL-3P-atom3\" order=\"1\"/>\n    <bond id=\"GLYCEROL-3P-bond6\" atomRefs=\"GLYCEROL-3P-atom5 GLYCEROL-3P-atom6\" order=\"1\"/>\n    <bond id=\"GLYCEROL-3P-bond7\" atomRefs=\"GLYCEROL-3P-atom4 GLYCEROL-3P-atom3\" order=\"1\"/>\n    <bond id=\"GLYCEROL-3P-bond8\" atomRefs=\"GLYCEROL-3P-atom2 GLYCEROL-3P-atom7\" order=\"1\"/>\n    <bond id=\"GLYCEROL-3P-bond9\" atomRefs=\"GLYCEROL-3P-atom1 GLYCEROL-3P-atom8\" order=\"1\"/>\n   </bondArray>\n   <formula concise=\"C 3 H 9 O 6 P 1\" formalCharge=\"0\"/>\n   <float title=\"molecularWeight\" units=\"g/mol\">172.074</float>\n   <string title=\"smiles\">C(C(O)CO)OP(=O)(O)O</string>\n  </molecule>\n </cml>"}
+{"value":"Ca<SUP>+2</SUP>"}
+{"value":"Phosphoglycerate kinase is one of the proteins induced by anaerobiosis.\n|CITS:[89306676]| The gene is transcribed from two promoters, one immediately\nin front of an upstream gene coding for a 38-kDa polypeptide of\nunknown function. The pgk gene was also found to show growth phase regulation.  A\nstructural determinant for glycerate 3-P kinase is located near serA.\nThe map order is speB-pgk-serA-lysA-argA-eno-cysC.|CITS:[76195925]|\n\nPgk has similarity to an <i>Edwardsiella ictaluri</i> protein |CITS: [12542086]|."}
+{"value":"FRUCBISALD-CLASSII"}
+{"value":"Yang Y"}
+{"value":"dihydroxyacetone 3-phosphate"}
+{"value":"127-17-3"}
+{"value":"Baldwin SA"}
+{"value":"diphosphopyridine nucleotide"}
+{"value":"867.608"}
+{"value":"ALDOLASE"}
+{"value":"PGAM"}
+{"value":"OXOISOMERASE"}
+{"value":"P11537"}
+{"value":"94.971"}
+{"value":"6PFK-1-CPX"}
+{"value":"Phosphofructokinase."}
+{"value":"NP_415276"}
+{"value":"1991"}
+{"value":"NP_418449"}
+{"value":"2.7.1.40"}
+{"value":"B3916"}
+{"value":"347.224"}
+{"value":"9696782"}
+{"value":"GpmI"}
+{"value":"NAD"}
+{"value":"The amino acid sequence around the active site is perfectly\nconserved in all known triose phosphate isomerases and can be\nused as a signature pattern\nfor this type of enzyme.|CITS: [Prosite]|"}
+{"value":"D-phosphoglycerate 2,3-phosphomutase 2"}
+{"value":"In this reaction a phosphoryl group is transferred from the acyl\n phosphate of 1,3 diphosphoglycerate to ADP thereby forming ATP and\n 3-phosphoglycerate.|CITS:[90336971]|"}
+{"value":"inorganic phosphate"}
+{"value":"77-92-9"}
+{"value":"B1676"}
+{"value":"Alberro MR"}
+{"value":"6235149"}
+{"value":"NP_418351"}
+{"value":"Bourgain F"}
+{"value":"Pyruvate kinase I and pyruvate kinase II differ in physical and chemical properties as\nwell as in their kinetic behavior.  Although the two forms are under\nindependent genetic control they do coexist in a wide range of\nnutritional and metabolic states. The two forms are\nnot interconvertible.  Both show positive cooperative effects with\nrespect to the substrate phosphoenolpyruvate.|CITS:[83114522]| The\nenzyme has a low nucleotide specificity and the 5'-diphosphates of\nguanosine, inosine, uridine and cytidine can all serve as phospho\nacceptors.|CITS: [90336973]| Form I from E coli unlike form II is remarkably\nstable. |CITS:[91315755]|"}
+{"value":"H2O"}
+{"value":" <cml>  <molecule id=\"K+\" title=\"K+\" dictRef=\"dictK+\">\n   <atomArray>\n    <atom id=\"K+-atom1\" elementType=\"K\" x2=\"-1.0\" y2=\"-1.0\" formalCharge=\"1\"/>\n   </atomArray>\n   <bondArray>\n   </bondArray>\n   <formula concise=\"K 1\" formalCharge=\"1\"/>\n   <float title=\"molecularWeight\" units=\"g/mol\">39.098</float>\n   <string title=\"smiles\">[K+1]</string>\n  </molecule>\n </cml>"}
+{"value":"fructose-6-phosphate phosphorylation"}
+{"value":"2-phosphoglycerate dehydration"}
+{"value":"1ZEN"}
+{"value":" <cml>  <molecule id=\"2-PG\" title=\"2-phosphoglycerate\" dictRef=\"dict2-PG\">\n   <atomArray>\n    <atom id=\"2-PG-atom1\" elementType=\"C\" x2=\"2.8208\" y2=\"-1.4\"/>\n    <atom id=\"2-PG-atom2\" elementType=\"C\" x2=\"2.8208\" y2=\"-0.65\"/>\n    <atom id=\"2-PG-atom3\" elementType=\"O\" x2=\"2.1713\" y2=\"-1.775\"/>\n    <atom id=\"2-PG-atom4\" elementType=\"O\" x2=\"3.4704\" y2=\"-1.775\"/>\n    <atom id=\"2-PG-atom5\" elementType=\"C\" x2=\"2.8208\" y2=\"0.1\"/>\n    <atom id=\"2-PG-atom6\" elementType=\"O\" x2=\"3.4704\" y2=\"0.475\"/>\n    <atom id=\"2-PG-atom7\" elementType=\"P\" x2=\"1.2603\" y2=\"-0.6662\"/>\n    <atom id=\"2-PG-atom8\" elementType=\"O\" x2=\"1.2502\" y2=\"0.0671\"/>\n    <atom id=\"2-PG-atom9\" elementType=\"O\" x2=\"0.452\" y2=\"-0.652\"/>\n    <atom id=\"2-PG-atom10\" elementType=\"O\" x2=\"1.2663\" y2=\"-1.4037\"/>\n    <atom id=\"2-PG-atom11\" elementType=\"O\" x2=\"2.0727\" y2=\"-0.6505\"/>\n   </atomArray>\n   <bondArray>\n    <bond id=\"2-PG-bond1\" atomRefs=\"2-PG-atom7 2-PG-atom11\" order=\"1\"/>\n    <bond id=\"2-PG-bond2\" atomRefs=\"2-PG-atom7 2-PG-atom10\" order=\"1\"/>\n    <bond id=\"2-PG-bond3\" atomRefs=\"2-PG-atom7 2-PG-atom9\" order=\"2\"/>\n    <bond id=\"2-PG-bond4\" atomRefs=\"2-PG-atom7 2-PG-atom8\" order=\"1\"/>\n    <bond id=\"2-PG-bond5\" atomRefs=\"2-PG-atom5 2-PG-atom6\" order=\"1\"/>\n    <bond id=\"2-PG-bond6\" atomRefs=\"2-PG-atom2 2-PG-atom5\" order=\"1\"/>\n    <bond id=\"2-PG-bond7\" atomRefs=\"2-PG-atom2 2-PG-atom11\" order=\"1\"/>\n    <bond id=\"2-PG-bond8\" atomRefs=\"2-PG-atom1 2-PG-atom4\" order=\"2\"/>\n    <bond id=\"2-PG-bond9\" atomRefs=\"2-PG-atom1 2-PG-atom3\" order=\"1\"/>\n    <bond id=\"2-PG-bond10\" atomRefs=\"2-PG-atom1 2-PG-atom2\" order=\"1\"/>\n   </bondArray>\n   <formula concise=\"C 3 H 7 O 7 P 1\" formalCharge=\"0\"/>\n   <float title=\"molecularWeight\" units=\"g/mol\">186.058</float>\n   <string title=\"smiles\">C(O)(=O)C(CO)OP(=O)(O)O</string>\n  </molecule>\n </cml>"}
+{"value":"triose phosphate isomerase"}
+{"value":"Daldal F"}
+{"value":"phosphotriose isomerase"}
+{"value":"443.203"}
+{"value":"phosphoglycerate phosphorylation"}
+{"value":"NP_416237"}
+{"value":"glycerol-3-phosphate"}
+{"value":"B3612"}
+{"value":"2-phospho-D-glycerate hydrolyase"}
+{"value":"4.2.1.11"}
+{"value":"dihydronicotinamide adenine dinucleotide"}
+{"value":"Babul J"}
+{"value":"pyruvic acid"}
+{"value":"BOROHYDRIDE"}
+{"value":"phosphate-inorganic"}
+{"value":"6-phosphofructokinase-1 monomer"}
+{"value":"B0755"}
+{"value":"PO<SUB>4</SUB><SUP>3-</SUP>"}
+{"value":"Boschi-Muller S"}
+{"value":"PHOSPHOTRIOSE ISOMERASE"}
+{"value":"b0755"}
+{"value":"glyceraldehyde-3-P"}
+{"value":"PFK I"}
+{"value":"succ-coenzyme-A"}
+{"value":"glyceraldehyde 3-phosphate dehydrogenase-A monomer"}
+{"value":"2-deoxyglucose-6-p is a known inhibitor in mammalian\n systems.  E.coli cells with mutated pgi gene apparently utilize\n glucose primarily by the pentose phosphate pathway and to a\n lesser extent by the Entner-Duodoroff pathway. |CITS:[89364675]|"}
+{"value":" <cml>  <molecule id=\"DIHYDROXY-ACETONE-PHOSPHATE\" title=\"dihydroxy-acetone-phosphate\" dictRef=\"dictDIHYDROXY-ACETONE-PHOSPHATE\">\n   <atomArray>\n    <atom id=\"DIHYDROXY-ACETONE-PHOSPHATE-atom1\" elementType=\"O\" x2=\"0.60784\" y2=\"-1.0\"/>\n    <atom id=\"DIHYDROXY-ACETONE-PHOSPHATE-atom2\" elementType=\"O\" x2=\"-1.0\" y2=\"-0.53922\"/>\n    <atom id=\"DIHYDROXY-ACETONE-PHOSPHATE-atom3\" elementType=\"P\" x2=\"0.60784\" y2=\"-0.61111\"/>\n    <atom id=\"DIHYDROXY-ACETONE-PHOSPHATE-atom4\" elementType=\"O\" x2=\"-0.38562\" y2=\"-0.21242\"/>\n    <atom id=\"DIHYDROXY-ACETONE-PHOSPHATE-atom5\" elementType=\"C\" x2=\"-0.38562\" y2=\"-0.60131\"/>\n    <atom id=\"DIHYDROXY-ACETONE-PHOSPHATE-atom6\" elementType=\"O\" x2=\"0.19608\" y2=\"-0.61111\"/>\n    <atom id=\"DIHYDROXY-ACETONE-PHOSPHATE-atom7\" elementType=\"C\" x2=\"-0.68954\" y2=\"-0.77451\"/>\n    <atom id=\"DIHYDROXY-ACETONE-PHOSPHATE-atom8\" elementType=\"O\" x2=\"0.99673\" y2=\"-0.61111\"/>\n    <atom id=\"DIHYDROXY-ACETONE-PHOSPHATE-atom9\" elementType=\"O\" x2=\"0.60784\" y2=\"-0.22222\"/>\n    <atom id=\"DIHYDROXY-ACETONE-PHOSPHATE-atom10\" elementType=\"C\" x2=\"-0.07843\" y2=\"-0.77451\"/>\n   </atomArray>\n   <bondArray>\n    <bond id=\"DIHYDROXY-ACETONE-PHOSPHATE-bond1\" atomRefs=\"DIHYDROXY-ACETONE-PHOSPHATE-atom10 DIHYDROXY-ACETONE-PHOSPHATE-atom6\" order=\"1\"/>\n    <bond id=\"DIHYDROXY-ACETONE-PHOSPHATE-bond2\" atomRefs=\"DIHYDROXY-ACETONE-PHOSPHATE-atom9 DIHYDROXY-ACETONE-PHOSPHATE-atom3\" order=\"2\"/>\n    <bond id=\"DIHYDROXY-ACETONE-PHOSPHATE-bond3\" atomRefs=\"DIHYDROXY-ACETONE-PHOSPHATE-atom8 DIHYDROXY-ACETONE-PHOSPHATE-atom3\" order=\"1\"/>\n    <bond id=\"DIHYDROXY-ACETONE-PHOSPHATE-bond4\" atomRefs=\"DIHYDROXY-ACETONE-PHOSPHATE-atom7 DIHYDROXY-ACETONE-PHOSPHATE-atom5\" order=\"1\"/>\n    <bond id=\"DIHYDROXY-ACETONE-PHOSPHATE-bond5\" atomRefs=\"DIHYDROXY-ACETONE-PHOSPHATE-atom6 DIHYDROXY-ACETONE-PHOSPHATE-atom3\" order=\"1\"/>\n    <bond id=\"DIHYDROXY-ACETONE-PHOSPHATE-bond6\" atomRefs=\"DIHYDROXY-ACETONE-PHOSPHATE-atom5 DIHYDROXY-ACETONE-PHOSPHATE-atom10\" order=\"1\"/>\n    <bond id=\"DIHYDROXY-ACETONE-PHOSPHATE-bond7\" atomRefs=\"DIHYDROXY-ACETONE-PHOSPHATE-atom4 DIHYDROXY-ACETONE-PHOSPHATE-atom5\" order=\"2\"/>\n    <bond id=\"DIHYDROXY-ACETONE-PHOSPHATE-bond8\" atomRefs=\"DIHYDROXY-ACETONE-PHOSPHATE-atom2 DIHYDROXY-ACETONE-PHOSPHATE-atom7\" order=\"1\"/>\n    <bond id=\"DIHYDROXY-ACETONE-PHOSPHATE-bond9\" atomRefs=\"DIHYDROXY-ACETONE-PHOSPHATE-atom1 DIHYDROXY-ACETONE-PHOSPHATE-atom3\" order=\"1\"/>\n   </bondArray>\n   <formula concise=\"C 3 H 7 O 6 P 1\" formalCharge=\"0\"/>\n   <float title=\"molecularWeight\" units=\"g/mol\">170.058</float>\n   <string title=\"smiles\">C(O)C(=O)COP(O)(=O)O</string>\n  </molecule>\n </cml>"}
+{"value":"PEP"}
+{"value":"GO"}
+{"value":"9531482"}
+{"value":"phosphoglucose isomerase is found primarily in the cytoplasm"}
+{"value":"3-phosphoglyceroyl-P"}
+{"value":"153704"}
+{"value":"D-glyceraldehyde-3-phosphate"}
+{"value":"Eno"}
+{"value":"Isolation and characterization of the phosphoglucose isomerase gene from Escherichia coli."}
+{"value":" <cml>  <molecule id=\"G3P\" title=\"3-phosphoglycerate\" dictRef=\"dictG3P\">\n   <atomArray>\n    <atom id=\"G3P-atom1\" elementType=\"C\" x2=\"5.7\" y2=\"-0.5\"/>\n    <atom id=\"G3P-atom2\" elementType=\"C\" x2=\"5.7\" y2=\"-1.25\"/>\n    <atom id=\"G3P-atom3\" elementType=\"C\" x2=\"5.6995\" y2=\"0.25\"/>\n    <atom id=\"G3P-atom4\" elementType=\"O\" x2=\"6.3499\" y2=\"0.6232\"/>\n    <atom id=\"G3P-atom5\" elementType=\"O\" x2=\"5.0484\" y2=\"0.6225\"/>\n    <atom id=\"G3P-atom6\" elementType=\"O\" x2=\"6.45\" y2=\"-0.4998\"/>\n    <atom id=\"G3P-atom7\" elementType=\"P\" x2=\"7.0977\" y2=\"-1.6376\"/>\n    <atom id=\"G3P-atom8\" elementType=\"O\" x2=\"7.0887\" y2=\"-2.3709\"/>\n    <atom id=\"G3P-atom9\" elementType=\"O\" x2=\"7.8767\" y2=\"-1.6513\"/>\n    <atom id=\"G3P-atom10\" elementType=\"O\" x2=\"7.1108\" y2=\"-0.9002\"/>\n    <atom id=\"G3P-atom11\" elementType=\"O\" x2=\"6.3477\" y2=\"-1.6285\"/>\n   </atomArray>\n   <bondArray>\n    <bond id=\"G3P-bond1\" atomRefs=\"G3P-atom7 G3P-atom11\" order=\"1\"/>\n    <bond id=\"G3P-bond2\" atomRefs=\"G3P-atom7 G3P-atom10\" order=\"1\"/>\n    <bond id=\"G3P-bond3\" atomRefs=\"G3P-atom7 G3P-atom9\" order=\"2\"/>\n    <bond id=\"G3P-bond4\" atomRefs=\"G3P-atom7 G3P-atom8\" order=\"1\"/>\n    <bond id=\"G3P-bond5\" atomRefs=\"G3P-atom2 G3P-atom11\" order=\"1\"/>\n    <bond id=\"G3P-bond6\" atomRefs=\"G3P-atom1 G3P-atom6\" order=\"1\"/>\n    <bond id=\"G3P-bond7\" atomRefs=\"G3P-atom1 G3P-atom3\" order=\"1\"/>\n    <bond id=\"G3P-bond8\" atomRefs=\"G3P-atom3 G3P-atom5\" order=\"2\"/>\n    <bond id=\"G3P-bond9\" atomRefs=\"G3P-atom3 G3P-atom4\" order=\"1\"/>\n    <bond id=\"G3P-bond10\" atomRefs=\"G3P-atom1 G3P-atom2\" order=\"1\"/>\n   </bondArray>\n   <formula concise=\"C 3 H 7 O 7 P 1\" formalCharge=\"0\"/>\n   <float title=\"molecularWeight\" units=\"g/mol\">186.058</float>\n   <string title=\"smiles\">C(OP(=O)(O)O)C(O)C(=O)O</string>\n  </molecule>\n </cml>"}
+{"value":"TIM"}
+{"value":"guanosine-diphosphate"}
+{"value":" <cml>  <molecule id=\"CIT\" title=\"citrate\" dictRef=\"dictCIT\">\n   <atomArray>\n    <atom id=\"CIT-atom1\" elementType=\"O\" x2=\"-0.62098\" y2=\"0.17428\"/>\n    <atom id=\"CIT-atom2\" elementType=\"O\" x2=\"0.6176\" y2=\"0.20135\"/>\n    <atom id=\"CIT-atom3\" elementType=\"O\" x2=\"-1.0\" y2=\"-0.20474\"/>\n    <atom id=\"CIT-atom4\" elementType=\"C\" x2=\"-0.022\" y2=\"-0.45516\"/>\n    <atom id=\"CIT-atom5\" elementType=\"C\" x2=\"-0.62098\" y2=\"-0.20474\"/>\n    <atom id=\"CIT-atom6\" elementType=\"C\" x2=\"-0.022\" y2=\"-0.7665\"/>\n    <atom id=\"CIT-atom7\" elementType=\"C\" x2=\"-0.47885\" y2=\"-0.45516\"/>\n    <atom id=\"CIT-atom8\" elementType=\"O\" x2=\"-0.022\" y2=\"-0.07614\"/>\n    <atom id=\"CIT-atom9\" elementType=\"O\" x2=\"0.27919\" y2=\"-1.0\"/>\n    <atom id=\"CIT-atom10\" elementType=\"C\" x2=\"0.36379\" y2=\"-0.45516\"/>\n    <atom id=\"CIT-atom11\" elementType=\"O\" x2=\"0.99662\" y2=\"-0.17766\"/>\n    <atom id=\"CIT-atom12\" elementType=\"O\" x2=\"-0.3198\" y2=\"-1.0\"/>\n    <atom id=\"CIT-atom13\" elementType=\"C\" x2=\"0.6176\" y2=\"-0.17766\"/>\n   </atomArray>\n   <bondArray>\n    <bond id=\"CIT-bond1\" atomRefs=\"CIT-atom13 CIT-atom10\" order=\"1\"/>\n    <bond id=\"CIT-bond2\" atomRefs=\"CIT-atom12 CIT-atom6\" order=\"1\"/>\n    <bond id=\"CIT-bond3\" atomRefs=\"CIT-atom11 CIT-atom13\" order=\"1\"/>\n    <bond id=\"CIT-bond4\" atomRefs=\"CIT-atom10 CIT-atom4\" order=\"1\"/>\n    <bond id=\"CIT-bond5\" atomRefs=\"CIT-atom9 CIT-atom6\" order=\"2\"/>\n    <bond id=\"CIT-bond6\" atomRefs=\"CIT-atom8 CIT-atom4\" order=\"1\"/>\n    <bond id=\"CIT-bond7\" atomRefs=\"CIT-atom7 CIT-atom4\" order=\"1\"/>\n    <bond id=\"CIT-bond8\" atomRefs=\"CIT-atom6 CIT-atom4\" order=\"1\"/>\n    <bond id=\"CIT-bond9\" atomRefs=\"CIT-atom5 CIT-atom7\" order=\"1\"/>\n    <bond id=\"CIT-bond10\" atomRefs=\"CIT-atom3 CIT-atom5\" order=\"1\"/>\n    <bond id=\"CIT-bond11\" atomRefs=\"CIT-atom2 CIT-atom13\" order=\"2\"/>\n    <bond id=\"CIT-bond12\" atomRefs=\"CIT-atom1 CIT-atom5\" order=\"2\"/>\n   </bondArray>\n   <formula concise=\"C 6 H 8 O 7\" formalCharge=\"0\"/>\n   <float title=\"molecularWeight\" units=\"g/mol\">192.125</float>\n   <string title=\"smiles\">C(=O)(O)CC(C(O)=O)(O)CC(O)=O</string>\n  </molecule>\n </cml>"}
+{"value":"DPN"}
+{"value":"5.3.1.9"}
+{"value":"dihydroxyacetone-phosphate"}
+{"value":"Rypniewski WR"}
+{"value":"D-Glycerate 2-phosphate"}
+{"value":"Anderson KL"}
+{"value":"1TRE"}
+{"value":"B2925"}
+{"value":"Tpi"}
+{"value":"Ashcroft AE"}
+{"value":"b1854"}
+{"value":"3-pg"}
+{"value":"PKII-CPLX"}
+{"value":"UMBBD"}
+{"value":"K+"}
+{"value":"phosphopyruvate hydratase"}
+{"value":"E.coli is unusual in having two glyceraldehyde-3-phosphate dehydrogenases. \nThe protein GAPDH-A has a sequence that is more similar to eukaryotic\nsequences than it is to prokaryotic types |CITS:[91087241]|.  GapA is required \nfor glycolysis, while Epd (GapB) is not |CITS: [9260967]|.  GapA and Epd may be involved\nin production of pyridoxal 5'-phosphate (PLP) |CITS: [9696782]|."}
+{"value":"pH dependence of the kinetic properties of allosteric phosphofructokinase from Escherichia coli."}
+{"value":"citrate"}
+{"value":"3-phosphoglycerate kinase"}
+{"value":"Nucleotide sequence of the Escherichia coli gap gene. Different evolutionary behavior of the NAD+-binding domain and of the catalytic domain of D-glyceraldehyde-3-phosphate dehydrogenase."}
+{"value":"A-D-fructose-6-P"}
+{"value":"Man TK"}
+{"value":"The amino acid sequence of the E.coli Class II\nfructose-1,6-bisphosphate aldolase inferred from the DNA sequence of\nthe fda gene is the first primary structure of a Class II aldolase to be\nestablished.  There is no immediately apparent sequence homology with\nany of the Class I fructose-1,6-bisphosphate aldolases which have been\nwidely studied. |CITS:[89193446]|\n\nAn fda mutant exhibits a heat-sensitive defect in rRNA transcription that is elicited via altered abundance of ppGpp and of initiating NTPs |CITS: [14526031]|.\n\nFda has similarity to an <i>Edwardsiella ictaluri</i> protein that provokes an immune response in catfish |CITS: [12542086]|.\n"}
+{"value":"6PFK-2-CPX"}
+{"value":"pyruvate kinase F"}
+{"value":"FbaB"}
+{"value":"glycerol-3-P"}
+{"value":"GpmA"}
+{"value":"Froman BE"}
+{"value":"2-phosphoglyceric acid"}
+{"value":"2649077"}
+{"value":"cit"}
+{"value":"B1854"}
+{"value":"Class II enzymes utilize a divalent metal ion to act as the\nelectron sink at the active site in what appears to be an otherwise\nsimilar catalytic mechanism to Class I. |CITS: [89193446]|\nThe metal ion in the active site varies, but several metals including\nzinc, cobalt, iron, nickel and manganese can form an active\nmetallo-protein complex |CITS: [73229139]|\nIn Crookes strain of E. coli it was found that the kinetic behavior is not\ntypical of a class-II aldolase; the enzyme has no requirement for\nthiol compounds either for stability or activity, added K+ ions have\nno effect, and the high pH optimum of 9 is unusual for a class II\nenzyme. |CITS: [78165651]| Aldolase II  is relatively insensitive to\ncompounds that react with thiol groups.|CITS: [78165651]| It is\nstrongly inhibited by metal-chelating agents and is reactivated by\nbivalent metal ions.|CITS: [73229139]|  When E. coli K-12 is grown on C-3 carbon\nsources both classes of aldolase are present.  However the Class I enzyme is \npresent only under these conditions.  Therefore the Class I enzyme is most \nlikely involved in gluconeogenesis and the Class II enzyme with glycolysis. \n|CITS: [81000551]|"}
+{"value":"fructose-6-P"}
+{"value":"MVRIYTLTLAPSLDSATITPQIYPEGKLRCTAPVFEPGGGGINVARAIAHLGGSATAIFPAGGATGEHLVSLLADENVPVATVEAKDWTRQNLHVHVEASGEQYRFVMPGAALNEDEFRQLEEQVLEIESGAILVISGSLPPGVKLEKLTQLISAAQKQGIRCIVDSSGEALSAALAIGNIELVKPNQKELSALVNRELTQPDDVRKAAQEIVNSGKAKRVVVSLGPQGALGVDSENCIQVVPPPVKSQSTVGAGDSMVGAMTLKLAENASLEEMVRFGVAAGSAATLNQGTRLCSHDDTQKIYAYLSR"}
+{"value":" <cml>  <molecule id=\"GAP\" title=\"glyceraldehyde-3-phosphate\" dictRef=\"dictGAP\">\n   <atomArray>\n    <atom id=\"GAP-atom1\" elementType=\"C\" x2=\"-1.0\" y2=\"-0.54088\"/>\n    <atom id=\"GAP-atom2\" elementType=\"P\" x2=\"-0.1478\" y2=\"0.53774\"/>\n    <atom id=\"GAP-atom3\" elementType=\"O\" x2=\"-0.13836\" y2=\"-0.2044\"/>\n    <atom id=\"GAP-atom4\" elementType=\"O\" x2=\"0.31132\" y2=\"0.53774\"/>\n    <atom id=\"GAP-atom5\" elementType=\"O\" x2=\"-0.1478\" y2=\"0.07862\"/>\n    <atom id=\"GAP-atom6\" elementType=\"O\" x2=\"-1.0\" y2=\"-1.0\"/>\n    <atom id=\"GAP-atom7\" elementType=\"O\" x2=\"-0.1478\" y2=\"0.99686\"/>\n    <atom id=\"GAP-atom8\" elementType=\"C\" x2=\"-1.0\" y2=\"0.1761\"/>\n    <atom id=\"GAP-atom9\" elementType=\"O\" x2=\"-0.59748\" y2=\"0.53774\"/>\n    <atom id=\"GAP-atom10\" elementType=\"C\" x2=\"-0.59748\" y2=\"-0.2044\"/>\n   </atomArray>\n   <bondArray>\n    <bond id=\"GAP-bond1\" atomRefs=\"GAP-atom10 GAP-atom3\" order=\"1\"/>\n    <bond id=\"GAP-bond2\" atomRefs=\"GAP-atom10 GAP-atom8\" order=\"1\"/>\n    <bond id=\"GAP-bond3\" atomRefs=\"GAP-atom9 GAP-atom2\" order=\"1\"/>\n    <bond id=\"GAP-bond4\" atomRefs=\"GAP-atom8 GAP-atom9\" order=\"1\"/>\n    <bond id=\"GAP-bond5\" atomRefs=\"GAP-atom6 GAP-atom1\" order=\"2\"/>\n    <bond id=\"GAP-bond6\" atomRefs=\"GAP-atom2 GAP-atom5\" order=\"1\"/>\n    <bond id=\"GAP-bond7\" atomRefs=\"GAP-atom2 GAP-atom7\" order=\"1\"/>\n    <bond id=\"GAP-bond8\" atomRefs=\"GAP-atom2 GAP-atom4\" order=\"2\"/>\n    <bond id=\"GAP-bond9\" atomRefs=\"GAP-atom1 GAP-atom10\" order=\"1\"/>\n   </bondArray>\n   <formula concise=\"C 3 H 7 O 6 P 1\" formalCharge=\"0\"/>\n   <float title=\"molecularWeight\" units=\"g/mol\">170.058</float>\n   <string title=\"smiles\">C(=O)C(O)COP(O)(O)=O</string>\n  </molecule>\n </cml>"}
+{"value":"P-enol-pyr"}
+{"value":"Mg<SUP>++</SUP>"}
+{"value":"GAPDH-A-CPLX"}
+{"value":"Pyruvate kinase I is strongly activated by fructose 1,6\nbisphosphate and shows sigmoid kinetics with respect to the substrate\nphophoenolpyruvate.  The dependences of the reaction\nrate on the concentrations of phosphoenolpyruvate, Mg<SUP>+2</SUP>, and Mn<SUP>+2</SUP> are\nsigmoid.  These dependences become hyperbolic on addition of fructose\n1,6 bisphosphate. The dependences of the reaction rate on the\nconcentration of ADP are always hyperbolic. The catalytic active complex of\nE. coli pyruvate kinase is formed by only one conformational state of\nthe enzyme, state R1.  This state binds randomly the Mg<SUP>+2</SUP> free ligands\nADP or phosphoenolpyruvate.  Thereafter, the active enzyme complex is\nformed by binding Mg<SUP>+2</SUP>-PEP or Mg<SUP>+2</SUP>ADP respectively.  State R2 of coli\npyruvate kinase binds randomly ADP and Mg<SUP>+2</SUP>. It is the only state in\nwhich Mg<SUP>+2</SUP> can bind to the free enzyme.  Mg<SUP>+2</SUP> is not necesary for the\nbinding of ADP, PEP an ATP.  Mg<SUP>+2</SUP> can inhibit either by binding to the\nstate R2 or by lowering the concentration of Mg<SUP>+2</SUP>, free ADP and PEP\nthrough complex formation.  ATP inhibits by virtue of three effects:\nincrease in ionic strength, complex-formation with Mg<SUP>+2</SUP> when this metal\nion acts as an activator and binding to the state R3.  However when\nconditions are such that Mg<SUP>+2</SUP> is an inhibitor, then ATP is expected to\nactivate because of complex formation with Mg<SUP>+2</SUP>. In general, one can say\nthat the ligands Mg<SUP>+2</SUP> and ATP cannot be classified as inhibitors or\nactivators because their regulatory effect on the reaction rate depends\non the concentration of the other ligands.|CITS:[81159972]| By\naddition of fructose-1,6-bisphosphate the sigmoid kinetics with respect to\nphosphoenolpyruvate and Mg<SUP>+2</SUP> is abolished and the activity of the enzyme\nis described by classical saturation kinetics.  This is explained by\nexclusive binding of fructose 1,6 bisphosphate at an allosteric site of\nthe conformational state that forms the active complex. Ca<SUP>+2</SUP> is an activator \nof the enzyme at low Mg<SUP>+2</SUP> and Ca<SUP>+2</SUP> concentrations;\notherwise it is an inhibitor.  These effects can be understood by\nassuming that Ca<SUP>+2</SUP> has the same binding properties as Mg<SUP>+2</SUP>, although it\ndoes not allow a catalytic turnover.|CITS:[83282602]| The enzyme requires both bivalent and monovalent cations.  |CITS: [90336973]| "}
+{"value":"MSKIFDFVKPGVITGDDVQKVFQVAKENNFALPAVNCVGTDSINAVLETAAKVKAPVIVQFSNGGASFIAGKGVKSDVPQGAAILGAISGAHHVHQMAEHYGVPVILHTDHCAKKLLPWIDGLLDAGEKHFAATGKPLFSSHMIDLSEESLQENIEICSKYLERMSKIGMTLEIELGCTGGEEDGVDNSHMDASALYTQPEDVDYAYTELSKISPRFTIAASFGNVHGVYKPGNVVLTPTILRDSQEYVSKKHNLPHNSLNFVFHGGSGSTAQEIKDSVSYGVVKMNIDTDTQWATWEGVLNYYKANEAYLQGQLGNPKGEDQPNKKYYDPRVWLRAGQTSMIARLEKAFQELNAIDVL"}
+{"value":"GAPDH"}
+{"value":"146-91-8"}
+{"value":"J Bacteriol 1995;177(10);2804-12"}
+{"value":"adenosine pyrophosphate"}
+{"value":"ENOLASE-CPLX"}
+{"value":"PGAM 1"}
+{"value":"PykF"}
+{"value":"3-phospho-D-glycerate"}
+{"value":"type I pyruvate kinase"}
+{"value":"succinyl-CoA"}
+{"value":"B4025"}
+{"value":"4198624"}
+{"value":"GO:0008372"}
+{"value":"P14178"}
+{"value":"dpg"}
+{"value":"YtjC"}
+{"value":"1973"}
+{"value":"PGAM2"}
+{"value":"Cloning, sequence analysis and over-expression of the gene for the class II fructose 1,6-bisphosphate aldolase of Escherichia coli."}
+{"value":"58-64-0"}
+{"value":"Alefounder PR"}
+{"value":"The E.coli sequence contains a certain number of amino\n acids which are conserved in all GAPDHs so far sequenced and which are\n postulated to be directly implicated in the NAD+ binding or in the\n catalysis mechanism. |CITS:[85257641]| There appear to be only two\n active sites per molecule.|CITS:[79255500]| NAD required for the\nphosphorylation as well as the oxidation |CITS:[79255500]|"}
+{"value":"Biochem J 1998;331 ( Pt 2);437-45"}
+{"value":"PHOSGLYCMUTASE"}
+{"value":"D-glucose-6-phosphate-ketol-isomerase"}
+{"value":"PFK II"}
+{"value":"potassium ion"}
+{"value":"168.043"}
+{"value":"Short NJ"}
+{"value":"DPN+"}
+{"value":"GPMB-MONOMER"}
+{"value":"b2097"}
+{"value":"1981-49-3"}
+{"value":"56-73-5"}
+{"value":"2527305"}
+{"value":"phosphoglycerate phosphomutase 1"}
+{"value":"3-phospho-D-glyceroyl-phosphate"}
+{"value":"GDP"}
+{"value":"PGK"}
+{"value":"fructose-6-phosphate"}
+{"value":"phosphoglycerate phosphomutase"}
+{"value":"phosphoglycerate kinase"}
+{"value":"adenosine-diphosphate"}
+{"value":"Biochemistry 1989;28(17);6836-41"}
+{"value":"J Biol Chem 1978;253(12);4350-5"}
+{"value":"NADH+H+"}
+{"value":"417719"}
+{"value":"B1779"}
+{"value":" <cml>  <molecule id=\"ADP\" title=\"ADP\" dictRef=\"dictADP\">\n   <atomArray>\n    <atom id=\"ADP-atom1\" elementType=\"C\" x2=\"0.6623\" y2=\"-0.17049\"/>\n    <atom id=\"ADP-atom2\" elementType=\"N\" x2=\"0.28197\" y2=\"0.02295\"/>\n    <atom id=\"ADP-atom3\" elementType=\"N\" x2=\"0.46557\" y2=\"-0.26885\"/>\n    <atom id=\"ADP-atom4\" elementType=\"O\" x2=\"-0.77705\" y2=\"-0.78689\"/>\n    <atom id=\"ADP-atom5\" elementType=\"O\" x2=\"-0.36721\" y2=\"-0.34098\"/>\n    <atom id=\"ADP-atom6\" elementType=\"C\" x2=\"0.46557\" y2=\"-0.65902\"/>\n    <atom id=\"ADP-atom7\" elementType=\"C\" x2=\"0.22951\" y2=\"-0.54426\"/>\n    <atom id=\"ADP-atom8\" elementType=\"C\" x2=\"0.87541\" y2=\"-0.61967\"/>\n    <atom id=\"ADP-atom9\" elementType=\"O\" x2=\"-1.0\" y2=\"-0.54426\"/>\n    <atom id=\"ADP-atom10\" elementType=\"O\" x2=\"-0.77705\" y2=\"-0.34098\"/>\n    <atom id=\"ADP-atom11\" elementType=\"O\" x2=\"0.88525\" y2=\"-0.97705\"/>\n    <atom id=\"ADP-atom12\" elementType=\"P\" x2=\"-0.36721\" y2=\"-0.54426\"/>\n    <atom id=\"ADP-atom13\" elementType=\"N\" x2=\"0.46557\" y2=\"0.34426\"/>\n    <atom id=\"ADP-atom14\" elementType=\"N\" x2=\"0.87541\" y2=\"-0.21639\"/>\n    <atom id=\"ADP-atom15\" elementType=\"P\" x2=\"-0.77705\" y2=\"-0.54426\"/>\n    <atom id=\"ADP-atom16\" elementType=\"C\" x2=\"0.99672\" y2=\"-0.04262\"/>\n    <atom id=\"ADP-atom17\" elementType=\"O\" x2=\"0.53115\" y2=\"-1.0\"/>\n    <atom id=\"ADP-atom18\" elementType=\"O\" x2=\"-0.57049\" y2=\"-0.54426\"/>\n    <atom id=\"ADP-atom19\" elementType=\"O\" x2=\"-0.1541\" y2=\"-0.54426\"/>\n    <atom id=\"ADP-atom20\" elementType=\"C\" x2=\"0.46557\" y2=\"0.12131\"/>\n    <atom id=\"ADP-atom21\" elementType=\"O\" x2=\"0.65574\" y2=\"-0.47541\"/>\n    <atom id=\"ADP-atom22\" elementType=\"C\" x2=\"0.6623\" y2=\"0.02295\"/>\n    <atom id=\"ADP-atom23\" elementType=\"C\" x2=\"0.81311\" y2=\"-0.86557\"/>\n    <atom id=\"ADP-atom24\" elementType=\"H\" x2=\"0.39344\" y2=\"-0.77377\"/>\n    <atom id=\"ADP-atom25\" elementType=\"N\" x2=\"0.85246\" y2=\"0.10492\"/>\n    <atom id=\"ADP-atom26\" elementType=\"C\" x2=\"0.28197\" y2=\"-0.17049\"/>\n    <atom id=\"ADP-atom27\" elementType=\"O\" x2=\"-0.36721\" y2=\"-0.78689\"/>\n    <atom id=\"ADP-atom28\" elementType=\"C\" x2=\"0.53115\" y2=\"-0.86557\"/>\n    <atom id=\"ADP-atom29\" elementType=\"H\" x2=\"0.77377\" y2=\"-0.7377\"/>\n    <atom id=\"ADP-atom30\" elementType=\"H\" x2=\"0.92459\" y2=\"-0.74426\"/>\n    <atom id=\"ADP-atom31\" elementType=\"H\" x2=\"0.60328\" y2=\"-0.75082\"/>\n   </atomArray>\n   <bondArray>\n    <bond id=\"ADP-bond1\" atomRefs=\"ADP-atom31 ADP-atom28\" order=\"1\"/>\n    <bond id=\"ADP-bond2\" atomRefs=\"ADP-atom30 ADP-atom8\" order=\"1\"/>\n    <bond id=\"ADP-bond3\" atomRefs=\"ADP-atom29 ADP-atom23\" order=\"1\"/>\n    <bond id=\"ADP-bond4\" atomRefs=\"ADP-atom28 ADP-atom23\" order=\"1\"/>\n    <bond id=\"ADP-bond5\" atomRefs=\"ADP-atom27 ADP-atom12\" order=\"1\"/>\n    <bond id=\"ADP-bond6\" atomRefs=\"ADP-atom26 ADP-atom3\" order=\"A\"/>\n    <bond id=\"ADP-bond7\" atomRefs=\"ADP-atom25 ADP-atom16\" order=\"A\"/>\n    <bond id=\"ADP-bond8\" atomRefs=\"ADP-atom24 ADP-atom6\" order=\"1\"/>\n    <bond id=\"ADP-bond9\" atomRefs=\"ADP-atom1 ADP-atom22\" order=\"A\"/>\n    <bond id=\"ADP-bond10\" atomRefs=\"ADP-atom22 ADP-atom25\" order=\"A\"/>\n    <bond id=\"ADP-bond11\" atomRefs=\"ADP-atom21 ADP-atom8\" order=\"1\"/>\n    <bond id=\"ADP-bond12\" atomRefs=\"ADP-atom22 ADP-atom20\" order=\"A\"/>\n    <bond id=\"ADP-bond13\" atomRefs=\"ADP-atom19 ADP-atom7\" order=\"1\"/>\n    <bond id=\"ADP-bond14\" atomRefs=\"ADP-atom18 ADP-atom12\" order=\"1\"/>\n    <bond id=\"ADP-bond15\" atomRefs=\"ADP-atom17 ADP-atom28\" order=\"1\"/>\n    <bond id=\"ADP-bond16\" atomRefs=\"ADP-atom16 ADP-atom14\" order=\"A\"/>\n    <bond id=\"ADP-bond17\" atomRefs=\"ADP-atom15 ADP-atom18\" order=\"1\"/>\n    <bond id=\"ADP-bond18\" atomRefs=\"ADP-atom13 ADP-atom20\" order=\"1\"/>\n    <bond id=\"ADP-bond19\" atomRefs=\"ADP-atom12 ADP-atom19\" order=\"1\"/>\n    <bond id=\"ADP-bond20\" atomRefs=\"ADP-atom11 ADP-atom23\" order=\"1\"/>\n    <bond id=\"ADP-bond21\" atomRefs=\"ADP-atom10 ADP-atom15\" order=\"2\"/>\n    <bond id=\"ADP-bond22\" atomRefs=\"ADP-atom9 ADP-atom15\" order=\"1\"/>\n    <bond id=\"ADP-bond23\" atomRefs=\"ADP-atom8 ADP-atom14\" order=\"1\"/>\n    <bond id=\"ADP-bond24\" atomRefs=\"ADP-atom8 ADP-atom23\" order=\"1\"/>\n    <bond id=\"ADP-bond25\" atomRefs=\"ADP-atom7 ADP-atom6\" order=\"1\"/>\n    <bond id=\"ADP-bond26\" atomRefs=\"ADP-atom6 ADP-atom21\" order=\"1\"/>\n    <bond id=\"ADP-bond27\" atomRefs=\"ADP-atom6 ADP-atom28\" order=\"1\"/>\n    <bond id=\"ADP-bond28\" atomRefs=\"ADP-atom5 ADP-atom12\" order=\"2\"/>\n    <bond id=\"ADP-bond29\" atomRefs=\"ADP-atom4 ADP-atom15\" order=\"1\"/>\n    <bond id=\"ADP-bond30\" atomRefs=\"ADP-atom3 ADP-atom1\" order=\"A\"/>\n    <bond id=\"ADP-bond31\" atomRefs=\"ADP-atom2 ADP-atom26\" order=\"A\"/>\n    <bond id=\"ADP-bond32\" atomRefs=\"ADP-atom20 ADP-atom2\" order=\"A\"/>\n    <bond id=\"ADP-bond33\" atomRefs=\"ADP-atom14 ADP-atom1\" order=\"A\"/>\n   </bondArray>\n   <formula concise=\"C 10 H 15 N 5 O 10 P 2\" formalCharge=\"-3\"/>\n   <float title=\"molecularWeight\" units=\"g/mol\">427.203</float>\n   <string title=\"smiles\">c12(n(cnc(c(N)ncn1)2)[CH]3(O[CH]([CH](O)[CH](O)3)COP(=O)(O)OP(O)(=O)O))</string>\n  </molecule>\n </cml>"}
+{"value":"glyceraldehyde-P"}
+{"value":"adenosine-monophosphate"}
+{"value":"calcium ion"}
+{"value":"fru-6-P"}
+{"value":"Spring TG"}
+{"value":"phosphoenolpyruvate kinase"}
+{"value":"Urea-induced inactivation, dissociation, and unfolding of the allosteric phosphofructokinase from Escherichia coli."}
+{"value":"2140983"}
+{"value":"Biochem J 1978;169(3);633-41"}
+{"value":"glycerate 3-phosphate"}
+{"value":"glycerate 1,3-diphosphate"}
+{"value":"glyceraldehyde-phosphate"}
+{"value":"Klungsoyr L"}
+{"value":"J Bacteriol 1998;180(16);4294-9"}
+{"value":"B1723"}
+{"value":"Doolittle RF"}
+{"value":"NADH"}
+{"value":"succ-CoA"}
+{"value":" <cml>  <molecule id=\"GLC-6-P\" title=\"glucose-6-phosphate\" dictRef=\"dictGLC-6-P\">\n   <atomArray>\n    <atom id=\"GLC-6-P-atom1\" elementType=\"H\" x2=\"-1.0\" y2=\"-0.13312\"/>\n    <atom id=\"GLC-6-P-atom2\" elementType=\"C\" x2=\"-0.68182\" y2=\"0.32792\"/>\n    <atom id=\"GLC-6-P-atom3\" elementType=\"O\" x2=\"-0.37338\" y2=\"0.62013\"/>\n    <atom id=\"GLC-6-P-atom4\" elementType=\"O\" x2=\"0.00974\" y2=\"0.24351\"/>\n    <atom id=\"GLC-6-P-atom5\" elementType=\"C\" x2=\"-0.06494\" y2=\"-0.77273\"/>\n    <atom id=\"GLC-6-P-atom6\" elementType=\"P\" x2=\"0.00974\" y2=\"0.62013\"/>\n    <atom id=\"GLC-6-P-atom7\" elementType=\"C\" x2=\"0.26299\" y2=\"-0.36039\"/>\n    <atom id=\"GLC-6-P-atom8\" elementType=\"C\" x2=\"-0.68182\" y2=\"-0.77273\"/>\n    <atom id=\"GLC-6-P-atom9\" elementType=\"O\" x2=\"0.00974\" y2=\"0.99675\"/>\n    <atom id=\"GLC-6-P-atom10\" elementType=\"O\" x2=\"-0.68182\" y2=\"-0.54545\"/>\n    <atom id=\"GLC-6-P-atom11\" elementType=\"H\" x2=\"0.26299\" y2=\"-0.13312\"/>\n    <atom id=\"GLC-6-P-atom12\" elementType=\"C\" x2=\"-1.0\" y2=\"-0.36039\"/>\n    <atom id=\"GLC-6-P-atom13\" elementType=\"H\" x2=\"-0.06494\" y2=\"-0.54545\"/>\n    <atom id=\"GLC-6-P-atom14\" elementType=\"O\" x2=\"-0.06494\" y2=\"0.06494\"/>\n    <atom id=\"GLC-6-P-atom15\" elementType=\"O\" x2=\"0.38636\" y2=\"0.62013\"/>\n    <atom id=\"GLC-6-P-atom16\" elementType=\"O\" x2=\"-0.06494\" y2=\"-1.0\"/>\n    <atom id=\"GLC-6-P-atom17\" elementType=\"C\" x2=\"-0.68182\" y2=\"0.06494\"/>\n    <atom id=\"GLC-6-P-atom18\" elementType=\"O\" x2=\"0.26299\" y2=\"-0.58766\"/>\n    <atom id=\"GLC-6-P-atom19\" elementType=\"H\" x2=\"-0.68182\" y2=\"-1.0\"/>\n    <atom id=\"GLC-6-P-atom20\" elementType=\"O\" x2=\"-1.0\" y2=\"-0.58766\"/>\n    <atom id=\"GLC-6-P-atom21\" elementType=\"H\" x2=\"-0.68182\" y2=\"-0.16234\"/>\n   </atomArray>\n   <bondArray>\n    <bond id=\"GLC-6-P-bond1\" atomRefs=\"GLC-6-P-atom21 GLC-6-P-atom17\" order=\"1\"/>\n    <bond id=\"GLC-6-P-bond2\" atomRefs=\"GLC-6-P-atom20 GLC-6-P-atom12\" order=\"1\"/>\n    <bond id=\"GLC-6-P-bond3\" atomRefs=\"GLC-6-P-atom19 GLC-6-P-atom8\" order=\"1\"/>\n    <bond id=\"GLC-6-P-bond4\" atomRefs=\"GLC-6-P-atom18 GLC-6-P-atom7\" order=\"1\"/>\n    <bond id=\"GLC-6-P-bond5\" atomRefs=\"GLC-6-P-atom17 GLC-6-P-atom12\" order=\"1\"/>\n    <bond id=\"GLC-6-P-bond6\" atomRefs=\"GLC-6-P-atom16 GLC-6-P-atom5\" order=\"1\"/>\n    <bond id=\"GLC-6-P-bond7\" atomRefs=\"GLC-6-P-atom15 GLC-6-P-atom6\" order=\"1\"/>\n    <bond id=\"GLC-6-P-bond8\" atomRefs=\"GLC-6-P-atom14 GLC-6-P-atom17\" order=\"1\"/>\n    <bond id=\"GLC-6-P-bond9\" atomRefs=\"GLC-6-P-atom14 GLC-6-P-atom7\" order=\"1\"/>\n    <bond id=\"GLC-6-P-bond10\" atomRefs=\"GLC-6-P-atom13 GLC-6-P-atom5\" order=\"1\"/>\n    <bond id=\"GLC-6-P-bond11\" atomRefs=\"GLC-6-P-atom12 GLC-6-P-atom8\" order=\"1\"/>\n    <bond id=\"GLC-6-P-bond12\" atomRefs=\"GLC-6-P-atom11 GLC-6-P-atom7\" order=\"1\"/>\n    <bond id=\"GLC-6-P-bond13\" atomRefs=\"GLC-6-P-atom10 GLC-6-P-atom8\" order=\"1\"/>\n    <bond id=\"GLC-6-P-bond14\" atomRefs=\"GLC-6-P-atom9 GLC-6-P-atom6\" order=\"2\"/>\n    <bond id=\"GLC-6-P-bond15\" atomRefs=\"GLC-6-P-atom8 GLC-6-P-atom5\" order=\"1\"/>\n    <bond id=\"GLC-6-P-bond16\" atomRefs=\"GLC-6-P-atom7 GLC-6-P-atom5\" order=\"1\"/>\n    <bond id=\"GLC-6-P-bond17\" atomRefs=\"GLC-6-P-atom6 GLC-6-P-atom3\" order=\"1\"/>\n    <bond id=\"GLC-6-P-bond18\" atomRefs=\"GLC-6-P-atom4 GLC-6-P-atom6\" order=\"1\"/>\n    <bond id=\"GLC-6-P-bond19\" atomRefs=\"GLC-6-P-atom3 GLC-6-P-atom2\" order=\"1\"/>\n    <bond id=\"GLC-6-P-bond20\" atomRefs=\"GLC-6-P-atom2 GLC-6-P-atom17\" order=\"1\"/>\n    <bond id=\"GLC-6-P-bond21\" atomRefs=\"GLC-6-P-atom1 GLC-6-P-atom12\" order=\"1\"/>\n   </bondArray>\n   <formula concise=\"C 6 H 13 O 9 P 1\" formalCharge=\"0\"/>\n   <float title=\"molecularWeight\" units=\"g/mol\">260.137</float>\n   <string title=\"smiles\">C(OP(=O)(O)O)[CH]1([CH](O)[CH](O)[CH](O)[CH](O)O1)</string>\n  </molecule>\n </cml>"}
+{"value":"Mg<SUP>+2</SUP>"}
+{"value":"507.183"}
+{"value":"phosphoglyceromutase 1"}
+{"value":"YibO"}
+{"value":"1E0U"}
+{"value":"3PGAREARR-RXN"}
+{"value":"arsenate"}
+{"value":"Involvement of the gapA- and epd (gapB)-encoded dehydrogenases in pyridoxal 5'-phosphate coenzyme biosynthesis in Escherichia coli K-12."}
+{"value":"MSVIKMTDLDLAGKRVFIRADLNVPVKDGKVTSDARIRASLPTIELALKQGAKVMVTSHLGRPTEGEYNEEFSLLPVVNYLKDKLSNPVRLVKDYLDGVDVAEGELVVLENVRFNKGEKKDDETLSKKYAALCDVFVMDAFGTAHRAQASTHGIGKFADVACAGPLLAAELDALGKALKEPARPMVAIVGGSKVSTKLTVLDSLSKIADQLIVGGGIANTFIAAQGHDVGKSLYEADLVDEAKRLLTTCNIPVPSDVRVATEFSETAPATLKSVNDVKADEQILDIGDASAQELAEILKNAKTILWNGPVGVFEFPNFRKGTEIVANAIADSEAFSIAGGGDTLAAIDLFGIADKISYISTGGGAFLEFVEGKVLPAVAMLEERAKK"}
+{"value":"2-pg"}
+{"value":"6PFRUCTPHOS-RXN"}
+{"value":"TPIA-MONOMER"}
+{"value":"MAVTKLVLVRHGESQWNKENRFTGWYDVDLSEKGVSEAKAAGKLLKEEGYSFDFAYTSVLKRAIHTLWNVLDELDQAWLPVEKSWKLNERHYGALQGLNKAETAEKYGDEQVKQWRRGFAVTPPELTKDDERYPGHDPRYAKLSEKELPLTESLALTIDRVIPYWNETILPRMKSGERVIIAAHGNSLRALVKYLDNMSEEEILELNIPTGVPLVYEFDENFKPLKRYYLGNADEIAAKAAAVANQGKAK"}
+{"value":"1.008"}
+{"value":"PGMI-MONOMER"}
+{"value":"MIARKRRARTIHSRYPIGIYGSIVMTDIAQLLGKDADNLLQHRCMTIPSDQLYLPGHDYVDRVMIDNNRPPAVLRNMQTLYNTGRLAGTGYLSILPVDQGVEHSAGASFAANPLYFDPKNIVELAIEAGCNCVASTYGVLASVSRRYAHRIPFLVKLNHNETLSYPNTYDQTLYASVEQAFNMGAVAVGATIYFGSEESRRQIEEISAAFERAHELGMVTVLWAYLRNSAFKKDGVDYHVSADLTGQANHLAATIGADIVKQKMAENNGGYKAINYGYTDDRVYSKLTSENPIDLVRYQLANCYMGRAGLINSGGAAGGETDLSDAVRTAVINKRAGGMGLILGRKAFKKSMADGVKLINAVQDVYLDSKITIA"}
+{"value":"73-89-2"}
+{"value":"665.446"}
+{"value":"Pfk-2 is somewhat sensitive to inhibition by\nfructose-1,6-diphosphate and ATP. Pfk-2,unlike pfk-1, does not\nshow cooperative interaction with fructose-6-phosphate, inhibition by\nPEP or activation by ADP. |CITS:[84262485]| MgATP is an inhibitor of\npfk-2 and it provokes the tetramerization of the dimeric native\nenzyme.|CITS: [85289307],[88292964]| Its normal function is not\nknown and in strains with pfk-1, pfkB may be\ndeleted without apparent effect. |CITS: [83294514]| However in the\nabsence of pfk-1, slow growth on sugars depends on pfk-2. Its loss\ncauses complete inability to grow. |CITS: [84262485]|\nThe distribution of the two phosphofructokinases is variable\namong enterobacteria and also among E.coli strains |CITS: [82027179]|"}
+{"value":"phosphoenolpyruvate dephosphorylation"}
+{"value":"40.08"}
+{"value":"3-P-D-glycerate"}
+{"value":"nicotinamide adenine dinucleotide oxidized"}
+{"value":"56-65-5"}
+{"value":"The typical class I aldolases of plants and animals have been\nthroroughly studied  |CITS: [78165651]| Fructose-1,6-bisphosphate\naldolases can be divided into two\nclasses on the basis of their catalytic and structural properties.\n|CITS: [78165651]| Class I fructose 1,6 bisphosphate aldolases were\nonce thought\nto be confined to eukaryotic organisms but have since been detected in\nseveral bacterial species. |CITS: [78165652]| The occurence of such\nan aldolase in bacteria was unexpected in light of the\nphylogenetic distribution of aldolases. |CITS: [73229139]|  The\nenzymes of eukaryotes generally fall into Class I and are tetramers of\nidentical polypeptide chains. |CITS: [89193446]|\nIn earlier studies |CITS: [73229139]| it was thought that the class I E. coli\naldolase was typical in that it was tetrameric with a mol. wt.\nof approx. 140K. In 1978 new purification techniques were used.The true aldolase 1\nactivity could be measured by using Fru-1,6-P<SUB>2</SUB> that had been purified\nby chromatography on DEAE-cellulose to remove the\nfructose-6-phosphate.  Using these methods the enzyme appeared to be\nlarger than was previously supposed and may be a decamer with a mol. wt.\nof approx.  340,000. The size of aldolase 1 and the effect of cross-linking reagents\non it, indicate that its structure must differ significantly from that\nof the typical tetrameric class-I enzymes from eukaryotes. |CITS: [78165652]\n[73229139]|\n\n"}
+{"value":"PHOSPHOGLYCEROMUTASE"}
+{"value":"PykA"}
+{"value":" <cml>  <molecule id=\"CA+2\" title=\"Ca2+\" dictRef=\"dictCA+2\">\n   <atomArray>\n    <atom id=\"CA+2-atom1\" elementType=\"CA\" x2=\"-1.0\" y2=\"-1.0\" formalCharge=\"2\"/>\n   </atomArray>\n   <bondArray>\n   </bondArray>\n   <formula concise=\"CA 1\" formalCharge=\"2\"/>\n   <float title=\"molecularWeight\" units=\"g/mol\">40.08</float>\n   <string title=\"smiles\">[Ca+2]</string>\n  </molecule>\n </cml>"}
+{"value":"diphosphopyridine nucleotide oxidized"}
+{"value":"PgmA"}
+{"value":"suc-co-A"}
+{"value":"EDTA"}
+{"value":"fluoride ion"}
+{"value":"pyruvate kinase I"}
+{"value":"PYKF-MONOMER"}
+{"value":"H+"}
+{"value":"b4025"}
+{"value":"pyroracemic acid"}
+{"value":"B2097"}
+{"value":"hydrogen oxide"}
+{"value":"Mn<SUP>+2</SUP>"}
+{"value":"Mol Gen Genet 1989;217(1);126-31"}
+{"value":"Tait RC"}
+{"value":"The structure of Pgk determined crystallographically is best\ndescribed as an open bi-lobal molecule.  The active site of the enzyme lies\ndeep in the cleft formed between the two lobes.|CITS:[90336971]|\nWhen purified enzymes\nwere employed there was absolute dependence upon the respective\nsubstrates of the glycolytic pathway.  There was no activity unless\nATP and glycerate-3-P were both included.|CITS:[71230170]|"}
+{"value":"adenylic acid"}
+{"value":"PYKA-MONOMER"}
+{"value":"Stryer L"}
+{"value":"Purification and characterization of two fructose diphosphate aldolases from Escherichia coli (Crookes' strain)."}
+{"value":"Intracellular pH effect upon phosphoglucose isomerase in Escherichia coli"}
+{"value":"3-phosphoglyceraldehyde"}
+{"value":"NADH<sub>2</sub>"}
+{"value":"orthoarsenate"}
+{"value":"820-11-1"}
+{"value":"FRUCTOSE-1,6-BISPHOSPHATE TRIOSEPHOSPHATE-LYASE"}
+{"value":"phosphoenolpyruvate"}
+{"value":"proton"}
+{"value":"pyruvate kinase A"}
+{"value":"Dihydroxyacetone phosphate is also called glycerone\nphosphate.\nOf the total aldolase activity in cell-free extracts of E.coli grown on\npyruvate and lactate, approx. 60 % was accounted for by aldolase 1. On\nthe other hand, E.coli grown on glucose showed no aldolase 1 activity\nbut had an increased aldolase 2 activity. |CITS: [73229139]|\nDuring growth with CO2 as a  carbon source, only class I aldolase is\nproduced but when acetate replaces CO2 the class II aldolase is made.\nSimilarly, in E.coli the putative class I aldolase is only synthesized\nduring growth on C3 compounds and not on glucose, implying that a\nclass I aldolase is preferred for gluconeogenesis |CITS:[73229139]|\n\n"}
+{"value":"1GAD"}
+{"value":"2-P-glycerate"}
+{"value":"This pathway is freely available to all users and may be redistributed in whole or in part provided proper source attribution is made. See http://biocyc.org/open-reg.shtml for more information."}
+{"value":"c00022"}
+{"value":"phosphoglycerate mutase 2"}

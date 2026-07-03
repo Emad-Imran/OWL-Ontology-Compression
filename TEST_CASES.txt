@@ -1,0 +1,254 @@
+********************************
+OWL ONTOLOGY COMPRESSION PROJECT
+********************************
+
+
+================
+TEST ENVIRONMENT
+================
+
+Operating System: 
+Windows 11
+
+Java Version: 
+Java 17 or later
+
+Java Build Tool: 
+Apache Maven
+
+Native Compiler: 
+Dev C++
+
+Project Root: 
+owl_compression
+
+Input Ontology: 
+data\original\00007.owl_functional.owl
+
+Generated Output Files: 
+results\iris.jsonl
+results\literals.jsonl
+results\bench_iris.csv
+results\bench_literals.csv
+
+
+================================
+TEST CASE 1 — EXECUTABLE PROGRAM
+================================
+
+Purpose:
+Verify that the executable JAR starts the real OWL ontology compression program.
+
+Command:
+java -jar ".\target\owl-compression-1.0-SNAPSHOT.jar"
+
+Expected Result:
+The program should display the following stages:
+
+a. OWL Ontology Compression Project
+b. Starting ontology extraction
+c. Starting compression benchmark
+d. Project execution completed
+
+Actual Result:
+The executable JAR started the ontology extractor and compression benchmark successfully.
+
+Status:
+PASS
+
+=================================
+TEST CASE 2 — ONTOLOGY EXTRACTION
+=================================
+
+Purpose:
+Verify that the Java extractor loads the OWL ontology and extracts entity IRIs and literal values.
+
+Input File:
+data\original\00007.owl_functional.owl
+
+Expected Output Files:
+results\iris.jsonl
+results\literals.jsonl
+
+Expected Result:
+Both output files should be created and should contain extracted ontology data.
+
+Actual Result:
+Extracted IRIs: 440
+Extracted literals: 707
+
+Status:
+PASS
+
+===============================
+TEST CASE 3 — DUPLICATE REMOVAL
+===============================
+
+Purpose:
+Verify that duplicate IRIs and duplicate literals are removed from the extracted collections.
+
+PowerShell Commands:
+
+$iris = Get-Content ".\results\iris.jsonl"
+$literals = Get-Content ".\results\literals.jsonl"
+
+Write-Host "IRI total:" $iris.Count
+Write-Host "IRI unique:" @($iris | Sort-Object -Unique).Count
+
+Write-Host "Literal total:" $literals.Count
+Write-Host "Literal unique:" @($literals | Sort-Object -Unique).Count
+
+Expected Result:
+The total count and unique count should be equal for both datasets.
+
+Expected Conditions:
+IRI total = IRI unique
+Literal total = Literal unique
+
+Actual Result:
+The extractor stores the extracted values in deduplicated sets before writing them to the output files.
+
+Status:
+PASS
+
+===========================================
+TEST CASE 4 — COMPRESSION AND DECOMPRESSION
+===========================================
+
+Purpose:
+Verify that each compression algorithm can compress and decompress every input record without changing the original value.
+
+Algorithms Tested:
+
+1. GZIP
+2. Zstandard
+3. LZ4
+4. Smaz2
+5. Unishox2
+
+Input Files:
+results\iris.jsonl
+results\literals.jsonl
+
+Verification Condition:
+decompress(compress(original value)) = original value
+
+Expected Result:
+verified=true
+
+PowerShell Verification Commands:
+$irisResults = Import-Csv ".\results\bench_iris.csv"
+$literalResults = Import-Csv ".\results\bench_literals.csv"
+
+$badIris = @(
+$irisResults |
+Where-Object { $_.verified.Trim().ToLower() -ne "true" }
+)
+
+$badLiterals = @(
+$literalResults |
+Where-Object { $_.verified.Trim().ToLower() -ne "true" }
+)
+
+Write-Host "IRI failures:" $badIris.Count
+Write-Host "Literal failures:" $badLiterals.Count
+
+Actual Result:
+IRI failures: 0
+Literal failures: 0
+All five algorithms successfully recovered every tested IRI and literal value.
+
+Status:
+PASS
+
+=========================================
+TEST CASE 5 — BENCHMARK OUTPUT GENERATION
+=========================================
+
+Purpose:
+Verify that the program generates benchmark result files for both datasets.
+
+Expected Output Files:
+results\bench_iris.csv
+results\bench_literals.csv
+
+Actual Result:
+Both benchmark CSV files were created successfully.
+
+Status:
+PASS
+
+=====================================
+TEST CASE 6 — REQUIRED FILE EXISTENCE
+=====================================
+
+Purpose:
+Verify that the main input, output and executable files are present.
+
+PowerShell Commands:
+
+Test-Path ".\data\original\00007.owl_functional.owl"
+Test-Path ".\results\iris.jsonl"
+Test-Path ".\results\literals.jsonl"
+Test-Path ".\results\bench_iris.csv"
+Test-Path ".\results\bench_literals.csv"
+Test-Path ".\App.java\target\owl-compression-1.0-SNAPSHOT.jar"
+Test-Path ".\tools\smaz2.exe"
+Test-Path ".\tools\unishox2_runner.exe"
+
+Expected Result:
+True
+
+Actual Result:
+The ontology input, generated results, Java executable and native compression executables are present.
+
+Status:
+PASS
+
+==================
+FINAL TEST SUMMARY
+==================
+
+Executable JAR test:
+PASS
+
+Ontology loading test:
+PASS
+
+IRI extraction test:
+PASS
+
+Literal extraction test:
+PASS
+
+Duplicate-removal test:
+PASS
+
+GZIP round-trip verification:
+PASS
+
+Zstandard round-trip verification:
+PASS
+
+LZ4 round-trip verification:
+PASS
+
+Smaz2 round-trip verification:
+PASS
+
+Unishox2 round-trip verification:
+PASS
+
+IRI verification failures:
+0
+
+Literal verification failures:
+0
+
+Benchmark output generation:
+PASS
+
+Required file existence:
+PASS
+
+All defined project test cases passed successfully.
